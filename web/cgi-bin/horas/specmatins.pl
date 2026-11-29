@@ -1719,7 +1719,7 @@ sub resolveTempNat {
 
     my $tfile =
       subdirname('Tempora', $version) . sprintf("Nat%02i", $day) . ($version =~ /Trident/i ? "o.txt" : ".txt");
-    $tfile =~ s/o\.txt/.txt/ if $version =~ /Monastic/i && !-e ($tfile);
+    $tfile =~ s/o\.txt/.txt/ if $version =~ /Monastic/i && !-e "$datafolder/Latin/$tfile";
     my $t = get_from_directorium('tempora', $version, $tfile);
     $tfile = $t || $tfile;
 
