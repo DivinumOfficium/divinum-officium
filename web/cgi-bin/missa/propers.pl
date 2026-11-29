@@ -557,6 +557,7 @@ sub getcommemoratio {
     $o = papal_prayer($lang, $plural, $class, $name, $type);
   }
   if (!$o) { return ''; }
+  $o =~ s/^v\. //;
   my $comm = translate_label('Commemoratio', $lang);
   $comm =~ s/\s$//;
   $w = "!" . $comm . " $rank[0]\nv. $o\n";
