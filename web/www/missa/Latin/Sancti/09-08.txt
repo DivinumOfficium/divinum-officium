@@ -1,11 +1,20 @@
 [Rank]
 Nativitate Beatæ Mariæ Virginis;;Duplex II classis cum Octava simplici;;5.1;;ex C11
 
+[Rank] (rubrica 196)
+Nativitate Beatæ Mariæ Virginis;;Duplex II classis cum Octava simplici;;5;;ex C11
+
 [Rule]
 ex C11;
 Gloria
 Credo
 Prefatio=Maria=Nativitate
+
+[Introitus]
+@Commune/C11
+
+[Communio]
+@Commune/C11
 
 [Oratio]
 Fámulis tuis, quǽsumus, Dómine, cœléstis grátiæ munus impertíre: ut, quibus beátæ Vírginis partus éxstitit salútis exórdium; Nativitátis ejus votíva sollémnitas pacis tríbuat increméntum.

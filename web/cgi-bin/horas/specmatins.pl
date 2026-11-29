@@ -1611,7 +1611,7 @@ sub responsory_gloria {
 
       # In Passiontide, Gloria Patri is omitted, and replaced by the first two lines of the R.
       if ($winner =~ /Quad[56]/ && $version =~ /monastic/i) {
-        $w =~ s/^(R\..*)\n(\* .*)\n(V\..*)\n(R\..*)$/$1\n$2\n$4\n$5\n\&Gloria1\n$1 $2/m;
+        $w =~ s/^(R\..*)\n(\* .*)\n(V\..*)\n(R\..*)$/$1\n$2\n$3\n$4\n\&Gloria1\n$1 $2/m;
         $w =~ s/  / /g;
 
         # In Cist. version, the format of final Responsory in each Nocturn
@@ -1719,7 +1719,7 @@ sub resolveTempNat {
 
     my $tfile =
       subdirname('Tempora', $version) . sprintf("Nat%02i", $day) . ($version =~ /Trident/i ? "o.txt" : ".txt");
-    $tfile =~ s/o\.txt/.txt/ if $version =~ /Monastic/i && !-e ($tfile);
+    $tfile =~ s/o\.txt/.txt/ if $version =~ /Monastic/i && !-e "$datafolder/Latin/$tfile";
     my $t = get_from_directorium('tempora', $version, $tfile);
     $tfile = $t || $tfile;
 

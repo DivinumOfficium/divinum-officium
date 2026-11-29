@@ -5,7 +5,7 @@ use utf8;
 
 sub uuid {
   open my $fh, "/proc/sys/kernel/random/uuid";
-  scalar <$fh>;
+  (scalar <$fh>) =~ s/\s+$//r;
 }
 
 # If uuid() fails due to environment let's produce a standardised UID instead
