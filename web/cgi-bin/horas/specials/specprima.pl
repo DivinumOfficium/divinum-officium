@@ -148,7 +148,7 @@ sub martyrologium {
 
   my $mobile = do {
     my $a = getweek($day, $month, $year, 1) . "-" . (($dayofweek + 1) % 7);
-    $a = '10-DU' if ($version !~ /1570|1617|1888|1910/ && $month == 10 && $dayofweek == 6 && $day > 23 && $day < 31);
+    $a = '10-DU' if ($version !~ /1570|1617|1888|1906/ && $month == 10 && $dayofweek == 6 && $day > 23 && $day < 31);
     $a = 'Defuncti' if $winner{Rank} =~ /ex C9/i;
     $a = 'DefunctiM' if ($month == 11 && $day == 14 && $version =~ /Monastic/);
     my %a = %{setupstring($lang, "Martyrologium/Mobile.txt")};
