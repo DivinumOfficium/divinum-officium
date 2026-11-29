@@ -12,7 +12,7 @@ Ascéndens Christus in altum, captívam duxit captivitátem, dedit dona homínib
 @Tempora/Pasc5-4
 
 [Responsory Vespera 1]
-@Tempora/Pasc5-4::s/\*/\n*/
+@Tempora/Pasc5-4:Responsory1:s/\*/\n*/
 &Gloria
 @Psalterium/Common/Prayers:Alleluia Duplex:s/^/R. / s/,.*/./
 
