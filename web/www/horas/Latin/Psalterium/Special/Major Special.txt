@@ -842,6 +842,8 @@ $Deo gratias.
 @:Adv Laudes_
 (sed rubrica cisterciensis)
 @:Adv Laudes_C
+(sed rubrica praedicatorum)
+@Psalterium/Special/Minor Special:Adv Tertia
 
 [Responsory Adv Laudes]
 R.br. Veni ad liberándum nos * Dómine Deus virtútum.
@@ -923,10 +925,15 @@ R. De Petra desérti ad montem fíliæ Sion.
 (sed rubrica cisterciensis)
 @:Adv Versum 2_C
 
-[Adv Vespera]
+[Adv Vespera_]
 !Gen 49:10
 v. Non auferétur sceptrum de Juda, et dux de fémore ejus, donec véniat qui mitténdus est; et ipse erit exspectátio géntium.
 $Deo gratias
+
+[Adv Vespera]
+@:Adv Vespera_
+(sed rubrica praedicatorum)
+@Psalterium/Special/Minor Special:Adv Tertia
 
 [Responsory Adv Vespera_]
 R.br. Osténde nobis Dómine * Misericórdiam tuam.
