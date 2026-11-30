@@ -44,6 +44,7 @@ R. Ad expugnándas Gentes et omnes inimícos.
 
 [Lectio6]
 @Commune/C2:Lectio4:s/.* Quod autem /Quod autem /s s/$/~/
+@Commune/C2:Lectio5:s/Quod enim .*//s
 
 [Responsory6]
 @Commune/C2:Responsory5

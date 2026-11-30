@@ -1,0 +1,9 @@
+[Lectio6]
+@Commune/C1:Lectio5:s/Ce qu .*//s
+
+[Lectio7]
+@Commune/C1:Lectio5:s/.* Ce qu/Ce qu/s s/$/~/
+@Commune/C1:Lectio6:s/Il a renié .*//s
+
+[Lectio8]
+@Commune/C1:Lectio6:s/.*(Il a renié)/$1/s

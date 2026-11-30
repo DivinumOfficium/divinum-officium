@@ -5,6 +5,22 @@ Blessed is * he whom thou hast chosen: he shall dwell in thy courts. ;;64
 The just shall flourish * like the palm tree: he shall grow up like the cedar of Libanus. ;;91
 If any man will come after me, * let him deny himself, and take up his cross daily, and follow me.;;256;257;258
 
+[Lectio5]
+@Commune/C2:Lectio4:s/But touching .*//s
+
+[Lectio6]
+@Commune/C2:Lectio4:s/.* But touching /But touching /s s/$/~/
+@Commune/C2:Lectio5:s/He had drunk .*//s
+
+[Lectio7]
+@Commune/C2:Lectio5:s/.* He had drunk /He had drunk /s
+
+[Lectio9]
+@Commune/C2:Lectio7:s/But what .*//s
+
+[Lectio10]
+@Commune/C2:Lectio7:s/.* But what /But what /s
+
 [Responsory12]
 R.br. Blessed is the man that endureth temptation; for when he hath been proved, he shall receive a crown of life, 
 * Which God hath promised to them that love him.
