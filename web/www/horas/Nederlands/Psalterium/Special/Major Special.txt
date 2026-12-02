@@ -1759,13 +1759,13 @@ $Oremus
 _
 @:Versum et Oratio BMV
 (sed tempore post Epiphaniam aut Septuagesimæ aut Quadragesimæ aut Passionis dicitur)
-@Psalterium/Mariaant:Quadragesimae: s/.*V\./V./s  s/(P[aeo]r|Through|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/
+@Psalterium/Mariaant:Quadragesimae: s/.*V\./V./s  s/(P[aeo]r|Through|Door|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/
 (sed Adventus dicitur) 
-@Psalterium/Mariaant:Advent: s/.*V\./V./s s/(P[aeo]r|Through|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/
+@Psalterium/Mariaant:Advent: s/.*V\./V./s s/(P[aeo]r |Through|Im|Door|Ugyanazon|Przez|Pelo|Skrze).*$/\n/
 (sed Nativitatis aut Epiphaniæ aut post partum dicitur)
 @Psalterium/Mariaant:Nativiti: s/.*V\./V./s s/[ÁA]m[ée]n.*$/\n/si
 (sed Paschali dicitur)
-@Psalterium/Mariaant:Paschalis: s/.*V\./V./s s/(P[aeo]r|Through|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/
+@Psalterium/Mariaant:Paschalis: s/.*V\./V./s s/(P[aeo]r|Through|Im|Door|Ugyanazon|Przez|Pelo|Skrze).*$/\n/
 (deinde dicitur)
 @:Suffragium ConclusioBMV
 (sed rubrica 1951 aut feria 4 aut feria 3 aut feria 7 dicuntur)
@@ -1812,13 +1812,13 @@ _
 _
 @:Versum et Oratio BMV
 (sed tempore post Epiphaniam aut Septuagesimæ aut Quadragesimæ aut Passionis loco horum versuum dicitur)
-@Psalterium/Mariaant:Quadragesimae: s/.*v\./Ant. / s/(P[aeo]r|Through|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/s
+@Psalterium/Mariaant:Quadragesimae: s/.*v\./Ant. / s/(P[aeo]r|Through|Door|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/s
 (sed Adventus loco horum versuum dicitur)
-@Psalterium/Mariaant:Advent: s/.*v\./Ant. / s/(P[aeo]r|Through|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/s
+@Psalterium/Mariaant:Advent: s/.*v\./Ant. / s/(P[aeo]r |Through|Door|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/s
 (sed Nativitatis aut Epiphaniæ aut post partum dicitur)
 @Psalterium/Mariaant:Nativiti: s/.*v\./Ant. / s/[ÁA]m[ée]n.*$/\n/s
 (sed Paschali loco horum versuum dicitur)
-@Psalterium/Mariaant:Paschalis: s/.*v\./Ant. / s/(P[aeo]r|Through|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/s 
+@Psalterium/Mariaant:Paschalis: s/.*v\./Ant. / s/(P[aeo]r|Through|Im|Door|Ugyanazon|Przez|Pelo|Skrze).*$/\n/s 
 (deinde dicitur)
 @:Suffragium ConclusioBMV
 (sed rubrica 1951 aut feria 3 aut feria 2 aut feria 6)
