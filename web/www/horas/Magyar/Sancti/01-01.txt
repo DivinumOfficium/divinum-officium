@@ -4,26 +4,12 @@ Urunk körülmetélése;;Duplex II classis;;5.09;;ex Sancti/12-25
 [Rank] (rubrica 196)
 Die Octavæ Nativitatis Domini;;Duplex I classis;;6;;ex Sancti/12-25
 
-[Rule]
-ex Sancti/12-25;
-Psalmi Dominica
-Antiphonas Horas
-9 lectiones 1960
-no commemoratio
-Lectio1 TempNat
-
 [Ant Vespera]
 Ó, csodálatos csere! * Az emberi nem Teremtője, élő testet magára öltve, Szűztől születni méltóztatott; és emberként, férfiúi mag nélkül világra jőve, nekünk ajándékozta az Ő Istenségét. ;;109
 Quando natus es * ineffabíliter ex Vírgine, tunc implétæ sunt Scriptúræ: sicut plúvia in vellus descendísti, ut salvum fáceres genus humánum: te laudámus, Deus noster.;;112
 Rubum, quem víderat Móyses * incombústum, conservátam agnóvimus tuam laudábilem virginitátem: Dei Génetrix, intercéde pro nobis.;;121
 Germinávit radix Jesse, * orta est stella ex Jacob: Virgo péperit Salvatórem; te laudámus, Deus noster.;;126
 Ecce María génuit * nobis Salvatórem, quem Joánnes videns, exclamávit, dicens: Ecce Agnus Dei, ecce qui tollit peccáta mundi, allelúja.;;147
-
-[Versum 1]
-@Tempora/Nat1-0
-
-[Versum 1] (rubrica cisterciensis)
-@Sancti/12-25:Versum 2
 
 [Ant 1]
 Propter nímiam * caritátem suam, qua diléxit nos Deus, Fílium suum misit in similitúdinem carnis peccáti, allelúja.
@@ -45,9 +31,6 @@ Exsultábunt ómnia ligna * silvárum ante fáciem Dómini, quóniam venit.;;95
 In princípio, * et ante sǽcula Deus erat Verbum, et ipse natus est hódie Salvátor mundi.;;96
 Ante lucíferum génitus, * et ante sǽcula, Dóminus Salvátor noster hódie nasci dignátus est.;;97
 Nato Dómino, * Angelórum chorus canébat, dicens: Salus Deo nostro, sedénti super thronum, et Agno.;;98
-
-[Nocturn 3 Versum] (nisi rubrica cisterciensis)
-@Sancti/12-25:Versum 2
 
 [Responsory1]
 R. Ecce Agnus Dei, ecce qui tollit peccáta mundi: ecce de quo dicébam vobis: Qui post me venit, ante me factus est: 
@@ -100,20 +83,8 @@ R. Jacébat in præsépio, et fulgébat in cælo.
 &Gloria
 R. Jacébat in præsépio, et fulgébat in cælo.
 
-[Lectio7]
-Léctio sancti Evangélii secúndum Lucam
-!Luc 2:21
-In illo témpore: Postquam consummáti sunt dies octo, ut circumciderétur Puer: vocátum est nomen ejus Jesus. Et réliqua.
-_
-Homilía sancti Ambrósii Epíscopi
-!Liber 2 in cap. 2 Lucæ, circa medium
-Circumcíditur ítaque Puer. Quis est iste puer, nisi ille, de quo dictum est: Puer natus est nobis, Fílius datus est nobis? Factus est enim sub lege, ut eos, qui sub lege essent, lucrifáceret. Ut sísterent eum Dómino. Quid sit autem in Jerúsalem sisti Dómino, dícerem, nisi in Isaíæ comméntis ante dixíssem. Circumcísus enim vítiis, Domínico dignus judicátur obtútu; quia, Oculi Dómini super justos. Vides omnem legis véteris sériem fuísse typum futúri: nam et circumcísio purgatiónem signíficat delictórum.
-
 [Responsory7]
 @Sancti/12-25:Responsory6
-
-[Lectio8]
-Sed quóniam prona quadam cupiditáte peccándi, humánæ carnis et mentis fragílitas inextricabílibus vítiis implicátur, eo per octávum circumcisiónis diem culpæ totíus futúra purgátio, resurrectiónis præfigurabátur ætáte. Hoc est enim illud: Quia omne masculínum adapériens vulvam, sanctum Dómino vocábitur. Verbis enim legis promittebátur Vírginis partus. Et vere sanctus, quia immaculátus. Dénique ipsum esse, qui lege signétur, in eúndem modum ab Angelo repetíta verba declárant: Quod nascétur, inquit, Sanctum, vocábitur Fílius Dei.
 
 [Responsory8]
 R. Nésciens Mater Virgo virum, péperit sine dolóre: 
@@ -122,10 +93,6 @@ V. Domus pudíci péctoris templum repénte fit Dei: intácta nésciens virum, v
 R. Salvatórem sæculórum, ipsum Regem Angelórum, sola Virgo lactábat úbere de cælo pleno.
 &Gloria
 R. Salvatórem sæculórum, ipsum Regem Angelórum, sola Virgo lactábat úbere de cælo pleno.
-
-[Lectio9]
-Solus enim per ómnia ex natis de fémina sanctus Dóminus Jesus, qui terrénæ contágia corruptélæ, immaculáti partus novitáte non sénserit, et cælésti majestáte depúlerit. Nam si lítteram sequámur: quómodo sanctus omnis másculus, cum multos sceleratíssimos fuísse non láteat? Numquid sanctus Achab? numquid sancti pseudoprophétæ, quos ad Elíæ preces ultor cæléstis injúriæ ignis absúmpsit? Sed ille sanctus, quem in figúra futúri mystérii pia legis divínæ præscrípta signábant; eo quod solus sanctæ Ecclésiæ vírginis ad generándos pópulos Dei, immaculátæ fecunditátis aperíret genitále secrétum.
-&teDeum
 
 [Ant Laudes]
 @:Ant Vespera:s/;;.*//g

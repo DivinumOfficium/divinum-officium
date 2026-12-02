@@ -1,0 +1,9 @@
+[Lectio10] (rubrica tridentina)
+@Sancti/01-03:Lectio8: s/Infatti.*//s
+
+[Lectio11] (rubrica tridentina)
+@Sancti/01-03:Lectio8: s/.* (Infatti)/$1/s s/$/~/s
+@Sancti/01-03:Lectio9: s/ Infatti.*//s
+
+[Lectio12] (rubrica tridentina)
+@Sancti/01-03:Lectio9: s/.* (Infatti)/$1/s

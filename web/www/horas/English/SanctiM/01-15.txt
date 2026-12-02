@@ -1,0 +1,9 @@
+[Lectio5]
+@Sancti/01-15:Lectio4: s/They met.*//
+
+[Lectio6]
+@Sancti/01-15:Lectio4: s/.*(They met)/$1/ s/$/~/
+@Sancti/01-15:Lectio5: s/At break.*//
+
+[Lectio7]
+@Sancti/01-15:Lectio5: s/.*(At break)/$1/

@@ -1,0 +1,9 @@
+[Lectio11]
+@Sancti/01-05:Lectio9: s/He seemeth//s
+
+[Lectio12_]
+We can also put it this way: that in the same words, according to the Hebrew truth, it is written in Isaiah: “A rod will come forth from the root of Jesse, and the Nazarene will ascend from its root.”
+
+[Lectio12]
+@Sancti/01-05:Lectio9: s/.*(He seemeth)/$1/s s/$/~/
+@:Lectio12_

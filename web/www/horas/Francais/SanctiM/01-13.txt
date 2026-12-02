@@ -1,0 +1,9 @@
+[Lectio10]
+@Sancti/01-13:Lectio8:s/Car .*//s
+
+[Lectio11]
+@Sancti/01-13:Lectio8:s/.* Car /Car /s s/$/~/
+@Sancti/01-13:Lectio9:s/Pourquoi .*//s
+
+[Lectio12]
+@Sancti/01-13:Lectio9:s/.* Pourquoi /Pourquoi /s

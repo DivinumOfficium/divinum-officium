@@ -6,3 +6,9 @@ Tre sono i done * che offrirono i Magi al Signore, oro, incenso e mirra: al Figl
 
 [Ant Matutinum 3N]
 Verranno a te * qui ti calunniavano, ed adoreranno le impronte dei tuoi piedi.
+
+[Lectio9]
+@Sancti/01-06:Lectio7:s/Perché .*//s
+
+[Lectio10]
+@Sancti/01-06:Lectio7:s/.(Perché)/$1/s

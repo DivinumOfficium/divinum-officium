@@ -1,0 +1,6 @@
+[Lectio11]
+@Sancti/01-05:Lectio9: s/Slovo//s
+
+[Lectio12]
+@Sancti/01-05:Lectio9: s/.*(Slovo)/$1/s s/$/~/
+@:Lectio12_

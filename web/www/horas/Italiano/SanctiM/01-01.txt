@@ -5,3 +5,17 @@ La verità *  germoglia dalla terra:  e la giustizia si mostra dal cielo.;;84
 
 [Ant Matutinum 3N]
 Beato il seno * che ti ha portato, e beate le mammelle che ti hanno allattato, Signore e Salvatore del mondo, alleluia.;;263;264;265
+
+[Lectio9]
+@Sancti/01-01:Lectio7:s/Vedi .*//s
+
+[Lectio10]
+@Sancti/01-01:Lectio7:s/.* Vedi /Vedi /s s/$/~/
+@Sancti/01-01:Lectio8:s/E che .*//s
+
+[Lectio11]
+@Sancti/01-01:Lectio8:s/.* E che /E che /s s/$/~/
+@Sancti/01-01:Lectio9:s/Perché .*//s
+
+[Lectio12]
+@Sancti/01-01:Lectio9:s/.* Perché /Perché /s

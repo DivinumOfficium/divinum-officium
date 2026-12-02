@@ -1,0 +1,13 @@
+[Lectio9]
+@Sancti/01-01:Lectio7:s/Vous .*//s
+
+[Lectio10]
+@Sancti/01-01:Lectio7:s/.* Vous /Vous /s s/$/~/
+@Sancti/01-01:Lectio8:s/Que .*//s
+
+[Lectio11]
+@Sancti/01-01:Lectio8:s/.* Que /Que /s s/$/~/
+@Sancti/01-01:Lectio9:s/Si .*//s
+
+[Lectio12]
+@Sancti/01-01:Lectio9:s/.* Si /Si /s

@@ -1,0 +1,9 @@
+[Lectio10] (rubrica tridentina)
+@Sancti/01-03:Lectio8: s/For.*//s
+
+[Lectio11] (rubrica tridentina)
+@Sancti/01-03:Lectio8: s/.* (For)/$1/s s/$/~/s
+@Sancti/01-03:Lectio9: s/ The.*//s
+
+[Lectio12] (rubrica tridentina)
+@Sancti/01-03:Lectio9: s/.* (The)/$1/s
