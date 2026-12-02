@@ -1,0 +1,5 @@
+[Lectio9]
+@Sancti/01-02:Lectio7: s/Quante.*//
+
+[Lectio10]
+@Sancti/01-02:Lectio7: s/.*(Quante)/$1/s

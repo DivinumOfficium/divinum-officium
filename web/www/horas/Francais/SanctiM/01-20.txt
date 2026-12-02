@@ -1,0 +1,6 @@
+[Lectio5]
+@Sancti/01-20:Lectio4_: s/Enfin.*/~/
+
+[Lectio6]
+@Sancti/01-20:Lectio4_media: s/Therefore.*/~/
+@Sancti/01-20:Lectio4_: s/.*(Enfin)/$1/

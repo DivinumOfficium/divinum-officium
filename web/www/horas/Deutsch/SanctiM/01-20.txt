@@ -1,0 +1,6 @@
+[Lectio5]
+@Sancti/01-20:Lectio4_: s/Schließlich.*//
+
+[Lectio6]
+@Sancti/01-20:Lectio4_media: s/Infolgedessen.*/~/
+@Sancti/01-20:Lectio4_: s/.*(Schließlich)/$1/

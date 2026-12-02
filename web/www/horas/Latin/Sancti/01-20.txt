@@ -13,8 +13,19 @@ vide C3;
 [Oratio]
 @Commune/C2::s/beáti N\. Mártyris tui atque Pontíficis/beatórum Mártyrum tuórum Fabiáni et Sebastiáni/
 
-[Lectio4]
+[Lectio4_]
 Fabiánus Románus, a Maximíno usque ad Décium regens Ecclésiam, septem diáconis regiónes divísit, qui páuperum curam habérent. Tótidem subdiáconos creávit, qui res gestas Mártyrum a septem notáriis scriptas collígerent. Idem státuit, ut quotánnis féria quinta in Cœna Dómini, vétere combústo, chrisma renovarétur. Dénique décimo tértio Kaléndas Februárii in persecutióne Décii martýrio coronátus, in cœmetério Callísti via Appia sepelítur, cum sedísset annos quíndecim, dies quátuor. Hic fecit ordinatiónes quinque mense Decémbri, quibus creávit presbýteros vigínti duos, diáconos septem, epíscopos per divérsa loca úndecim.
+
+[Lectio4_media]
+Eo Pontifice in Africa excitata est hæresis a Novato, contendente apostatas pœnitentes ab Ecclesia recipiendos non esse. Quamobrem Romæ postea concilio coacto sexaginta episcoporum, Novatus damnatus est, et una condemnatus error Helchesetarum, qui affirmabant Christum in tormentis ore negari posse sine peccato, modo corde credas.
+
+[Lectio4]
+@:Lectio4_
+
+[Lectio4] (rubrica 1570)
+@:Lectio4_: s/Dénique.*/~/
+@:Lectio4_media: s/$/~/
+@:Lectio4_: s/.*(Dénique)/$1/
 
 [Lectio5]
 Sebastiánus ex patre Narbonénsi, matre Mediolanénsi natus, ob géneris nobilitátem et virtútem Diocletiáno carus fuit. Dux primæ cohórtis, Christiános, quorum fidem clam colébat, ópera et facultátibus adjuvábat; et qui ex eis tormentórum vim reformidáre videbántur, cohortatióne sic confirmábat, ut pro Jesu Christo multi se ultro tortóribus offérrent. In illis fuére Marcus et Marcelliánus fratres, qui Romæ in custódia erant apud Nicóstratum: cujus uxor Zoë vocem, quam amíserat, Sebastiáni oratióne recuperávit. Quibus Diocletiáno delátis, Sebastiánum accérsit, et veheméntius objurgátum ómnibus artifíciis a Christi fide conátur avértere. Sed cum nihil nec pollicéndo, nec terréndo profíceret, ad palum alligátum sagíttis confígi jubet.

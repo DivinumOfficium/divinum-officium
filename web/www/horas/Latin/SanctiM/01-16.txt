@@ -1,0 +1,20 @@
+@Sancti/01-16
+
+[Rule] (rubrica 1617)
+vide C2b-1;
+12 lectiones
+
+[Lectio5]
+@Sancti/01-16:Lectio4
+
+[Lectio6]
+@Sancti/01-16:Lectio5
+
+[Lectio7]
+@Sancti/01-16:Lectio6: s/Scripsit.*//
+
+[Lectio8]
+@Sancti/01-16:Lectio6: s/.*(Scripsit)/$1/
+
+[Responsory8] (rubrica 1617)
+@CommuneM/C2

@@ -1,0 +1,13 @@
+[Lectio9]
+@Sancti/01-01:Lectio7:s/Así .*//s
+
+[Lectio10]
+@Sancti/01-01:Lectio7:s/.* Así /Así /s s/$/~/
+@Sancti/01-01:Lectio8:s/Que Él .*//s
+
+[Lectio11]
+@Sancti/01-01:Lectio8:s/.* Que Él /Que Él /s s/$/~/
+@Sancti/01-01:Lectio9:s/Y a .*//s
+
+[Lectio12]
+@Sancti/01-01:Lectio9:s/.* Y a /Y a /s

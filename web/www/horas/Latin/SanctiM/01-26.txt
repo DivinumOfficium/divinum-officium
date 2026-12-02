@@ -1,0 +1,18 @@
+@Sancti/01-26
+
+[Rule] (rubrica 1617)
+vide C2-1;
+12 lectiones
+In 3 Nocturno lectiones ex Commune in 4 loco
+
+[Lectio5]
+@Sancti/01-26:Lectio4: s/Cumque.*//s
+
+[Lectio6]
+@Sancti/01-26:Lectio4: s/.*(Cumque)/$1/s
+
+[Lectio7]
+@CommuneM/C2:Lectio5 in 2 loco
+
+[Lectio8]
+@CommuneM/C2:Lectio6 in 2 loco

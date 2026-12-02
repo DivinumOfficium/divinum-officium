@@ -1,0 +1,13 @@
+[Lectio9]
+@Sancti/01-01:Lectio7:s/Man .*//s
+
+[Lectio10]
+@Sancti/01-01:Lectio7:s/.* Man /Man /s s/$/~/
+@Sancti/01-01:Lectio8:s/Daß .*//s
+
+[Lectio11]
+@Sancti/01-01:Lectio8:s/.* Daß /Daß /s s/$/~/
+@Sancti/01-01:Lectio9:s/Denn .*//s
+
+[Lectio12]
+@Sancti/01-01:Lectio9:s/.* Denn /Denn /s

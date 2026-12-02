@@ -1,0 +1,17 @@
+@Sancti/01-22
+
+[Rule] (rubrica 1617)
+vide C3;
+12 lectiones
+
+[Lectio5]
+@Sancti/01-22:Lectio4: s/Ubi.*//
+
+[Lectio6]
+@Sancti/01-22:Lectio4: s/.*(Ubi)/$1/
+
+[Lectio7]
+@Sancti/01-22:Lectio5
+
+[Lectio8]
+@Sancti/01-22:Lectio6

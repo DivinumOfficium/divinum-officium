@@ -1,0 +1,9 @@
+[Lectio10] (rubrica tridentina)
+@Sancti/01-03:Lectio8: s/En.*//s
+
+[Lectio11] (rubrica tridentina)
+@Sancti/01-03:Lectio8: s/.* (En)/$1/s s/$/~/s
+@Sancti/01-03:Lectio9: s/ Les Apôtres.*//s
+
+[Lectio12] (rubrica tridentina)
+@Sancti/01-03:Lectio9: s/.* (Les Apôtres)/$1/s

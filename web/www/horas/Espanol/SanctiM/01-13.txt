@@ -1,0 +1,9 @@
+[Lectio10]
+@Sancti/01-13:Lectio8:s/Ya que .*//s
+
+[Lectio11]
+@Sancti/01-13:Lectio8:s/.* Ya que /Ya que /s s/$/~/
+@Sancti/01-13:Lectio9:s/¿Por .*//s
+
+[Lectio12]
+@Sancti/01-13:Lectio9:s/.* ¿Por /¿Por /s

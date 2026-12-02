@@ -1,0 +1,9 @@
+[Lectio5]
+@Commune/C2:Lectio4:s/Daß man .*//s
+
+[Lectio6]
+@Commune/C2:Lectio4:s/.* Daß man /Daß man /s s/$/~/
+@Commune/C2:Lectio5:s/Denn woran .*//s
+
+[Lectio7]
+@Commune/C2:Lectio5:s/.* Denn woran /Denn woran /s

@@ -1,0 +1,9 @@
+[Lectio5]
+@Sancti/01-15:Lectio4: s/Bien.*//
+
+[Lectio6]
+@Sancti/01-15:Lectio4: s/.*(Bien)/$1/ s/$/~/
+@Sancti/01-15:Lectio5: s/Au point.*//
+
+[Lectio7]
+@Sancti/01-15:Lectio5: s/.*(Au point)/$1/

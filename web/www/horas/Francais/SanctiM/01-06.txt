@@ -1,0 +1,5 @@
+[Lectio9]
+@Sancti/01-06:Lectio7:s/Sans .*//s
+
+[Lectio10]
+@Sancti/01-06:Lectio7:s/.(Sans)/$1/s
