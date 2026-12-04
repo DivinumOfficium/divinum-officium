@@ -16,19 +16,19 @@ Sabbato = Levez-vous, Seigneur, * qui jugez la terre et donnez rétribution aux 
 
 [Tertia]
 Dominica = Alléluia, * conduisez-moi, Seigneur, dans la voie de vos commandements, alléluia, alléluia.
-118(33-48), 118(49-64), 118(65-80)
+118(33-48),118(49-64),118(65-80)
 Feria II = Ma lumière * et mon salut, c’est le Seigneur.
 26(1-6), 26(7-14), 27
 Feria III = Il m’a regardé * et il a exaucé ma prière, le Seigneur.
-39(2-9), 39(10-14), 39(15-18)
+39(2-9),39(10-14), 39(15-18)
 Feria IV = Dieu m’aide * et le Seigneur est le soutien de mon âme.
 53, 54(2-16), 54(17-24)
 Feria V = Que Dieu est bon * pour Israël, pour ceux qui ont le cœur droit !
 72(1-9), 72(10-17), 72(18-28)
 Feria VI = Réveillez, Seigneur, * votre puissance, pour nous sauver.
-79(2-8), 79(9-20), 81
+79(2-8),79(9-20), 81
 Sabbato = Que mon cri, * Seigneur, arrive jusqu’à vous, et ne détournez pas de moi votre face.
-101(2-13), 101(14-23), 101(24-29)
+101(2-13),101(14-23),101(24-29)
 
 [Sexta]
 Dominica = Alléluia, * je suis vôtre, gardez-moi sauf, Seigneur, alléluia, alléluia.
@@ -64,19 +64,26 @@ Sabbato = Ne vous taisez pas, ô Dieu, * car ils m’ont entouré de paroles de 
 
 [Completorium]
 Dominica = Ayez pitié * de moi, Seigneur, et exaucez ma prière.
-4, 90, 133
+4,90,133
 Feria II = Sauvez-moi, * Seigneur, dans votre miséricorde.
-6, 7(2-10), 7(11-18)
+6,7(2-10),7(11-18)
 Feria III = C’est vous, Seigneur, * qui nous sauverez et nous garderez pour l’éternité.
-11, 12, 15
+11,12,15
 Feria IV = L’Ange du Seigneur s’intéressera * à ceux qui le révèrent et les sauvera.
-33(2-11), 33(12-23), 60
+33(2-11),33(12-23),60
 Feria V = Soyez mon secours * et mon libérateur, Seigneur.
-69, 70(1-12), 70(13-24)
+69,70(1-12),70(13-24)
 Feria VI = Avec ma voix, * vers le Seigneur j’ai crié, et que Dieu n’oublie point de faire miséricorde.
-76(2-13), 76(14-21), 85
+76(2-13),76(14-21),85
 Sabbato = Qu’elle vienne, ma prière, * devant vous, Seigneur.
-87, 102(1-12), 102(13-22)
+87,102(1-12),102(13-22)
+
+[AdvOP]
+1 = Venez et délivrez-nous, ô notre Dieu.
+@:Adv46:3
+3 = Réveillez votre puissance, Seigneur, et venez nous sauver.
+4 =
+5 = Par votre avènement, délivrez-nous, Seigneur.
 
 [Adv1]
 1 = En ce jour, * les monts distilleront la douceur, et les collines ruisselleront de lait et de miel, alléluia.
@@ -115,7 +122,7 @@ Sabbato = Qu’elle vienne, ma prière, * devant vous, Seigneur.
 
 [Adv43]
 1 = Cieux, répandez d’en haut votre rosée * et que les nuées fassent pleuvoir le Juste. Que la terre s’ouvre et qu’elle produise le Sauveur.
-2 = Envoyez, Seigneur, l’Agneau * Dominateur de la terre, * de Pétra du désert à la montagne de Sion.
+2 = Envoyez, Seigneur, l’Agneau * Dominateur de la terre, de Pétra du désert à la montagne de Sion.
 3 = Afin que nous connaissions, Seigneur, * votre voie sur la terre, et votre salut parmi toutes les nations.
 4 = Récompensez, Seigneur, * ceux qui vous attendent, afin que vos prophètes soient reconnus fidèles.
 5 = La loi a été donnée par Moïse, * la grâce et la vérité sont venues par Jésus-Christ.
@@ -155,12 +162,43 @@ Sabbato = Qu’elle vienne, ma prière, * devant vous, Seigneur.
 4 = 
 5 = Par les armes de la justice, * de la force de Dieu recommandons- nous nous-mêmes en grande patience.
 
+[Quad] (rubrica cisterciensis)
+1 =
+2 = Faites-vous * plutôt des trésors dans le ciel, là où il n’y a pas de mites ni de rouille qui dévorent.
+3 = Ce n’est pas seulement de pain * que vit l’homme, mais de toute parole qui sort de la bouche de Dieu.
+4 = Recommandons-nous, nous-mêmes, * par une grande patience, par beaucoup de jeûnes et par les armes de la justice.
+5 = Par les armes de la justice * et la puissance de Dieu, recommandons-nous nous-mêmes par une grande patience.
+
 [Quad5_]
 1 = Délivrez-moi, Seigneur, * et placez-moi près de vous, et qu’alors n’importe quelle main combatte contre moi.
 2 = Vous avez jugé, Seigneur, * la cause de mon âme, défenseur de ma vie, Seigneur mon Dieu.
-3 = Mon peuple, * que t’ai-je fait ? en quoi t’ai-je fait de la peine ? Réponds-moi.
-4 = 
+3 = Mon peuple, * que t’ai-je fait ? En quoi t’ai-je fait de la peine ? Réponds-moi.
+4 =
 5 = Rend-on * le mal pour le bien, puisqu’ils ont creusé une fosse pour mon âme ?
+
+[Quad5 OP1]
+1 = Les âmes des impies frémissaient de rage contre moi : et mon cœur a été accablé à leur sujet.
+
+[Quad5 OP]
+@:Quad5 OP1
+@:Quad5_:2-5
+
+[Quad5 Cist2]
+2 = Voyez, Seigneur, * mon affliction, parce que mon ennemi s’est élevé.
+
+[Quad5 Cist]
+1 =
+@:Quad5 Cist2
+@:Quad5_:2
+@:Quad5_:3
+@:Quad5_:5
+
+[Quad5]
+@:Quad5_
+(sed rubrica cisterciensis)
+@:Quad5 Cist
+(sed rubrica praedicatorum)
+@:Quad5 OP
 
 [Pasch]
 Alléluia, * alléluia, alléluia.
@@ -177,38 +215,58 @@ Alléluia, * alléluia, alléluia.
 Alléluia, * alléluia, alléluia, alléluia, alléluia, alléluia, alléluia.
 
 [Tridentinum]
-Prima Dominica=Alléluia * alléluia, alléluia.;;53, 117, 118(1-16), 118(17-32)
-Prima Dominica SQP=;;53, 92, 118(1-16), 118(17-32)
-Prima Feria II=Heureux ceux * qui marchent dans la loi du Seigneur.;;53, 23, 118(1-16), 118(17-32)
-Prima Feria III=Heureux ceux * qui marchent dans la loi du Seigneur.;;53, 24, 118(1-16), 118(17-32)
-Prima Feria IV=Heureux ceux * qui marchent dans la loi du Seigneur.;;53, 25, 118(1-16), 118(17-32)
-Prima Feria V=Heureux ceux * qui marchent dans la loi du Seigneur.;;53, 22, 118(1-16), 118(17-32)
-Prima Feria VI=Heureux ceux * qui marchent dans la loi du Seigneur.;;53, 21, 118(1-16), 118(17-32)
-Prima Sabbato=Heureux ceux * qui marchent dans la loi du Seigneur.;;53, 118(1-16), 118(17-32)
-Prima Festis=Alléluia * Alléluia, alléluia.;;53, 118(1-16), 118(17-32)
-Tertia Dominica=Alléluia * alléluia, alléluia.;;118(33-48), 118(49-64), 118(65-80)
-Tertia Feria=Conduisez-moi * dans le sentier de Vos commandements.;;118(33-48), 118(49-64), 118(65-80)
+Prima Dominica=Alléluia * alléluia, alléluia.;;53,117,118(1-16),118(17-32)
+Prima Dominica SQP=;;53,92,118(1-16),118(17-32)
+Prima Feria II=Heureux ceux * qui marchent dans la loi du Seigneur.;;53,23,118(1-16),118(17-32)
+Prima Feria III=Heureux ceux * qui marchent dans la loi du Seigneur.;;53,24,118(1-16),118(17-32)
+Prima Feria IV=Heureux ceux * qui marchent dans la loi du Seigneur.;;53,25,118(1-16),118(17-32)
+Prima Feria V=Heureux ceux * qui marchent dans la loi du Seigneur.;;53,22,118(1-16),118(17-32)
+Prima Feria VI=Heureux ceux * qui marchent dans la loi du Seigneur.;;53,21,118(1-16),118(17-32)
+Prima Sabbato=Heureux ceux * qui marchent dans la loi du Seigneur.;;53,118(1-16),118(17-32)
+Prima Festis=Alléluia * Alléluia, alléluia.;;53,118(1-16),118(17-32)
+Tertia Dominica=Alléluia * alléluia, alléluia.;;118(33-48),118(49-64),118(65-80)
+Tertia Feria=Conduisez-moi * dans le sentier de Vos commandements.;;118(33-48),118(49-64),118(65-80)
 Sexta Dominica=Alléluia * alléluia, alléluia.;;118(81-96), 118(97-112), 118(113-128)
 Sexta Feria=Aidez-moi, * et je serai sauvé, ô Seigneur.;;118(81-96), 118(97-112), 118(113-128)
 Nona Dominica=Alléluia * alléluia, alléluia.;;118(129-144), 118(145-160), 118(161-176)
-Nona Feria=Regardez-moi et ayez pitié de moi, ô Seigneur.;;118(129-144), 118(145-160), 118(161-176)
-Completorium=Ayez pitié de moi, * Seigneur, et exaucez ma prière.;;4, 30(2-6), 90, 133
+Nona Feria=Regardez-moi * et ayez pitié de moi, ô Seigneur.;;118(129-144), 118(145-160), 118(161-176)
+Completorium=Ayez pitié de moi, * Seigneur, et exaucez ma prière.;;4,30(2-6),90,133
 
 [Monastic_]
-Prima Dominica=Alléluia * alléluia, alléluia (alléluia).;;118(1-8), 118(9-16), 118(17-24), 118(25-32)
-Prima Feria II=Servez le Seigneur avec crainte, * et réjouissez-vous en Lui avec tremblement.;;1, 2, 6
-Prima Feria III=Dieu est un juste juge, * fort et patient : est-ce que sa colère subsisterait tous les jours ?;;7, 8, 9(2-19)
-Prima Feria IV=Levez-vous, * Seigneur, que l’homme n’ait pas le dessus.;;9(20-39), 10, 11
-Prima Feria V=Je chanterai * le Seigneur qui m’accorde tant de biens.;;12, 13, 14
-Prima Feria VI=Vous n’avez pas besoin de mes biens, * en vous j’ai espéré, gardez-moi, Seigneur.;;15, 16, 17(2-25)
-Prima Sabbato=Le Seigneur est vivant, * et béni est Dieu qui m’a sauvé.;;17(26-51), 18, 19
-Prima Festis=Alléluia * alléluia, alléluia (alléluia).;;118(1-8), 118(9-16), 118(17-24), 118(25-32)
-Tertia Dominica=Alléluia * alléluia, alléluia (alléluia).;;118(33-40), 118(41-48), 118(49-56)
-Tertia Feria II=Aidez-moi, * et je serai sauvé, ô Seigneur.;;118(105-112), 118(113-120), 118(121-128)
-Tertia Feria=J’ai crié, * et Il m’a exaucé.;;119, 120, 121
-Sexta Dominica=Alléluia, * alléluia, alléluia (alléluia).;;118(57-64), 118(65-72), 118(73-80)
-Sexta Feria II=Regardez-moi et ayez pitié de moi, ô Seigneur.;;118(129-136), 118(137-144), 118(145-152)
-Sexta Feria=Vous qui habitez dans les cieux, * ayez pitié de nous.;;122, 123, 124
-Nona Dominica=Alléluia, * alléluia, alléluia (alléluia).;;118(81-88), 118(89-96), 118(97-104)
-Nona Feria II=Que Votre main s’étende pour me sauver, * car j’ai choisi Vos commandements.;;118(153-160), 118(161-168), 118(169-176)
-Nona Feria=Heureux tous ceux * qui craignent le Seigneur.;;125, 126, 127
+Prima Dominica=Alléluia * alléluia, alléluia (alléluia).;;118(1-8),118(9-16),118(17-24),118(25-32)
+Prima Feria II=Servez le Seigneur avec crainte, * et réjouissez-vous en Lui avec tremblement.;;1,2,6
+Prima Feria III=Dieu est un juste juge, * fort et patient : est-ce que sa colère subsisterait tous les jours ?;;7,8,9(2-19)
+Prima Feria IV=Levez-vous, * Seigneur, que l’homme n’ait pas le dessus.;;9(20-39),10,11
+Prima Feria V=Je chanterai * le Seigneur qui m’accorde tant de biens.;;12,13,14
+Prima Feria VI=Vous n’avez pas besoin de mes biens, * en vous j’ai espéré, gardez-moi, Seigneur.;;15,16,17(2-25)
+Prima Sabbato=Le Seigneur est vivant, * et béni est Dieu qui m’a sauvé.;;17(26-51),18,19
+Prima Festis=Alléluia * alléluia, alléluia (alléluia).;;118(1-8),118(9-16),118(17-24),118(25-32)
+Tertia Dominica=Alléluia * alléluia, alléluia (alléluia).;;118(33-40),118(41-48),118(49-56)
+Tertia Feria II=Aidez-moi, * et je serai sauvé, ô Seigneur.;;118(105-112),118(113-120),118(121-128)
+Tertia Feria=J’ai crié, * et Il m’a exaucé.;;119,120,121
+Sexta Dominica=Alléluia, * alléluia, alléluia (alléluia).;;118(57-64),118(65-72),118(73-80)
+Sexta Feria II=Regardez-moi * et ayez pitié de moi, ô Seigneur.;;118(129-136),118(137-144),118(145-152)
+Sexta Feria=Vous qui habitez dans les cieux, * ayez pitié de nous.;;122,123,124
+Nona Dominica=Alléluia, * alléluia, alléluia (alléluia).;;118(81-88),118(89-96),118(97-104)
+Nona Feria II=Que Votre main, * Seigneur, s’étende pour me sauver, car j’ai choisi Vos commandements.;;118(153-160),118(161-168),118(169-176)
+(sed rubrica Barroux)
+Nona Feria II= Que Votre main, * Seigneur, s’étende pour me sauver, car j’ai désiré Vos commandements.;;118(153-160),118(161-168),118(169-176)
+Nona Feria=Heureux tous ceux * qui craignent le Seigneur.;;125,126,127
+
+[Cistercian_]
+Prima Feria II= Servez * le Seigneur dans la crainte.;;1,2,6
+Prima Feria III= Seigneur, * mon Dieu, c’est en vous que j’ai mis mon espérance.;;7,8,9(2-19)
+Prima Feria V= Illuminez * mes yeux, Seigneur.;;12,13,14
+Prima Feria VI= Gardez-moi, * Seigneur, car j’ai mis mon espérance en vous.;;15,16,17(2-25)
+
+[Monastic]
+@:Monastic_
+Completorium=;;4,90,133
+
+[Monastic] (rubrica cisterciensis)
+@:Monastic_:1
+@:Cistercian_:1-2
+@:Monastic_:4
+@:Cistercian_:3-4
+@:Monastic_:7-18
+Completorium=;;4,90,133
