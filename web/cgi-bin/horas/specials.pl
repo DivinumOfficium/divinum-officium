@@ -28,9 +28,10 @@ sub specials {
   if ($column == 1) {
     my $r = $w{Rule};
     $r =~ s/\s*$//;
-    $r =~ s/\n/ /sg;
-    $buildscript =
-      setfont($largefont, "$hora $date1") . "\n" . setfont($smallblack, "$dayname[1] ~ $dayname[2] : $r") . "\n";
+    $r =~ s/\n/ : /sg;
+    $r = ":: $r ::" if $r;
+    $buildscript = setfont($largefont, "$hora $date1") . "\n" . setfont($smallblack, "$dayname[1]") . "\n";
+    $buildscript .= setfont($smallblack, "$dayname[2]\n $r") . "\n" if $dayname[2];
   }
 
   my $i = $hora eq 'Laudes' ? ' 2' : $hora eq 'Vespera' ? " $vespera" : '';
@@ -335,14 +336,14 @@ sub specials {
           push(@s, '$ant Salve Regina');
         }
       }
-      push(@s, '&Divinum_auxilium');
+      push(@s, '&Divinum_auxilium') unless $version =~ /^Ordo Praedicatorum/;
       next;
     }
 
     #flag for Litaniae majores for St Marks day: for Easter Sunday (in 1960 also from Easter Monday) to Tuesday,
     my $flag = 0;
 
-    if ($votive eq 'Hodie') {
+    if (!$votive || $votive eq 'Hodie') {
       if ($month == 4 && $day == 25 && ($dayname[0] !~ /Pasc0/ || $dayofweek > 1)) { $flag = 1; }
       if ($month == 4 && $day == 27 && $dayname[0] =~ /Pasc0/ && $dayofweek == 2) { $flag = 1; }    #25 Sunday
       if ($version !~ /1960/ && $month == 4 && $day == 25 && $dayname[0] =~ /Pasc0/ && $dayofweek == 1) { $flag = 1; }
@@ -420,7 +421,7 @@ sub setcomment {
   my $prefix = shift;
 
   if ($ind > -1) {
-    if ($comment =~ /Source/i && $votive && $votive !~ /hodie/i) { $ind = 7; }
+    if ($comment =~ /Source/i && $votive && $votive ne 'Hodie') { $ind = 7; }
     $label = translate($label, $lang);
     my %comm = %{setupstring($lang, 'Psalterium/Comment.txt')};
     my @comm = split("\n", $comm{$comment});
@@ -439,7 +440,7 @@ sub setcomment {
 #*** getproprium($name, $lang, $flag, $buidflag)
 # returns $name item from tempora or sancti file
 # if $flag and no item in the proprium checks commune
-# if buildflag is set adds a composing libe to building scrip
+# if buildflag is set adds a composing line to building scrip
 sub getproprium {
 
   my $name = shift;
@@ -535,7 +536,7 @@ sub checkmtv {
   my $version = shift;
   my $winner = shift;
   my %winner = %$winner;
-  ($version =~ /1955|196/ || $winner{Rule} =~ /\;mtv/i) && $winner{Rule} =~ /C[45]/ ? '1' : '';
+  ($version =~ /1955|196[03]/ || $winner{Rule} =~ /\;mtv/i) && $winner{Rule} =~ /C[45]/ ? '1' : '';
 }
 
 #*** getanthoras($lang)
@@ -565,6 +566,12 @@ sub getanthoras {
     : 4;
   $ind++ if $ind < 3 && $version =~ /cist/i;    # Cistercian: shift by 1 except ad Nonam
   if (@ant > 3) { $ant = $ant[$ind]; }
+
+  if ($ant) {
+    my %comment = %{setupstring($lang, "Psalterium/Comment.txt")};
+    my @co = split("\n", $comment{"Source"});
+    setbuild("Antiphonas horas", $co[$c], "subst");
+  }
   return ($ant, $c);
 }
 
@@ -624,7 +631,6 @@ sub getantvers {
 sub getseant {
   my $lang = shift;
   my $w = '';
-
   my $key = sprintf("seant%02i-%02i", $month, $day);
 
   if (my ($d) = get_from_directorium('stransfer', $version, $key, $year)) {
@@ -722,7 +728,7 @@ sub checksuffragium {
     || ($octavcount || $commemoratio{Rank} =~ /octav/i)
 
     # Cistercian: minor Feasts of Apostles
-    || $version =~ /cist/i && $commune =~ /C1a?/i
+    || $version =~ /cist/i && $commune =~ /C1a?$/i
 
     # Cistercian: S. Augustine and Decollatio S. J.
     || $version =~ /cist/i && $winner =~ /08-2[89]/i
@@ -792,11 +798,17 @@ sub replaceNdot {
     $name = $c{Name};
   }
 
-  # Safeguard against Secreta / Postcommunio from missa; switch for Doctor Antiphone
+  # Safeguard against Secreta / Postcommunio from missa; switch for Doctor Antiphone or Viduae Invit
   my @name = split("\n", $name);
 
   if ($s =~ /^[OÓ],?\s|O Doctor optime/ && $name =~ /Ant\=/) {
+
+    # Doctor Antiphone: Casus vocativus
     @name = grep(/Ant\=/, @name);
+  } elsif ($s =~ /^L..*N\.\./ && $name =~ /Invit\=/) {
+
+    # Viduæ Invitatorium: Casus genetivus
+    @name = grep(/Invit\=/, @name);
   } else {
     @name = grep(/Oratio\=/, @name) unless $name !~ /Oratio\=/;
   }

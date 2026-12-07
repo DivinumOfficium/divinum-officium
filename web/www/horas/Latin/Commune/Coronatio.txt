@@ -1,7 +1,7 @@
 @Commune/C4b
 
 [Officium]
-Missa Votiva in Creatione et Coronatione Papae et in die anniversarii
+Missa Votiva in Creatione et Coronatione Papæ et in die anniversarii
 
 [Missa]
 Statuit (altera)
@@ -11,12 +11,12 @@ Gloria
 Credo
 Prefatio=Apostolis
 
-[Introitus]
-@Commune/C2
-
 [Oratio]
 Deus, ómnium fidélium pastor et rector, fámulum tuum N.p, quem pastórem Ecclésiæ tuæ præésse voluísti, propítius réspice: da ei, quǽsumus, verbo et exémplo, quibus præest, profícere; ut ad vitam, una cum grege sibi crédito, pervéniat sempitérnam.
 $Per Dominum
+
+[Introitus]
+@Commune/C2
 
 [Lectio]
 Léctio Epístolæ beáti Petri Apóstoli

@@ -1,0 +1,9 @@
+[Lectio5]
+@Sancti/01-18:Lectio4:s/ Quelle.*//
+
+[Lectio6]
+@Sancti/01-18:Lectio4:s/.* Quelle/Quelle/s s/$/~/
+@Sancti/01-18:Lectio5:s/ C’est donc .*//
+
+[Lectio7]
+@Sancti/01-18:Lectio5:s/.* C’est donc /C’est donc /

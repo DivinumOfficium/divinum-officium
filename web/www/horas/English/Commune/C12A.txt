@@ -1,11 +1,17 @@
 [Officium]
-Officium parvum Beatae Mariae Virginis Tempore Adventi
+Little Office of our Lady in Advent and on the Annunciation
 
-[Rank]
-Officium parvum Beatae Mariae Virginis Tempore Adventi;;Simplex;;1
+[Commemoratio]
+!Commemoration of the Saints
+Ant. Behold, the Lord shall come, and all his Saints with him: and there shall be in that day a great light, alleluia.
+V. Behold, the Lord shall appear upon a white cloud.
+R. And with him thousands of Saints.
+$Oremus
+v. Purify our consciences, we beseech thee, O Lord, by thy visitation: that Jesus Christ thy Son our Lord, when he cometh with all his Saints, may find in us a mansion prepared for himself:
+$Qui tecum
 
-[Ant Matutinum]
-@Commune/C11::s/After thy delivery.*\./The Angel of the Lord * announced unto Mary, and she conceived of the Holy Spirit./
+[Ant Matutinum 9]
+The Angel of the Lord * announced unto Mary, and she conceived of the Holy Spirit.;;97
 
 [Lectio1]
 !Luke 1:26-28

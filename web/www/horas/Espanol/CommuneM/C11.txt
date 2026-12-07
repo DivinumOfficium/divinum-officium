@@ -1,0 +1,5 @@
+[Lectio7]
+@Commune/C11:Lectio6:s/.Ave .*//s
+
+[Lectio8]
+@Commune/C11:Lectio6:s/.*(.Ave)/$1/s

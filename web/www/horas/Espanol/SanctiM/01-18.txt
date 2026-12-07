@@ -1,0 +1,9 @@
+[Lectio5]
+@Sancti/01-18:Lectio4:s/¿Qué.*//s
+
+[Lectio6]
+@Sancti/01-18:Lectio4:s/.* ¿Qué/¿Qué/s s/$/~/
+@Sancti/01-18:Lectio5:s/Bienaventurado.*//s
+
+[Lectio7]
+@Sancti/01-18:Lectio5:s/.* Bienaventurado/Bienaventurado/s

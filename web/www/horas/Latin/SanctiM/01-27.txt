@@ -1,7 +1,24 @@
 @Sancti/01-27
 
-[Responsory3]
+[Rule] (rubrica 1617)
+vide C4a;mtv
+12 lectiones
+In 3 Nocturno lectiones ex Communi in 3 loco
+
+[Responsory3] (nisi rubrica 1617)
 @Commune/C4a:Responsory8
+
+[Lectio5]
+@Sancti/01-27:Lectio4
+
+[Lectio6]
+@Sancti/01-27:Lectio5
+
+[Lectio7]
+@Sancti/01-27:Lectio6: s/Ejus.*//
+
+[Lectio8]
+@Sancti/01-27:Lectio6: s/.*(Ejus)/$1/
 
 [Ant 3] (nisi rubrica cisterciensis)
 @Commune/C4a:Ant 1:s/N\./Joánnes Chrysóstome/

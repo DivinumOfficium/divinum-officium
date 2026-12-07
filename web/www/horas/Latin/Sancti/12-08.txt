@@ -1,8 +1,10 @@
-[Rank]
-In Conceptione Immaculata Beatæ Mariæ Virginis;;Duplex I classis cum octava communi;;6.5;;ex C11
+[Officium]
+In Conceptione Immaculata Beatæ Mariæ Virginis
 
-[Rank] (rubrica 196)
-In Conceptione Immaculata Beatæ Mariæ Virginis;;Duplex I classis;;6.01;;ex C11
+[Rank]
+;;Duplex I classis cum octava communi;;6.5;;ex C11
+(sed rubrica 196)
+;;Duplex I classis;;6.01;;ex C11
 
 [Rule]
 ex C11;
@@ -60,7 +62,7 @@ Syrtes dolósas ámove,
 Fluctus tot inter, déviis
 Tutam reclúde sémitam.
 _
-Jesu, tibi sit glória,
+* Jesu, tibi sit glória,
 Qui natus es de Vírgine,
 Cum Patre, et almo Spíritu,
 In sempitérna sǽcula.
@@ -155,9 +157,8 @@ V. Est enim hæc speciósior sole, et luci comparáta invenítur púrior.
 R. Candor est lucis ætérnæ et spéculum sine mácula.
 
 [Lectio6]
-Ex Actis Pii Papæ noni
-_
-Deíparæ autem Vírginis in sua Conceptióne de tetérrimo humáni géneris hoste victóriam, quam divína elóquia, veneránda tradítio, perpétuus Ecclésiæ sensus, singuláris episcopórum ac fidélium conspirátio, insígnia quoque summórum Pontíficum acta atque constitutiónes mirífice jam illustrábant, Pius nonus Póntifex máximus totíus Ecclésiæ votis ánnuens státuit suprémo suo atque infallíbili oráculo solémniter proclamáre. Itaque sexto idus decémbris anni millésimi octingentésimi quinquagésimi quarti in basílica Vaticána, ingénti sanctæ Románæ Ecclésiæ patrum cardinálium et Episcopórum ex díssitis étiam regiónibus astánte cœtu, universóque plaudénte orbe, solémniter pronuntiávit et definívit: Doctrínam quæ tenet beatíssimam Vírginem Maríam in primo instánti suæ Conceptiónis fuísse, singulári Dei privilégio, ab omni originális culpæ labe præservátam immúnem, esse a Deo revelátam, ac proínde ab ómnibus fidélibus fírmiter constantérque credéndam.
+Ex Actis Pii Papæ IX
+Deíparæ autem Vírginis in sua Conceptióne de tetérrimo humáni géneris hoste victóriam, quam divína elóquia, veneránda tradítio, perpétuus Ecclésiæ sensus, singuláris episcopórum ac fidélium conspirátio, insígnia quoque summórum Pontíficum acta atque constitutiónes mirífice jam illustrábant, Pius nonus Póntifex máximus totíus Ecclésiæ votis ánnuens státuit suprémo suo atque infallíbili oráculo solémniter proclamáre. Itaque sexto idus decémbris anni millésimi octingentésimi quinquagésimi quarti in basílica Vaticána, ingénti sanctæ Románæ Ecclésiæ patrum cardinálium et Episcopórum ex díssitis étiam regiónibus astánte cœtu, universóque plaudénte orbe, solémniter pronuntiávit ac definívit: Doctrínam quæ tenet beatíssimam Vírginem Maríam in primo instánti suæ Conceptiónis fuísse, singulári Dei privilégio, ab omni originális culpæ labe præservátam immúnem, esse a Deo revelátam, ac proínde ab ómnibus fidélibus fírmiter constantérque credéndam.
 
 [Responsory6]
 R. Signum magnum appáruit in cælo: Múlier amícta sole, et luna sub pédibus ejus, 
@@ -194,7 +195,7 @@ R. Quia fecit mihi magna qui potens est, et sanctum nomen ejus.
 R. Quia fecit mihi magna qui potens est, et sanctum nomen ejus.
 
 [Lectio9]
-Sacerdótes justítia, et probátæ, immaculátæ ac sincéræ fídei exsultatióne splendidíssime indúito. Orthodóxis princípibus, qui præ omni púrpuræ aut auri splendóre, et præ margarítis ac lapídibus pretiósis, te nacti sunt diadéma et induméntum ac firmíssimum regni sui ornaméntum, in tranquíllo ac próspero statu sceptra dírige. Male fidas natiónes in te ac Deum ex te génitum blasphemántes, eórum pédibus sternens subícito; subjectúmque pópulum, ut secúndum Dei præcéptum in suávi obediéntiæ obséquio persevéret, confirmáto. Tuam hanc civitátem, quæ te tamquam turrim ac fundaméntum habet, victóriæ triúmphis coronáto, et fortitúdine circumcíngens custódito Dei habitatiónem, templi decórem semper conserváto; laudatóres tuos ab omni discrímine et ánimi angóre éxime; captívis redemptiónem tribúito; peregrínis tecto et quovis præsídio destitútis, solámen te éxhibe. Univérso mundo auxiliatrícem manum tuam pórrige, ut in lætítia et exsultatióne solemnitátes tuas simul cum ista, quam modo celebrámus, festivitáte splendidissímo éxitu transigámus, in Christo Jesu universórum Rege ac vero Deo nostro, cui glória et fortitúdo una cum sancto vitǽque princípio Patre, et coætérno et consubstantiáli et conregnánte Spíritu, nunc et semper et in sǽcula sæculórum. Amen.
+Sacerdótes justítia, et probátæ, immaculátæ ac sincéræ fídei exsultatióne splendidíssime indúito. Orthodóxis princípibus, qui præ omni púrpuræ aut auri splendóre, et præ margarítis ac lapídibus pretiósis, te nacti sunt diadéma et induméntum ac firmíssimum regni sui ornaméntum, in tranquíllo ac próspero statu sceptra dírige. Male fidas natiónes in te ac Deum ex te génitum blasphemántes, eórum pédibus sternens subícito; subjectúmque pópulum, ut secúndum Dei præcéptum in suávi obediéntiæ obséquio persevéret, confirmáto. Tuam hanc civitátem, quæ te tamquam turrim ac fundaméntum habet, victóriæ triúmphis coronáto, et fortitúdine circumcíngens custodíto Dei habitatiónem, templi decórem semper conserváto; laudatóres tuos ab omni discrímine et ánimi angóre éxime; captívis redemptiónem tribúito; peregrínis tecto et quovis præsídio destitútis, solámen te éxhibe. Univérso mundo auxiliatrícem manum tuam pórrige, ut in lætítia et exsultatióne solemnitátes tuas simul cum ista, quam modo celebrámus, festivitáte splendidíssimo éxitu transigámus, in Christo Jesu universórum Rege ac vero Deo nostro, cui glória et fortitúdo una cum sancto vitǽque princípio Patre, et coætérno et consubstantiáli et conregnánte Spíritu, nunc et semper et in sǽcula sæculórum. Amen.
 &teDeum
 
 [Versum 0 Pasch]

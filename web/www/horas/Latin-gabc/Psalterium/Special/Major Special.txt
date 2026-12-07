@@ -3,6 +3,17 @@
 {(c3)Be(h)ne(h)díc(h)ti(h)o,(h) et(h) clá(h)ri(h)tas,(h) et(h) sa(h)pi(h)én(h)ti(h)a,(h) et(h) gra(h)ti(h)á(h)rum(h) ác(h)ti(f)o,(f.) †(;) ho(h)nor,(h) vir(h)tus,(h) et(h) for(h)ti(h)tú(h)do(h) De(g)o(f) nos(h hr)tro(h.) *(;) in(h) sǽ(h)cu(h)la(h) sæ(h)cu(h)ló(h)rum.(h) A(f)men.(ef..) (::)}
 $Deo gratias
 
+[Responsory Dominica Laudes_]
+R.br. {gabc:Psalterium/Dominica/rb--inclina_cor_meum--solesmes_1934}
+
+[Responsory Dominica Laudes_C]
+R.br. Hæc est dies * Quam fecit Dóminus.  
+R. Hæc est dies * Quam fecit Dóminus.  
+V. Exultémus et lætemur in ea.  
+R. Quam fecit Dóminus. 
+&Gloria 
+R. Hæc est dies * Quam fecit Dóminus.  
+
 [Hymnus Day0 Laudes]
 {gabc:Psalterium/Dominica/hy--ecce_jam_noctis_tenuatur--solesmes}
 
@@ -22,18 +33,7 @@ $Deo gratias
 {initial-style:0;%%(c3) V/. Dó(h)mi(h)nus(h) re(h)gná(h)vit,(h) de(h)có(h)rem(h) índ(h)u(hr)it.(g_'/hvGF'Efgf.) (::)
 R/. Índ(h)u(h)it(h) Dó(h)mi(h)nus(h) for(h)ti(h)tú(h)di(h)nem,(h) et(h) præ(h)cín(h)xit(h) se(h) vir(h)tú(h hr)te.(g_'/hvGF'Efgf.) (::)}
 
-[Responsory Dominica Laudes_]
-R.br. {gabc:Psalterium/Dominica/rb--inclina_cor_meum--solesmes_1934}
-
-[Responsory Dominica Laudes_C]
-R.br. Hæc est dies * Quam fecit Dóminus.  
-R. Hæc est dies * Quam fecit Dóminus.  
-V. Exultémus et lætemur in ea.  
-R. Quam fecit Dóminus. 
-&Gloria 
-R. Hæc est dies * Quam fecit Dóminus.  
-
-[Dominica Vespera]
+[Dominica Vespera_]
 !2 Cor 1:3-4
 {(c3)Be(h)ne(h)díc(h)tus(h) De(h)us,(h) et(h) Pa(h)ter(h) Dó(h)mi(h)ni(h) nos(h)tri(h) Je(h)su(h) Chris(h)ti,(f.) †(;) Pa(h)ter(h) mi(h)se(h)ri(h)cor(h)di(h)á(h)rum,(h) et(h) De(h)us(h) to(h)tí(h)us(h) con(h)so(h)la(g)ti(f)ó(h hr)nis,(h.) *(;) qui(h) con(h)so(h)lá(h)tur(h) nos(h) in(h) om(h)ni(h) tri(h)bu(h)la(h)ti(h)ó(h)ne(h) nos(f)tra.(ef..) (::)}
 $Deo gratias
@@ -43,9 +43,6 @@ R.br. {gabc:Psalterium/Dominica/rb--quam_magnificata_sunt--solesmes_1934}
 
 [Hymnus Day0 Vespera]
 {gabc:Psalterium/Dominica/hy--lucis_creator_optime--solesmes_1961.1}
-
-[HymnusM Day0 Vespera]
-{gabc:Psalterium/Dominica/hy--lucis_creator_optime_in_aestate--solesmes_1934}
 
 [Hymnus Day0 Vespera hiemalis]
 @:Hymnus Day0 Vespera
@@ -94,6 +91,9 @@ Christi Patrísque Spíritum;
 Unum potens per ómnia,
 Fove precántes Trínitas. 
 Amen.
+
+[HymnusM Day0 Vespera]
+{gabc:Psalterium/Dominica/hy--lucis_creator_optime_in_aestate--solesmes_1934}
 
 [Dominica Versum 3]
 {initial-style:0;%%(c3) V/. Di(h)ri(h)gá(h)tur,(h) Dó(h)mi(h)ne,(h) o(h)rá(h)ti(h)o(h) me(h hr)a.(g_'/hvGF'Efgf.) (::)
@@ -165,7 +165,7 @@ R/. Ex(h)sul(h)tá(h)vi(h)mus,(h) et(h) de(h)lec(h)tá(h)ti(h) su(h hr)mus.(g_'/
 {name:Benedictus Dominus Deus;annotation:6.;transcriber:faj-munich;book:Liber antiphonarius Tomus I, 1891, p. 56;%%(c4) BE(f)ne(g)dí(hf)ctus(g) *(,) Dó(g)mi(g)nus(fgFD) (;) De(f)us(g) Is(h)ra(gf)ël,(f.) (::)};;6
 (sed rubrica monastica)
 {name:Benedictus Dominus Deus;annotation:6.;transcriber:faj-munich;book:Antiphonale Monasticum 1934, p. 45;%%(c4) BE(f)ne(g)dí(hfg)ctus(f_0gFD'_) *(,) De(f)us(g') Is(h)ra(gf)ël,(f.) (::)};;6
-    
+
 [Feria3 Ant 2]
 {name:Erexit nobis Dominus;annotation:7.a;mode:7;book:Liber antiphonarius, 1960, p. 110;transcriber:Andrew Hinkley;%%(c3) E(e)ré(g')xit(h) no(i)bis(h') *() Dó(g)mi(h_i)nus(i) cor(ji~)nu(j) sa(kj)lú(i)tis(i'_) (;) in(j) do(i)mo(hf) Da(h)vid(g_h) pú(iv_HF)e(g)ri(f) su(e.)i.(e.) (::)};;7a
 (sed rubrica tridentina)
@@ -354,7 +354,7 @@ R/. Rec(h)tas(h) fá(h)ci(h)te(h) sé(h)mi(h)tas(h) e(h hr)jus.(g_'/hvGF'Efgf.) 
 {initial-style:0;%%(c3) V/. E(h)mít(h)te(h) A(h)gnum,(h) Dó(h)mi(h)ne,(h) do(h)mi(h)na(h)tó(h)rem(h) ter(h hr)ræ.(g_'/hvGF'Efgf.) (::)
 R/. De(h) Pe(h)tra(h) de(h)sér(h)ti(h) ad(h) mon(h)tem(h) fí(h)li(h)æ(h) Si(h hr)on.(g_'/hvGF'Efgf.) (::)}
 
-[Adv Vespera]
+[Adv Vespera_]
 !Gen 49:10
 {(c3)Non(h) au(h)fe(h)ré(h)tur(h) scep(h)trum(h) de(h) Ju(h)da,(h) et(h) dux(h) de(h) fé(h)mo(h)re(h) e(h)jus,(f.) †(;) do(h)nec(h) vé(h)ni(h)at(h) qui(g) mit(f)tén(h)dus(hr) est;(h.) *(;) et(h) ip(h)se(h) e(h)rit(h) ex(h)spec(h)tá(h)ti(h)o(h) gén(h)ti(f)um.(ef..) (::)}
 $Deo gratias

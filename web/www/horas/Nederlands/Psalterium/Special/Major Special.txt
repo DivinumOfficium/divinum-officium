@@ -94,56 +94,6 @@ Cum Spíritu Paráclito,
 Nunc et per omne sǽculum.
 Amen.
 
-[HymnusM Day0 Laudes hiemalis]
-v. Ætérne rerum Cónditor,
-Noctem diémque qui regis,
-Et témporum das témpora,
-Ut álleves fastídium.
-_
-Præco diéi jam sonat,
-Noctis profúndæ pérvigil,
-Noctúrna lux viántibus,
-A nocte noctem ségregans.
-_
-Hoc excitátus Lúcifer
-Solvit polum calígine,
-Hoc omnis errónum cohors
-Viam nocéndi déserit.
-_
-Hoc nauta vires cólligit,
-Pontíque mitéscunt freta:
-Hoc, ipsa Petr[a] Ecclésiæ,
-Canénte, culpam díluit.
-_
-Surgámus ergo strénue,
-Gallus jacéntes éxcitat,
-Et somnoléntos íncrepat,
-Gallus negántes árguit.
-_
-Gallo canénte spes redit,
-Ægris salus refúnditur,
-Mucro latrónis cónditur,
-Lapsis fides revértitur.
-_
-Jesu labéntes réspice,
-Et nos vidéndo córrige:
-Si réspicis, lapsus cadunt,
-Fletúque culpa sólvitur.
-_
-Tu lux refúlge sénsibus,
-Mentísque somnum díscute:
-Te nostra vox primum sonet,
-Et vota solvámus tibi.
-_
-Deo Patri sit glória,
-Ejúsque soli Fílio,
-Cum Spíritu Paráclito,
-Et nunc et in perpétuum.
-Amen.
-
-[HymnusM Day0 Laudes hiemalis] (rubrica cisterciensis)
-@:HymnusM Day1 Laudes
-
 [Dominica Versum 2_]
 V. Dóminus regnávit, decórem índuit.
 R. Índuit Dóminus fortitúdinem, et præcínxit se virtúte.
@@ -171,7 +121,7 @@ Die, door het nieuwgeschapen licht,
 't Begin der wereld hebt bereid!
 _
 Die morgenstond en avonduur
-Verbonden "dag" wilt zien genaamd:
+Verbonden “dag” wilt zien genaamd:
 Weer valt de zwarte chaos neer;
 Hoor naar ons bidden en geween:
 _
@@ -768,6 +718,9 @@ Respexísti * humilitátem meam Dómine Deus meus.
 [Feria4 Ant 3]
 Respéxit Dóminus * humilitátem meam, et fecit in me magna, qui potens est.
 
+[Feria4C Ant 3]
+Quia fecit * mihi Dóminus magna qui potens est, et sanctum nomen ejus.
+
 [Feria5 Ant 3]
 Fecit Deus * poténtiam in brácchio suo: dispérsit supérbos mente cordis sui.
 (sed rubrica tridentina aut rubrica monastica)
@@ -785,6 +738,22 @@ Depósuit poténtes, * Sanctos persequéntes: et exaltávit húmiles, Christum c
 Suscépit Deus * Israël, púerum suum: sicut locútus est ad Ábraham, et semen ejus usque in sǽculum.
 (sed rubrica tridentina aut rubrica monastica)
 Suscépit Deus * Israël, púerum suum: sicut locútus est ad Ábraham, et semen ejus: exaltáre húmiles usque in sǽculum.
+
+[Feria Ant 3]
+(feria 2) @:Feria2 Ant 3
+(feria 3) @:Feria3 Ant 3
+(feria 4) @:Feria4 Ant 3
+(feria 5) @:Feria5 Ant 3
+(feria 6) @:Feria6 Ant 3
+(feria 7) @:Feria7 Ant 3
+
+[Feria Ant 3] (rubrica cisterciensis)
+(feria 2) @:Feria2C Ant 3
+(feria 3) @:Feria3C Ant 3
+(feria 4) @:Feria4C Ant 3
+(feria 5) @:Feria6 Ant 3
+(feria 6) @:Feria6C Ant 3
+(feria 7) @:Dominica Ant 3
 
 [Adv Laudes_]
 !Isa 2:3
@@ -881,7 +850,7 @@ R. De Petra desérti ad montem fíliæ Sion.
 (sed rubrica cisterciensis)
 @:Adv Versum 2_C
 
-[Adv Vespera]
+[Adv Vespera_]
 !Gen 49:10
 v. Non auferétur sceptrum de Juda, et dux de fémore ejus, donec véniat qui mitténdus est; et ipse erit exspectátio géntium.
 $Deo gratias
@@ -1790,13 +1759,13 @@ $Oremus
 _
 @:Versum et Oratio BMV
 (sed tempore post Epiphaniam aut Septuagesimæ aut Quadragesimæ aut Passionis dicitur)
-@Psalterium/Mariaant:Quadragesimae: s/.*V\./V./s  s/(P[aeo]r|Through|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/
+@Psalterium/Mariaant:Quadragesimae: s/.*V\./V./s  s/(P[aeo]r|Through|Door|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/
 (sed Adventus dicitur) 
-@Psalterium/Mariaant:Advent: s/.*V\./V./s s/(P[aeo]r|Through|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/
+@Psalterium/Mariaant:Advent: s/.*V\./V./s s/(P[aeo]r |Through|Im|Door|Ugyanazon|Przez|Pelo|Skrze).*$/\n/
 (sed Nativitatis aut Epiphaniæ aut post partum dicitur)
 @Psalterium/Mariaant:Nativiti: s/.*V\./V./s s/[ÁA]m[ée]n.*$/\n/si
 (sed Paschali dicitur)
-@Psalterium/Mariaant:Paschalis: s/.*V\./V./s s/(P[aeo]r|Through|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/
+@Psalterium/Mariaant:Paschalis: s/.*V\./V./s s/(P[aeo]r|Through|Im|Door|Ugyanazon|Przez|Pelo|Skrze).*$/\n/
 (deinde dicitur)
 @:Suffragium ConclusioBMV
 (sed rubrica 1951 aut feria 4 aut feria 3 aut feria 7 dicuntur)
@@ -1843,13 +1812,13 @@ _
 _
 @:Versum et Oratio BMV
 (sed tempore post Epiphaniam aut Septuagesimæ aut Quadragesimæ aut Passionis loco horum versuum dicitur)
-@Psalterium/Mariaant:Quadragesimae: s/.*v\./Ant. / s/(P[aeo]r|Through|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/s
+@Psalterium/Mariaant:Quadragesimae: s/.*v\./Ant. / s/(P[aeo]r|Through|Door|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/s
 (sed Adventus loco horum versuum dicitur)
-@Psalterium/Mariaant:Advent: s/.*v\./Ant. / s/(P[aeo]r|Through|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/s
+@Psalterium/Mariaant:Advent: s/.*v\./Ant. / s/(P[aeo]r |Through|Door|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/s
 (sed Nativitatis aut Epiphaniæ aut post partum dicitur)
 @Psalterium/Mariaant:Nativiti: s/.*v\./Ant. / s/[ÁA]m[ée]n.*$/\n/s
 (sed Paschali loco horum versuum dicitur)
-@Psalterium/Mariaant:Paschalis: s/.*v\./Ant. / s/(P[aeo]r|Through|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/s 
+@Psalterium/Mariaant:Paschalis: s/.*v\./Ant. / s/(P[aeo]r|Through|Im|Door|Ugyanazon|Przez|Pelo|Skrze).*$/\n/s 
 (deinde dicitur)
 @:Suffragium ConclusioBMV
 (sed rubrica 1951 aut feria 3 aut feria 2 aut feria 6)
@@ -1879,7 +1848,7 @@ $Per eumdem
 (sed tempore post pentecosten) $Per Dominum
 
 [Comment] (rubrica cisterciensis)
-In Suffragium Vespera, the original regex included "s/$/~ /gm s/~ (\s+[VvR]\.|\s+\$|$)/$1/sg"
+In Suffragium Vespera, the original regex included “s/$/~ /gm s/~ (\s+[VvR]\.|\s+\$|$)/$1/sg”
 However, this made the Antiphons very confusing and ugly, therefore deleting.
 
 [Preces feriales Laudes]
@@ -1938,22 +1907,3 @@ R. Et renovábis fáciem terræ, allelúja.
 [Suffragium DePatrono]
 !De Patrono vel Titulo Ecclesiæ
 /:fiat com. consueata ante vel post Commemorationes prædictas, pro dignitate illius, et ultimo loco::/
-
-[Feria Ant 3]
-(feria 2) @:Feria2 Ant 3
-(feria 3) @:Feria3 Ant 3
-(feria 4) @:Feria4 Ant 3
-(feria 5) @:Feria5 Ant 3
-(feria 6) @:Feria6 Ant 3
-(feria 7) @:Feria7 Ant 3
-
-[Feria Ant 3] (rubrica cisterciensis)
-(feria 2) @:Feria2C Ant 3
-(feria 3) @:Feria3C Ant 3
-(feria 4) @:Feria4C Ant 3
-(feria 5) @:Feria6 Ant 3
-(feria 6) @:Feria6C Ant 3
-(feria 7) @:Dominica Ant 3
-
-[Feria4C Ant 3]
-Quia fecit * mihi Dóminus magna qui potens est, et sanctum nomen ejus.

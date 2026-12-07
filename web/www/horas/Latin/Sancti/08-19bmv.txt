@@ -4,10 +4,14 @@ Quinta die infra Octavam S. Assumptionis Beatæ Mariæ Virginis
 Quarta die infra Octavam S. Assumptionis Beatæ Mariæ Virginis
 
 [Rank]
-;;Semiduplex;;2;;vide sancti/08-15
+;;Semiduplex;;2;;vide Sancti/08-15t
+(sed rubrica 1954 aut rubrica 196)
+;;Semiduplex;;2;;vide Sancti/08-15
 
 [Rule]
-vide sancti/08-15;
+vide Sancti/08-15t;
+(sed rubrica 1954 aut rubrica 196)
+vide Sancti/08-15;
 9 lectiones
 
 [Ant Vespera] (rubrica cisterciensis)
@@ -55,7 +59,7 @@ vide sancti/08-15;
 [Lectio4]
 Sermo sancti Bernardi Abbatis
 !Serm. 1. de Assumpt. B. M. V.
-Ergo hodie gloriosa cælos ascendens, supernorum gaudia civium copiosis sine dubio cumulavit augmentis. Hæc est enim cujus salutati(5nis vox et ipsos exsultare facit in gaudio, quos materna adhuc viscera claudunt. Quod si parvuli necdum nati anima liquefacta est, ut Maria locuta est, quid putamus quænam illa fuerit cælestium exsultatio, étiam et vocem audire, et videre faciem, et beata ejus frui præsentia meruerunt.
+Ergo hodie gloriosa cælos ascendens, supernorum gaudia civium copiosis sine dubio cumulavit augmentis. Hæc est enim cujus salutatiónis vox et ipsos exsultare facit in gaudio, quos materna adhuc viscera claudunt. Quod si parvuli necdum nati anima liquefacta est, ut Maria locuta est, quid putamus quænam illa fuerit cælestium exsultatio, étiam et vocem audire, et videre faciem, et beata ejus frui præsentia meruerunt.
 
 [Lectio4] (rubrica 1570)
 @Sancti/08-18bmv:Lectio4t

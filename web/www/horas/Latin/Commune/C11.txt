@@ -1,5 +1,5 @@
 [Officium]
-In Festis Beatae Mariae Virginis
+In Festis Beatæ Mariæ Virginis
 
 [Missa]
 Salve Sancta Parens
@@ -108,11 +108,6 @@ Amen.
 [HymnusM Matutinum]
 @:Hymnus Matutinum:s/sídera/ǽthera/
 
-[Ant Matutinum]
-@:Ant MatutinumBMV:1-3
-@Commune/C6::4-5
-@:Ant MatutinumBMV:4-7
-
 [Ant MatutinumBMV]
 Benedícta tu * in muliéribus, et benedíctus fructus ventris tui.;;8
 Sicut myrrha * elécta, odórem dedísti suavitátis, sancta Dei Génetrix.;;18
@@ -121,6 +116,11 @@ Sicut lætántium * ómnium nostrum habitátio est in te, sancta Dei Génetrix.;
 Gaude, María Virgo: * cunctas hǽreses sola interemísti in univérso mundo.;;95
 Dignáre me * laudáre te, Virgo sacráta: da mihi virtútem contra hostes tuos.;;96
 Post partum, * Virgo, invioláta permansísti: Dei Génetrix, intercéde pro nobis.;;97
+
+[Ant Matutinum]
+@:Ant MatutinumBMV:1-3
+@Commune/C6::4-5
+@:Ant MatutinumBMV:4-7
 
 [Nocturn 1 Versum]
 @Commune/C6:Versum 1
@@ -153,7 +153,7 @@ R. Quia quem cæli cápere non póterant, tuo grémio contulisti.
 19 Mélior est enim fructus meus auro et lápide pretióso, et genímina mea argénto elécto. 
 20 In viis justítiæ ámbulo, in médio semitárum judícii, 
 21 ut ditem diligéntes me et thesáuros eórum répleam. 
-22 Dóminus possidébit me in inítio viárum suárum, ántequam quidquam fáceret a princípio.
+22 Dóminus possédit me in inítio viárum suárum, ántequam quidquam fáceret a princípio.
 23 Ab ætérno ordináta sum et ex antíquis, ántequam terra fíeret. 
 24 Nondum erant abýssi, et ego jam concépta eram; 
 25 necdum fontes aquárum erúperant, necdum montes gravi mole constíterant; ante colles ego parturiébar.
@@ -241,7 +241,7 @@ R. Quia fecit mihi Dóminus magna qui potens est, et sanctum nomen ejus.
 R. Quia fecit mihi Dóminus magna qui potens est, et sanctum nomen ejus.
 
 [Lectio9]
-Quinímmo beáti qui áudiunt verbum Dei et custódiunt. Pulchre Salvátor attestatióni mulíeris ánnuit, non eam tantúmmodo quæ Verbum Dei corporáliter generáre merúerat, sed et omnes qui idem Verbum spiritáliter audítu fídei concípere, et boni óperis custódia vel in suo vel in proximórum corde párere et quasi álere studúerint, asséverans esse beátos; quia, et éadem Dei Génetrix, et inde quidem beáta quia Verbi incarnándi minístra facta est temporális, sed inde multo beátior quia ejúsdem semper amándi custos manébat ætérna.
+Quinímmo beáti qui áudiunt verbum Dei et custódiunt. Pulchre Salvátor attestatióni mulíeris ánnuit, non eam tantúmmodo quæ Verbum Dei corporáliter generáre merúerat, sed et omnes qui idem Verbum spiritáliter audítu fídei concípere, et boni óperis custódia vel in suo vel in proximórum corde párere et quasi álere studúerint, assevérans esse beátos; quia, et éadem Dei Génetrix, et inde quidem beáta quia Verbi incarnándi minístra facta est temporális, sed inde multo beátior quia ejúsdem semper amándi custos manébat ætérna.
 &teDeum
 
 [Versum 0]
@@ -391,7 +391,7 @@ V. Dei Génetrix, intercéde pro nobis.
 [Evangelium]
 Sequéntia ++ sancti Evangélii secúndum Lucam
 !Luc 11:27-28
-In illo témpore: Loquénte Jesu ad turbas, extóllens vocem quædam múlier de turba, dixit illi: Beátus venter, qui te portávit, et úbera, quæ suxísti. At ille dixit: Quinímmo beáti, qui áudiunt verbum Dei, et custódiunt illud.
+In illo témpore: Loquénte Jesu ad turbas, extóllens vocem quædam múlier de turba, dixit illi: Beátus venter, qui te portávit, et úbera, quæ suxísti. ¶ At ille dixit: Quinímmo beáti, qui áudiunt verbum Dei, et custódiunt illud.
 
 [Offertorium]
 !Luc 1:28 1:42

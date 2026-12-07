@@ -1,7 +1,10 @@
-@Sancti/07-22
+@SanctiM/07-22
+
+[Officium]
+S. Mariæ Magdalenæ Pœnitentis Patronæ Monasterii
 
 [Rank]
-S. Mariæ Magdalenæ Pœnitentis;;I class Duplex;;6;;ex C7
+;;I class Duplex;;6;;ex C7
 
 [Rule]
 12 lectiones
@@ -9,7 +12,7 @@ S. Mariæ Magdalenæ Pœnitentis;;I class Duplex;;6;;ex C7
 [Ant Vespera]
 María ergo * unxit pedes Jesu et extérsit capíllis suis et domus impléta est ex odóre unguénti.;;109
 Quid molésti estis * huic muliéri opus enim bonum operáta est in me.;;112
-Mittens haec múlier * in corpus meum hoc unguéntum ad sepeliéndum me fecit;;121
+Mittens hæc múlier * in corpus meum hoc unguéntum ad sepeliéndum me fecit;;121
 Nominabitur * quod fecit múlier ista in generatióne ómnium seculórum;;126
 
 [Responsory Vespera]
@@ -97,7 +100,7 @@ $Deo gratias
 
 [Responsory SextaM]
 V. Óptimam partem elégit sibi María.
-R. Quae non auferétur ab ea in aetérnum
+R. Quæ non auferétur ab ea in ætérnum
 
 [Ant Nona]
 Venit María * núntians discípulis quia vidi dóminum, allelúja.
@@ -115,3 +118,6 @@ $Deo gratias
 
 [Versum 3]
 @:Versum 2
+
+[Ant 3]
+@Sancti/07-22:Ant 3

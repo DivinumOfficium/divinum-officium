@@ -52,7 +52,7 @@ sub oratio {
     $rule .= "Oratio Dominica\n";
   }
 
-  if ( ($rule =~ /Oratio Dominica/i && (!exists($winner{Oratio}) || $hora eq 'Vespera'))
+  if ($rule =~ /Oratio Dominica/i
     || ($winner{Rank} =~ /Quattuor/i && $dayname[0] !~ /Pasc7/i && $version !~ /196|cist/i && $hora eq 'Vespera'))
   {
     my $name = "$dayname[0]-0";
@@ -62,15 +62,18 @@ sub oratio {
 
   if ($dayofweek > 0 && exists($winner{OratioW}) && $rank < 5) {
     $w = $w{OratioW};    # Ferias in 1st week after Pentecost only
-    setbuild2('Oratio de Dominica I post Pentecosten');
+    setbuild1('Oratio ord', 'Oratio de Dominica I post Pentecosten');
   } else {
     $w = $w{Oratio};
+    setbuild($winner, "Oratio", 'Oratio ord') if $w && ($hora ne 'Matutinum');
   }
 
   if ($hora eq 'Matutinum' && exists($winner{'Oratio Matutinum'})) {
     $w = $w{'Oratio Matutinum'};
+    setbuild($winner, "Oratio Matutinum", 'Oratio ord') if $w && ($hora ne 'Matutinum');
   } elsif (!$w || exists($winner{"Oratio $ind"})) {
     $w = $w{"Oratio $ind"};
+    setbuild($winner, "Oratio $ind", 'Oratio ord') if $w && ($hora ne 'Matutinum');
   }    # if none yet, look for Oratio of Vespers or Lauds according to ind
 
   if (!$w) {    # if none yet, look in commune.
@@ -79,8 +82,8 @@ sub oratio {
     $w = $c{"Oratio $i"};
     if (!$w) { $i = 4 - $i; $w = $c{"Oratio $i"}; }
     if (!$w) { $w = $c{Oratio}; }
+    setbuild($commune, "Oratio", 'Oratio ord') if $w && ($hora ne 'Matutinum');
   }
-  if ($hora ne 'Matutinum') { setbuild($winner, "Oratio $ind", 'Oratio ord'); }
   my $i = $ind;
 
   if (!$w) {    # if none yet:
@@ -109,7 +112,7 @@ sub oratio {
       $ti = " $ind";
       $w = $com{"Oratio $ind"};
     }
-    if ($w && $hora ne 'Matutinum') { setbuild2("$commune Oratio$ti"); }
+    setbuild($commune, "Oratio $ti", 'Oratio ord') if $w && ($hora ne 'Matutinum');
   }
 
   if ($winner =~ /Tempora/ && !$w) {    # if tempora, default to Sunday Oratio
@@ -311,6 +314,7 @@ sub oratio {
               && $winner =~ /Sancti/i
               && $winner !~ /08\-14|06\-23|06\-28|08\-09/)
           ) {
+            setbuild2("omittitur ex Officio diei: $ic");
             next;
           }
           if ($ic !~ /^!/) { $ic = "!$ic"; }
@@ -323,13 +327,13 @@ sub oratio {
               : 6100                                  # Sundays are below MM.maj. commemorations for Altovado
             )
             : ($ic =~ /$octavestring/i) ? (
-              (!$cwinner && $octvespera && $version =~ /divino|1906/i)
-              ? 1000                                  # Concurrent Octaves commemorated on Sunday night are privilegded
+              (!$cwinner && $octvespera && $version =~ /divino|1906/i && ($month < 12 || $day < 18))
+              ? $ccind + 1000                         # Concurrent Octaves commemorated on Sunday night are privilegded
               : $ccind + 7900
             )
             : $ccind + 9900;
           $cc{$key} = $ic;
-          setbuild2("Commemorated from winner: $key");
+          setbuild2("Commemoratio ex Officio diei: $key");
         }
       }
 
@@ -341,7 +345,7 @@ sub oratio {
           $ccind++;
           my $key = $ccind + 8500;    # 10000 - 1.5 * 1000
           $cc{$key} = $c;
-          setbuild2("Commemorated Vigil: $key");
+          setbuild2("Commemoratio Vigiliæ: $key");
         }
       }
     }
@@ -350,7 +354,11 @@ sub oratio {
 
       # add Concurrent Office
       if ($cwinner) {
-        setbuild1("Concurrent office Vesp-$cvespera:", "$cwinner");
+        if ($cvespera == 1) {
+          setbuild1(",,,Commemoratio de sequenti:", "$cwinner");
+        } else {
+          setbuild1(",,,Commemoratio de præcedenti:", "$cwinner");
+        }
 
         my $key = 0;    # let's start with lowest rank
         if (!(-e "$datafolder/$lang/$cwinner") && $cwinner !~ /txt$/i) { $cwinner =~ s/$/\.txt/; }
@@ -383,7 +391,7 @@ sub oratio {
           $cc{$key} = $c;
           setbuild2("Commemoratio: $key");
         } else {
-          setbuild2("nihil");
+          setbuild2("omittitur");
         }
 
         # add commemorated from cwinner
@@ -433,6 +441,7 @@ sub oratio {
                 && $cwinner =~ /Sancti/i
                 && $cwinner !~ /08\-14|06\-23|06\-28|08\-09/)
             ) {
+              setbuild2("omittitur ex Officio concurrenti: $ic");
               next;
             }
             if ($ic !~ /^!/) { $ic = "!$ic"; }
@@ -446,7 +455,7 @@ sub oratio {
               )
               : $ccind + 9900;
             $cc{$key} = $ic;
-            setbuild2("Commemorated from Concurrent: $key");
+            setbuild2("Commemoratio ex Officio concurrenti: $key");
           }
         }
       }
@@ -455,24 +464,21 @@ sub oratio {
 
     # Add commemorated Offices of (tomorrow and) today
     foreach my $cv (@cvesp) {
-      setbuild1("Commemorations", "Vesp-$cv");
+      my $cvString = $cv == 2 ? 'Laudibus' : 'I Vesperis';
+      $cvString =~ s/I/II/ if $cv == 3;
       my @centries = $cv == 1 ? @ccommemoentries : @commemoentries;
 
-      foreach my $commemo (@centries) {
+      setbuild1(",,,Commemorationes in", $cvString) if @centries;
 
+      foreach my $commemo (@centries) {
         my $key = 0;    # let's start with lowest rank
         if (!(-e "$datafolder/$lang/$commemo") && $commemo !~ /txt$/i) { $commemo =~ s/$/\.txt/; }
         %c = %{officestring('Latin', $commemo, 0)};
 
-        if ($c{Rank} =~ /in.*octavam/i && $octvespera) {
-          $c = getcommemoratio($commemo, $octvespera, $lang);
-          setbuild2("Substitute Commemoratio of Octave to $octvespera");
-        } else {
-          $c = getcommemoratio($commemo, $cv, $lang);
-        }
+        $c = getcommemoratio($commemo, $cv, $lang);
+
         my $c2 = $cv == 2 ? vigilia_commemoratio($commemo, $lang) : '';
         $c ||= $c2;
-        %c = %{officestring($lang, $commemo, 0)} unless $lang eq 'Latin';
 
         if ($c) {
           my @cr = split(";;", $c{Rank});
@@ -493,9 +499,9 @@ sub oratio {
           $ccind++;
           $key = 10000 - $key + $ccind;    # reverse order
           $cc{$key} = $c;
-          setbuild2("$commemo: $key");
+          setbuild($commemo, $key, ",,,Commemoratio");
         } else {
-          setbuild2("$commemo: nihil");
+          setbuild2("$commemo: ommittitur");
           next;
         }
 
@@ -550,6 +556,7 @@ sub oratio {
                   && $version !~ /cist/i
                   && $commemo !~ /Pent02\-0/)
               ) {
+                setbuild2(",,,,,,omittitur ex $commemo: $ic");
                 next;
               }
               if ($ic !~ /^!/) { $ic = "!$ic"; }
@@ -564,7 +571,7 @@ sub oratio {
                 : ($ic =~ /$octavestring/i) ? $ccind + 7900
                 : $ccind + 9900;
               $cc{$key} = $ic;
-              setbuild2("Commemorated: $key");
+              setbuild2(",,,,,,Commemoratio ex $commemo: $key");
             }
           }
         }
@@ -679,6 +686,7 @@ sub getcommemoratio {
       || ( $rank[0] =~ /Infra Octav/i
         && $rank >= 5
         && $winner =~ /Sancti/i
+        && $winner{Rank} !~ /in.*Octava.*Epiphaniæ/i
         && ($wday ne $cwinner || $version !~ /Trident/))
     )
   ) {
@@ -692,6 +700,7 @@ sub getcommemoratio {
     $file = "$file.txt";
     if ($file =~ /^C/) { $file = subdirname('Commune', $version) . "$file"; }
     %c = %{setupstring($lang, $file)};
+    $c{'Versum 3'} = $c{'Versum 1'} if $cwinner =~ /C10/ && $file =~ /C6/;    # GitHub #5293
 
     if ($c{Rank} =~ /;;(ex|vide)\s+(.*)\s*$/i) {
 
@@ -708,6 +717,7 @@ sub getcommemoratio {
         $c{"Ant $i"} ||= $c2{"Ant $i"};
         $c{"Versum $i"} ||= $c2{"Versum $i"};
       }
+      $c{'Versum 3'} = $c{'Versum 1'} if $cwinner =~ /C10/ && $file =~ /C6/;    # GitHub #5293
     }
   } else {
     %c = {};
@@ -843,7 +853,9 @@ sub vigilia_commemoratio {
   my %w = %{setupstring($lang, $fname)};
   my @wrank = split(';;', $w{Rank});
 
-  if ($w{Rank} =~ /Vigili/i) {
+  my $vigilString = &translate("Vigil", $lang);
+
+  if ($w{Rank} =~ /$vigilString/i) {
     $w = $w{Oratio};
 
     if (!$w && $w{Rank} =~ /(?:ex|vide) C1v/) {
@@ -856,7 +868,7 @@ sub vigilia_commemoratio {
   }
   if (!$w) { return ''; }
   my $c = "!" . &translate('Commemoratio', $lang) . ": " . &translate("Vigilia", $lang) . "\n";
-  if ($w{Rank} =~ /Vigili/i) { $c =~ s/\:.*/: $wrank[0]/; }
+  if ($w{Rank} =~ /$vigilString/i) { $c =~ s/\:.*/: $wrank[0]/; }
   if ($w =~ /(\!.*?\n)(.*)/s) { $c = $1; $w = $2; }
   my %p = %{setupstring($lang, 'Psalterium/Special/Major Special.txt')};
   my $a = $p{"Feria Ant 2"};       #$p{"Day$dayofweek Ant 2"};
@@ -1086,6 +1098,8 @@ sub getrefs {
               $after = '';
             }
             $o = "\$Oremus\n" . $o;
+          } elsif ($o =~ /N\./) {
+            $o = replaceNdot($o, $lang, $name);
           }
 
           # Confessor-Popes have a common Magnificat antiphon at second Vespers.

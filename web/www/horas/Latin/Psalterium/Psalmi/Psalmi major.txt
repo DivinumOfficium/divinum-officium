@@ -147,9 +147,9 @@ Suávis Dóminus * univérsis: et miseratiónes ejus super ómnia ópera ejus.;;
 Fidélis Dóminus * in ómnibus verbis suis: et sanctus in ómnibus opéribus suis.;;144('13b'-21)
 
 [Daya0 Laudes]
-Allelúja, * allelúja;;92;99;62;66
+Allelúja, * allelúja.;;92;99;62;66
 Tres púeri * jussu regis in fornacem missi sunt, non timéntes flammam ignis dicéntes: Benedíctus Deus.;;210
-Allelúja, * allelúja, allelúja;;148;149;150
+Allelúja, * allelúja, allelúja.;;148;149;150
 
 [DayaC Laudes]
 ;;92
@@ -305,7 +305,7 @@ Ego autem * ad Dóminum aspíciam, et exspectábo Deum Salvatórem meum.
 Intuémini * quam sit gloriósus iste, qui ingréditur ad salvándos pópulos.
 Multiplicábitur * ejus impérium, et pacis non erit finis.
 Ego Dóminus * prope feci justítiam meam, non elongábitur, et salus mea non morábitur.
-Exspectétur, * sicut plúvia, elóquium Dómini: et descéndat, sicut ros, super nos Dóminus Deus noster.
+Exspectétur, * sicut plúvia, elóquium Dómini: et descéndat, sicut ros, super nos Deus noster.
 Parátus esto * Israël, in occúrsum Dómini, quóniam venit.
 
 [DaymF Laudes]
@@ -371,12 +371,17 @@ Bonum est * confitéri Dómino;;91
 Dómine, * audívi audítum tuam, et tímui;;225
 In týmpano et choro, * in chordis et órgano laudáte Deum;;148;149;150
 
-[Monastic Laudes] (feria 7)
+[Monastic Laudes 7]
 Benígne fac * in bona voluntáte tua, Dómine;;50
 In veritáte tua * exáudi me, Dómine;;142
 Date magnitúdinem * Deo nostro;;226(1-32)
 ;;226(33-65)
 In cýmbalis * benesonántibus laudáte Deum;;148;149;150
+
+[Monastic Laudes] (feria 7)
+@:Monastic Laudes 7
+(sed rubrica 1963)
+@:Monastic Laudes 7: s/-32/-7/ s/33/8/ s/65/27/
 
 [Cistercian Laudes]
 @:Monastic Laudes:1

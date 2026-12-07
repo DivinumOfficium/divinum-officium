@@ -5,7 +5,7 @@ sub html_dayhead_c {
   my ($head, $version1, $version2) = @_;
   $version = $version2;
   precedence();
-  my $head2 = html_dayhead(setheadline(), $dayname[2]);
+  my $head2 = html_dayhead(setheadline(), $dayname[2], $dayname[3]);
   $version = $version1;
   '<TABLE CELLPADDING="5"><TR>'
     . "<TD ALIGN='RIGHT' VALIGN='TOP' WIDTH='50%' STYLE='border-right: 1pt solid red;'>$head</TD>"
@@ -47,6 +47,12 @@ sub headline {
 $date1
 <A HREF="Pofficium.pl?date1=$date1&command=next&version=$version&lang2=$lang2&votive=$votive">
 &uarr;</A>
+&ensp;
+<!-- interlinear controls (re-enable in officium_html.pl if needed)
+<A HREF="#" id="interlinear-toggle" onclick="toggleInterlinear()">${\(our $interlinear ? 'Interlinear: on' : 'Interlinear: off')}</A>
+&ensp;
+<A HREF="#" onclick="resetLearnedWords()">Reset learned</A>
+-->
 PrintTag
   } else {
     $output .= par_c(<<"PrintTag");
@@ -65,6 +71,12 @@ $compone
 <A HREF="#" onclick="callkalendar('kalendar');">Kalendarium</A>
 &ensp;
 <A HREF="#" onclick="pset('parameters')">Options</A>
+&ensp;
+<!-- interlinear controls (re-enable in officium_html.pl if needed)
+<A HREF="#" id="interlinear-toggle" onclick="toggleInterlinear()">${\(our $interlinear ? 'Interlinear: on' : 'Interlinear: off')}</A>
+&ensp;
+<A HREF="#" onclick="resetLearnedWords()">Reset learned</A>
+-->
 PrintTag
   }
 }

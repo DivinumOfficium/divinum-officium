@@ -15,6 +15,8 @@ Screen height~>$screenheight~>Entry~>12;;
 Text width percent~>$textwidth~>Entry~>12;;
 Don't use fancy characters~>$nofancychars~>Checkbutton;;
 Building script~>$building~>Checkbutton~>15;;
+Interlinear~>$interlinear~>Optionmenu~>interlinearmodes~>17;;
+Interlinear font~>$glossfont~>Entry~>12~>18
 
 [general]
 Version~>$version~>Optionmenu~>versions;;
@@ -35,7 +37,7 @@ Latin,Čeština/Bohemice,Čeština - Schaller/Cesky-Schaller,Deutsch,English,Esp
 Tridentine - 1570,Tridentine - 1910,Divino Afflatu - 1939,Divino Afflatu - 1954,Reduced - 1955,Rubrics 1960 - 1960,1965-1967,Rubrics 1960 - 2020 USA/Rubrics 1960 Newcalendar
 
 [dioecesis]
-Calendarium Generale/Generale,Diœcesis Urbis seu Romana/Urbis
+Calendarium Generale/Generale,Diœcesis Urbis seu Romana/Urbis,Archidiœcesis Monacensis et Frisingensis/Monacensis,Diœcesis Passaviensis/Passaviensis,Diœcesis Ratisbonensis/Ratisbonensis,Diœcesis Spirensis/Spirensis,Brasília (Brasil)/Brasilia,Archidiœcesis Ultrajectensis/Ultrajectum,Diœcesis Groningensis/Groningen
 
 [communes]
 C1,Commune Apostolorum, 
@@ -131,3 +133,6 @@ Votiva de S. Joseph Sponso BMV: Adjutor (pro Feria IV)/V4,
 Votiva de Passione DNJC: Humiliavit (pro Feria VI)/V6,
 Votiva in Creatione et Coronatione Papae et in die anniversarii/Coronatio,
 Pro Propagatione Fidei/Propaganda
+
+[interlinearmodes]
+Disabled/disabled,Hint only/hint,All words/all

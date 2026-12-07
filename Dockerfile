@@ -1,5 +1,5 @@
 # --- STAGE 1: Build Info ---
-FROM public.ecr.aws/docker/library/alpine:latest AS gitinfo
+FROM alpine:3.22 AS gitinfo
 RUN apk add git
 COPY .git /build/
 WORKDIR /build
@@ -12,11 +12,12 @@ RUN echo "{" > /build/buildinfo && \
     echo "}" >> /build/buildinfo
 
 # --- STAGE 2: Final Container ---
-FROM public.ecr.aws/docker/library/perl:5.40-slim AS final
+FROM perl:5.40-slim AS final
 LABEL maintainer="Thomas Randall <thomas.james.randall@gmail.com>"
 
 # 1. System dependencies
 RUN apt-get update && apt-get install -y --no-install-recommends \
+    dumb-init \
     build-essential \
     libperl-dev \
     libssl-dev \
@@ -33,35 +34,22 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     python3 \
     && rm -rf /var/lib/apt/lists/*
 
-# 2. Plack Stack — pin Plack to 1.0050 which reverts the breaking return_405 change
-RUN cpanm --notest \
-    MIYAGAWA/Plack-1.0050.tar.gz \
-    Starman \
-    Plack::App::CGIBin \
-    CGI::Compile \
-    CGI::Emulate::PSGI \
-    CGI::Session
-
-# 3. Process management — detect arch so this works on both x86_64 and ARM
-RUN ARCH=$(uname -m) && \
-    if [ "$ARCH" = "x86_64" ]; then \
-        DUMB_INIT_ARCH="x86_64"; \
-    elif [ "$ARCH" = "aarch64" ]; then \
-        DUMB_INIT_ARCH="aarch64"; \
-    else \
-        echo "Unsupported architecture: $ARCH" && exit 1; \
-    fi && \
-    wget -O /usr/local/bin/dumb-init \
-        "https://github.com/Yelp/dumb-init/releases/download/v1.2.5/dumb-init_1.2.5_${DUMB_INIT_ARCH}" && \
-    chmod +x /usr/local/bin/dumb-init
+# 2. Plack stack from cpanfile
+COPY cpanfile /tmp/cpanfile
+RUN cpanm --notest App::cpm && \
+    cpm install -g --cpanfile /tmp/cpanfile
 
 WORKDIR /var/www
 
 # 4. Copy code and set permissions
 COPY web /var/www/web
+COPY lexicon-tools /var/www/lexicon-tools
 COPY app.psgi /var/www/app.psgi
+
 COPY warm-ordo-cache.sh /usr/local/bin/warm-ordo-cache.sh
 COPY --from=gitinfo /build/buildinfo /var/www/web/buildinfo
+
+RUN perl /var/www/lexicon-tools/build_lexicon_storable.pl
 
 RUN find /var/www/web -type d -exec chmod 755 {} + && \
     find /var/www/web -type f -exec chmod 644 {} + && \
@@ -86,7 +74,7 @@ ENV PERLDB_OPTS=""
 
 USER root
 
-ENTRYPOINT ["/usr/local/bin/dumb-init", "--"]
+ENTRYPOINT ["/usr/bin/dumb-init", "--"]
 
 # Start cron, then warm the ordo cache in the background after a 15 second
 # delay to allow Starman to fully start before requests are made.
@@ -94,4 +82,4 @@ ENTRYPOINT ["/usr/local/bin/dumb-init", "--"]
 CMD ["/bin/bash", "-c", \
     "cron && \
      (sleep 15 && BASE_URL=http://localhost:8080 /usr/local/bin/warm-ordo-cache.sh >> /var/log/ordo-cache-warm.log 2>&1) & \
-     starman --port 8080 --host 0.0.0.0 --workers 10 --preload-app --user www-data --group www-data /var/www/app.psgi"]
+     starman --port 8080 --host 0.0.0.0 --workers 20 --preload-app --user www-data --group www-data /var/www/app.psgi"]

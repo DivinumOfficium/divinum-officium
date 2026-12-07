@@ -1,0 +1,9 @@
+[Lectio5]
+@Sancti/01-15:Lectio4: s/Benché.*//
+
+[Lectio6]
+@Sancti/01-15:Lectio4: s/.*(Benché)/$1/ s/$/~/
+@Sancti/01-15:Lectio5: s/Sul far.*//
+
+[Lectio7]
+@Sancti/01-15:Lectio5: s/.*(Sul far)/$1/

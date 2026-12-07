@@ -105,8 +105,8 @@ sub psalmi_minor {
       $version =~ /19(?:55|60|62)/
       && (
            $rule =~ /horas1960 feria/i
-        || ($winner =~ /Sancti/i && $rank < 5)
-        || ( ($winner =~ /sancti/i || $winner =~ /Nat[23]/i)
+        || ($winner =~ /Sancti|C[1-7]/i && $rank < 5)
+        || ( ($winner =~ /Sancti|C[1-7]/i || $winner =~ /Nat[23]/i)
           && $rank < 6
           && $hora ne 'Completorium')
       )
@@ -140,7 +140,7 @@ sub psalmi_minor {
     }
 
     my %w = columnsel($lang) ? %winner : %winner2;
-    $ant = $w{"Ant Completorium$vespera"} || $ant;
+    $ant = $w{"Ant Completorium$vespera"} || $w{'Ant Completorium'} || $ant;
   }
 
   if ($winner =~ /tempora/i || $dayname[0] =~ /pasc/i) {
@@ -230,18 +230,26 @@ sub psalmi_minor {
     }
 
     if ( ($rule =~ /Psalmi\s*(?:minores)*\s*Dominica/i || $communerule =~ /Psalmi\s*(?:minores)*\s*Dominica/i)
-      && $version !~ /Trident/i
       && $rule !~ /Psalmi\s*(?:minores)*\s*ex Psalterio/i
       && !($version =~ /1955|196/ && $rank < 6 && $dayofweek > 0))
     {
-      $feastflag = 1;
+      $feastflag = $version !~ /Trident|Monastic/i ? 1 : 2;
     }
     if ($version =~ /1955|1960/ && $rank < 6) { $feastflag = 0; }
     if ($winner{Rank} =~ /Dominica/i && $dayname[0] !~ /Nat|Pasc6/i) { $feastflag = 0; }
 
-    if ($feastflag) {
+    if ($feastflag == 1) {
       $prefix = translate("Psalmi Dominica, antiphonae", $lang) . ' ';
       setbuild2('Psalmi dominica');
+    } elsif ($feastflag == 2) {
+
+      $prefix = translate("Antiphona", $lang) . ' ';
+
+      if ($version =~ /Monastic/i || $hora !~ /Prima/) {
+        setbuild2('Psalmi ex Psalterio');
+      } else {
+        setbuild2('Tantum tres Psalmi');
+      }
     }
   } else {
     $ant = '' if $version =~ /^Monastic/;
@@ -299,8 +307,10 @@ sub psalmi_minor {
     && $hora eq 'Prima'
     && ($dayname[0] =~ /(Epi|Pent)/i || $version !~ /Divino/i)
     && $dayofweek == 0
+    && $rule !~ /Non dicitur Quicumque/i
     && ( $dayname[0] =~ /(Adv|Pent01|Pasc1)/i
       || checksuffragium()
+      || ($dayname[0] =~ /Epi[2-6]|Quad|Pasc[1-5]|Pent0[3-9]|Pent[12]/i && $version =~ /trident/i)
       || ($dayname[0] =~ /Adv|Epi[2-6]|Quad|Pasc[1-5]|Pent/i && $version =~ /cist/i))
     && ($winner =~ /Tempora/i || $version !~ /cist/i)
   ) {
@@ -386,6 +396,8 @@ sub psalmi_major {
   $prefix = translate('Psalmi et antiphonae', $lang) . ' ';
 
   my @antiphones;
+  my @p;
+  my ($w, $c);
 
   if ( ($hora eq 'Laudes' || ($hora eq 'Vespera' && $version =~ /1963/))
     && $month == 12
@@ -395,6 +407,7 @@ sub psalmi_major {
   {
     # TODO: is this really the case in Monastic 1963 Vespers throughout the week?
     @antiphones = split("\n", $psalmi{"Day$dayofweek Laudes3"});
+    $comment = 1;
 
     if ($dayofweek == 6 && $version =~ /Trident|Monastic/) {
       my $expectetur = $antiphones[3];    # save Expectetur
@@ -419,87 +432,101 @@ sub psalmi_major {
     setbuild2('Special Laudes antiphonas for week before vigil of Christmas');
   }
 
-  #look for de tempore or Sancti
-  my ($w, $c);
-  my %w = columnsel($lang) ? %winner : %winner2;
+  if ($rule =~ /Psalmi ex Psalterio/) {
 
-  if ($hora eq 'Vespera' && $vespera == 3) {
-    if (exists($w{'Ant Vespera 3'})) {
-      $w = $w{'Ant Vespera 3'};
-      $c = $winner =~ /Tempora/ ? 2 : 3;
-    } elsif (!exists($w{'Ant Vespera'})
-      && ($communetype =~ /ex/ || ($version =~ /Trident/i && $winner =~ /Sancti/i)))
-    {
-      ($w, $c) = getproprium('Ant Vespera 3', $lang, 1);
-      setbuild2("Antiphona $commune") if $w;
-    }
-  }
+    # Do not look for proper Antiphones
+    @p = ();
+    $comment = 0;
+    setbuild2('Psalmi ex Psalterio');
+  } else {
 
-  if (!$w && exists($w{"Ant $hora"})) {
-    $w = $w{"Ant $hora"};
-    $c = $winner =~ /Tempora/ ? 2 : 3;
-  }
+    # Look for Antiphones de tempore or Sancti
+    my %w = columnsel($lang) ? %winner : %winner2;
 
-  if ($antecapitulum) {
-    $w = columnsel($lang) ? $antecapitulum : $antecapitulum2;
-    setbuild2('Antiphonas ante Capitulum de praecedenti');
-  } elsif ($w) {
-    setbuild2("Antiphonas $winner");
-  } elsif (($communetype && $communetype =~ /ex/)
-    || ($version =~ /Trident/i && $hora eq 'Laudes' && $winner =~ /Sancti/))
-  {
-    ($w, $c) = getproprium("Ant $hora", $lang, 1);
-    setbuild2("Antiphona $commune") if $w;
-  }
-  if ($w) { @antiphones = split("\n", $w); $comment = $c; }
-
-  if ($lang =~ /gabc/ && @antiphones) {
-
-    # strip Psalm Tones from Antiphones
-    foreach my $myant (@antiphones) {
-      if ($myant =~ s/;;(.*);;(.*)/;;$1/) {
-        push(@psalmTones, $2);
-        $myant =~ s/;;\s*$//;
-      } else {
-        push(@psalmTones, '');
+    if ($hora eq 'Vespera' && $vespera == 3) {
+      if (exists($w{'Ant Vespera 3'})) {
+        $w = $w{'Ant Vespera 3'};
+        $c = $winner =~ /Tempora/ ? 2 : 3;
+      } elsif (!exists($w{'Ant Vespera'})
+        && ($communetype =~ /ex/ || ($version =~ /Trident/i && $winner =~ /Sancti/i)))
+      {
+        ($w, $c) = getproprium('Ant Vespera 3', $lang, 1);
+        setbuild2("Antiphona $commune") if $w;
       }
     }
-  }
-  my @p;
 
-  #Psalmi de dominica
-  if (
-    (
-         $rule =~ /Psalmi Dominica/i
-      || ($version =~ /cist/i && $winner =~ /Sancti/i && $rank >= 2.2)
-      || ($commune{Rule} && $commune{Rule} =~ /Psalmi Dominica/i)
-    )
-    && ($antiphones[0] !~ /\;\;\s*[0-9]+/)
-    && ($rule !~ /Psalmi Feria/i)
-  ) {
-    $prefix = translate("Psalmi, antiphonae", $lang) . ' ';
-    my $h = $hora;
-    $h .= '1' if $hora eq 'Laudes' && $version !~ /Monastic/;
-    @p = split("\n", $psalmi{"Day0 $h"});
-
-    if ($version =~ /Monastic/ && $hora eq 'Laudes') {
-      @p = split("\n", $psalmi{'DaymF Laudes'});
-    } elsif ($version =~ /Trident/ && $hora eq 'Laudes') {
-      @p = split("\n", $psalmi{'DayaC Laudes'});
+    if (!$w && exists($w{"Ant $hora"})) {
+      $w = $w{"Ant $hora"};
+      $c = $winner =~ /Tempora/ ? 2 : 3;
     }
-    setbuild2('Psalmi dominica');
-  } else {
-    @p = @psalmi;
 
-    # Cist: to get Sunday Psalms if "Psalmi Feria" rule is used,
-    # e.g. on Sundays in Octaves.
-    if ( $dayofweek == 0
-      && $rule =~ /Psalmi Feria/i
-      && $version =~ /monastic/i
-      && $hora eq 'Laudes')
-    {
-      @p = split("\n", $psalmi{'DayaC Laudes2'});
-      $p[2] = ";;62";
+    if ($antecapitulum) {
+      $w = columnsel($lang) ? $antecapitulum : $antecapitulum2;
+      $c = 3;
+      setbuild2('Antiphonas ante Capitulum de praecedenti');
+    } elsif ($w) {
+      setbuild2("Antiphonas $winner");
+    } elsif (
+      ($communetype && $communetype =~ /ex/)
+      || ( $version =~ /Trident/i
+        && $winner =~ /Sancti/
+        && ($hora eq 'Laudes' || $rank >= 2))
+    ) {
+      ($w, $c) = getproprium("Ant $hora", $lang, 1);
+      setbuild2("Antiphona ex $commune") if $w;
+    }
+    if ($w) { @antiphones = split("\n", $w); $comment = $c; }
+
+    if ($lang =~ /gabc/ && @antiphones) {
+
+      # strip Psalm Tones from Antiphones
+      foreach my $myant (@antiphones) {
+        if ($myant =~ s/;;(.*);;(.*)/;;$1/) {
+          push(@psalmTones, $2);
+          $myant =~ s/;;\s*$//;
+        } else {
+          push(@psalmTones, '');
+        }
+      }
+    }
+
+    if (
+      (
+           $rule =~ /Psalmi Dominica/i
+        || ($version =~ /cist/i && (($winner =~ /Sancti/i && $rank >= 2.2) || $antecapitulum))
+        || ($commune{Rule} && $commune{Rule} =~ /Psalmi Dominica/i)
+      )
+      && @antiphones
+      && $c
+      && ($antiphones[0] !~ /\;\;\s*[0-9]+/)
+      && ($rule !~ /Psalmi Feria|Psalmi ex Psalterio/i)
+    ) {
+
+      # Psalmi de Dominica cum Antiphonae
+      $prefix = translate("Psalmi, antiphonae", $lang) . ' ';
+      my $h = $hora;
+      $h .= '1' if $hora eq 'Laudes' && $version !~ /Monastic/;
+      @p = split("\n", $psalmi{"Day0 $h"});
+
+      if ($version =~ /Monastic/ && $hora eq 'Laudes') {
+        @p = split("\n", $psalmi{'DaymF Laudes'});
+      } elsif ($version =~ /Trident/ && $hora eq 'Laudes') {
+        @p = split("\n", $psalmi{'DayaC Laudes'});
+      }
+      setbuild2('Psalmi dominica');
+    } else {
+      @p = @psalmi;
+
+      # Cist: to get Sunday Psalms if "Psalmi Feria" rule is used,
+      # e.g. on Sundays in Octaves.
+      if ( $dayofweek == 0
+        && $rule =~ /Psalmi Feria/i
+        && $version =~ /monastic/i
+        && $hora eq 'Laudes')
+      {
+        @p = split("\n", $psalmi{'DayaC Laudes2'});
+        $p[2] = ";;62";
+      }
     }
   }
   my $lim = 5;
@@ -532,6 +559,7 @@ sub psalmi_major {
   if ($version =~ /^Ordo Praedicatorum/ && @antiphones == 1) {    #  psalmi ad Vesperam sub una antiphopna
     $lim = 1;
     @psalmi = ();
+    $p[0] =~ s/;;\d.*/;;112;116;145;146;147/ if $vespera == 1;    # first vesp. has same psalms always
   }
 
   if (@antiphones) {
@@ -604,8 +632,9 @@ sub psalmi_major {
   if ( alleluia_required($dayname[0], $votive)
     && $lang !~ /gabc/i
     && (!exists($winner{"Ant $hora"}) || $commune =~ /C10/)
+    && !$antecapitulum
     && $communetype !~ /ex/i
-    && ($version !~ /Trident/ || $hora eq 'Vespera')
+    && ($version !~ /Trident/ || $hora eq 'Vespera' && ($rank < 2 || $winner !~ /Sancti/i))
     && ($version !~ /Monastic/ || $hora ne 'Laudes' || $winner{Rank} !~ /Dominica/i))
   {
     $psalmi[0] =~ s/.*(?=;;)/ alleluia_ant($lang) /e;

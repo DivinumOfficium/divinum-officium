@@ -1,0 +1,9 @@
+[Lectio6]
+@Commune/C1:Lectio5:s/Y a la .*//s
+
+[Lectio7]
+@Commune/C1:Lectio5:s/.* Y a la /Y a la /s s/$/~/
+@Commune/C1:Lectio6:s/El .*//s
+
+[Lectio8]
+@Commune/C1:Lectio6:s/.* El /El /s

@@ -1,0 +1,185 @@
+[Incipit]
+/: The Priest :/~
+(sed rubrica Monastica)
+/: The Superior or the Hebdomadary Priest :/~
+/: about to bless the table, begins :/
+Bless ye. /:and the others repeat:/ Bless ye.
+/: Then he begins the Verse. :/
+
+[Versus Ante]
+$REGULAR_VERSUS
+(sed tempore Nativitatis)
+V. The Word was made flesh, alleluia.
+(sed die Sabbato Sancto)
+V. In the end of the sabbath, when it began to dawn towards the first day of the week, alleluia.
+(sed tempore Octava Paschæ)
+V. This is the day which the Lord hath made, alleluia.
+(sed tempore Octava Ascensionis)
+V. God is ascended with jubilee, alleluia.
+(sed tempore Octava Pentecostes)
+V. The Spirit of the Lord hath filled the whole world, alleluia.
+_
+(sed tempore Nativitatis)
+R. And dwelt among us, alleluia.
+(sed die Sabbato Sancto)
+R. Came Mary Magdalen and the other Mary to see the sepulchre, alleluia.
+(sed tempore Octava Paschæ)
+R. Let us be glad and rejoice therein, alleluia.
+(sed tempore Octava Ascensionis)
+R. And the Lord with the sound of trumpet, alleluia.
+(sed tempore Octava Pentecostes)
+R. And that which containeth all things hath knowledge of the voice, alleluia.
+
+[Versus Ante Prandium]
+@:Versus Ante:s/\$REGULAR_VERSUS/V. The eyes of all hope in thee, O Lord, * and thou givest them meat in due season. Thou openest thy hand, and fillest with blessing every living creature./
+
+[Versus Ante Coenam]
+@:Versus Ante:s/\$REGULAR_VERSUS/V. The poor shall eat and shall be filled, and they shall praise the Lord that seek him: their hearts shall live for ever and ever./
+
+[Oratio Ante]
+/: Afterwards :/~
+/: the Priest :/~
+(sed rubrica Monastica)
+/: the Superior or the Hebdomadary Priest :/~
+/: says: :/
+$Oremus
+Bless us, O Lord, and these thy gifts, which we are about to receive from thy bounty. Through Christ our Lord.
+R. Amen.
+
+[Benedictio Ante Prandium]
+/: Then the Reader :/
+$Jube domne
+Blessing. May the King of eternal glory make us partakers of the heavenly table.
+R. Amen.
+
+[Benedictio Ante coenam]
+/: Then the Reader :/
+$Jube domne
+Blessing. May the King of eternal glory bring us to the supper of life eternal.
+R. Amen.
+
+[Incipit Post]
+/: Thanks are given in this manner. :/
+/: When the Reader has said :/
+But thou, O Lord, have mercy on us.
+R. Thanks be to God.
+/: All rise and :/~
+/: the Priest :/~
+(sed rubrica Monastica)
+/: the Superior or the Hebdomadary Priest :/~
+/: begins: :/
+
+[Versus Post]
+$REGULAR_VERSUS1
+(sed tempore Nativitatis)
+V. The Lord hath made known, alleluia.
+(sed die Sabbato Sancto)
+V. In the end of the sabbath, when it began to dawn towards the first day of the week, alleluia.
+(sed tempore Octava Paschæ)
+V. This is the day which the Lord hath made, alleluia.
+(sed tempore Octava Ascensionis)
+V. Christ ascending on high, alleluia.
+(sed tempore Octava Pentecostes)
+V. They were all filled with the Holy Ghost, alleluia.
+$REGULAR_VERSUS2
+(sed tempore Nativitatis)
+R. His salvation, alleluia.
+(sed die Sabbato Sancto)
+R. Came Mary Magdalen and the other Mary to see the sepulchre, alleluia.
+(sed tempore Octava Paschæ)
+R. Let us be glad and rejoice therein, alleluia.
+(sed tempore Octava Ascensionis)
+R. Led captivity captive, alleluia.
+(sed tempore Octava Pentecostes)
+R. And they began to speak, alleluia.
+
+[Versus Post Prandium]
+@:Versus Post:s/\$REGULAR_VERSUS1/V. Let all thy works, O Lord, praise thee./ s/\$REGULAR_VERSUS2/R. And let thy saints bless thee./
+
+[Versus Post Coenam]
+@:Versus Post:s/\$REGULAR_VERSUS1/V. He hath made a remembrance of his wonderful works, being a merciful and gracious Lord:/ s/\$REGULAR_VERSUS2/R. He hath given food to them that fear him./
+
+[Oratio Post]
+V. He hath distributed, he hath given to the poor.
+R. His justice remaineth for ever and ever.
+V. I will bless the Lord at all times.
+R. His praise shall be always in my mouth.
+V. In the Lord shall my soul be praised.
+R. Let the meek hear and rejoice.
+V. O magnify the Lord with me.
+R. And let us extol his name together.
+V. Blessed be the name of the Lord.
+R. From henceforth now and for ever.
+/: Then without Let us pray. :/
+V. Vouchsafe, O Lord, to reward with eternal life all those who do us good for thy name's sake.
+R. Amen.
+V. Let us bless the Lord.
+R. Thanks be to God.
+V. May the souls of the faithful, through the mercy of God, rest in peace.
+R. Amen.
+$Pater totum secreto
+/: When this is ended, the Priest says: :/
+V. May God grant us his peace.
+R. Amen.
+
+[Gratiarum Prandium]
+/: Afterwards :/~
+/: the Priest :/~
+(sed rubrica Monastica)
+/: the Superior or the Hebdomadary Priest :/~
+/: says without more: :/
+v. We give thee thanks, almighty God, for all thy benefits: who livest and reignest world without end.
+R. Amen.
+/: Then is said alternately :/
+
+[Gratiarum Coenam]
+/: The Priest says: :/
+v. Blessed be God in his gifts, and holy in all his works: who liveth and reigneth world without end.
+R. Amen.
+/: Then is said alternately :/
+
+[Benedictio mensae]
+@:ANTE PRANDIUM
+(sed die Sabbato Sancto)
+
+
+_
+@:POST PRANDIUM
+(sed die Sabbato Sancto)
+
+
+_
+@:ANTE COENAM
+
+_
+@:IN FINE COENAE
+
+
+[Benedictio mensae in CD et P]
+#BEFORE SUPPER
+/: It is said without more and without chant. :/
+V. Christ became obedient for us unto death.
+/: Then all in secret. :/
+$Pater noster
+/: When this has been said, without further words the Priest blesses the table with the sign of the Cross, and neither Pray, Father, nor But thou is said. :/
+
+_
+#AT THE END OF SUPPER
+V. Christ became obedient for us unto death.
+&psalm(50,1)
+/: is said in secret :/
+$Pater noster.
+/: Then the Priest says the Prayer without more. :/
+/: Prayer. :/
+v. Look down, we beseech thee, O Lord, upon this thy family, for which our Lord Jesus Christ did not hesitate to be delivered into the hands of wicked men, and to undergo the torment of the cross.
+/: And Who with thee is not said, nor May the souls of the faithful, but is said in secret :/
+$Pater noster
+/: nor is May God grant us his peace added. :/
+
+[Benedictio mensae] (sed die in Cœna Domini dicitur)
+@:Benedictio mensae in CD et P
+
+[Benedictio mensae] (sed die in Parasceve dicitur)
+@:Benedictio mensae in CD et P:s/death./death, even to the death of the cross./g
+
+[Do not include below in vernacular]

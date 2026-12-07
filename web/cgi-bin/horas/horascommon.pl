@@ -150,6 +150,7 @@ sub occurrence {
     if ($tempTransfer =~ /\~/) {
       my @tr = split('~', $tempTransfer);
       $tempTransfer = shift @tr;
+      $tday = shift @tr if $tr[0] =~ /Tempora/i;
       @transfers = @transfers || @tr;
     }
 
@@ -183,7 +184,7 @@ sub occurrence {
         $tvesp = $hora =~ /(Vespera|Completorium)/i ? 3 : 2;
         %tempora = %{officestring('Latin', $tname)};
         $trank = $tempora{Rank};
-        $initia = ($tempora{Lectio1} =~ /!.*? 1\:1\-/) ? 1 : 0;
+        $initia = ($weekname !~ /Nat/i || $version !~ /Trident/i) && ($tempora{Lectio1} =~ /!.*? 1\:1\-/) ? 1 : 0;
       }
       @trank = split(";;", $trank);
 
@@ -215,6 +216,7 @@ sub occurrence {
         }
       }
     }
+
     $sfile = shift @commemoentries;    # get the filename for the Sanctoral office from the Kalendarium
 
     if ($permTransfer && $permTransfer =~ /Sancti/ && !transfered($permTransfer, $year, $version, $dioecesis)) {
@@ -234,16 +236,38 @@ sub occurrence {
       @commemoentries = grep { $_ !~ /02-23o/ } @commemoentries;
     }
 
-    if (checklatinfile(\$sfile) || $tempTransfer !~ /Tempora/) {
-      $sname = "$sfile.txt";
-      if ($caller && $hora =~ /(Matutinum|Laudes)/i) { $sname =~ s/11-02t/11-02/; }    # special for All Souls day
+    if ($sfile && checklatinfile(\$sfile) || $tempTransfer !~ /Tempora/) {
+      if ($sfile) {
+        $sname = "$sfile.txt";
+        if ($caller && $hora =~ /(Matutinum|Laudes)/i) { $sname =~ s/11-02t/11-02/; }    # special for All Souls day
 
-      %saint = %{setupstring('Latin', $sname)};
-      $srank = $saint{Rank};
-      @srank = split(";;", $srank);
+        %saint = %{setupstring('Latin', $sname)};
+        $srank = $saint{Rank};
+        @srank = split(";;", $srank);
+      } else {
+        %saint = ();
+        $srank = '';
+        @srank = ();
+      }
+
+      # Remove Octaves during Quadragesima
+      if ($srank[0] =~ /in.*octava/i && $tname =~ /Quad\d|Quadp3\-[3-6]/) {
+        $sfile = shift @commemoentries;
+
+        if (checklatinfile(\$sfile)) {
+          $sname = "$sfile.txt";
+          %saint = %{setupstring('Latin', $sname)};
+          $srank = $saint{Rank};
+          @srank = split(";;", $srank);
+        } else {
+          $srank = '';
+          %saint = {};
+          @srank = ();
+        }
+      }
 
       # If a Sanctoral feast has been side as per the temporal cycle, e.g. Spineæ Coronæ DNJC
-      if ($tempTransfer !~ /Tempora/) {
+      if ($tempTransfer && $tempTransfer !~ /Tempora/) {
         $tempTransfer = subdirname('Sancti', $version) . "$tempTransfer";
 
         if (checklatinfile(\$tempTransfer)) {
@@ -306,7 +330,7 @@ sub occurrence {
             && ($version !~ /196/ || $sname !~ /08\-09/))
 
           # Office of All Souls supersedes All Saints at Completorium from 1911 to 1959
-          || ( $version !~ /1960|Trident/
+          || ( $version !~ /196|Trident/
             && $hora =~ /Completorium/i
             && $month == 11
             && $day == 1
@@ -342,7 +366,7 @@ sub occurrence {
         || (
           $trank !~ /Dominica(?!.*Trinitatis)|Feria|Sabbato|In Octava/i && (
             ($trank[2] >= 6 && $srank[2] < 2.1)    # on Duplex I. cl nothing of Simplex and common octaves
-            || ($trank[2] >= 5 && $srank[2] == 2 && $srank[2] =~ /infra octavam/i)
+            || ($trank[2] >= 5 && $srank[2] == 2 && $srank[2] =~ /infra octavam|post Octavam Asc|Vigilia Pent/i)
           )
         )                                          # on Duplex II. cl nothing of common octaves
         || (
@@ -394,7 +418,6 @@ sub occurrence {
       $sname = '';
       @srank = ();
     }
-
   }
 
   # In Festo Sanctae Mariae Sabbato according to the rubrics.
@@ -454,7 +477,7 @@ sub occurrence {
   # Dispose of some cases in which the office can't be sanctoral:
   if ( !$srank[2]
     || ($version =~ /19(?:55|6)|Monastic.*Divino/i && $srank[2] <= 1.1)
-    || $trank[0] =~ /Sanctæ Mariaæ Sabbato/i)
+    || $trank[0] =~ /Sanctæ Mariæ Sabbato/i)
   {
     # if we have no sanctoral office, or it was reduced to a commemoration by Cum nostra or its our Lady on Saturday
     $sanctoraloffice = 0;    # Office is temporal
@@ -505,7 +528,7 @@ sub occurrence {
       $c =~ s/\n//sg;
       my %communesname = split(',', $c);
       $commune =~ /^.*(C\d.*)\.txt/;
-      $officename[1] .= " $communetype $communesname{$1} [$commune]";
+      $officename[1] .= "\n$communetype $communesname{$1} [$commune]";
     }
 
     if ($winner =~ /01-12t/ && $hora =~ /laudes/i) {
@@ -527,24 +550,32 @@ sub occurrence {
       $commemoratio = "$transferedC.txt";
       my %tc = %{setupstring('Latin', "$transferedC.txt")};
       my @cr = split(";;", $tc{Rank});
-      $comrank = $cr[2];
-      $cvespera = $svesp;
-      $officename[2] = "Commemoratio: $cr[0]";
 
-      if ($version =~ /196/i) {
-        $officename[2] =~ s/:/ ad Laudes tantum:/ if $cr[2] < 6;
-      } elsif ($version !~ /trident/i && $srank[2] >= 6) {
-        $officename[2] =~ s/:/ ad Laudes tantum:/ if $cr[2] < 4.2 && $cr[2] != 2.1 && $srank[0] !~ /infra octavam/i;
-      } elsif ($srank[2] >= 6 && $srank[0] !~ /in.*octava/i && $cr[2] < 3.1 && $cr[2] != 2.999) {
+      # Pre-1960: Simplex have no 2nd Vespers
+      unless ($version !~ /196/ && $svesp == 3 && $cr[2] < 2) {
+        $comrank = $cr[2];
+        $cvespera = $svesp;
+        $officename[2] = "Commemoratio: $cr[0]";
 
-        # for Tridentine:  either Transfer or no Commemoration in Duplex I. cl. (of Sanctoral) unless dies 8va
-        $commemoratio = '';
-        $comrank = 0;
-        @commemoentries = ();
-        $officename[2] = '';
-      } else {
-        $officename[2] =~ s/:/ ad Laudes \& Matutinum:/
-          if $srank[2] >= 5 && $cr[2] < 2 && $srank[0] !~ /infra octavam/i;
+        if ($version =~ /196/i) {
+          $officename[2] =~ s/:/ ad Laudes tantum:/ if $cr[2] < 6;
+        } elsif ($version !~ /trident/i && $srank[2] >= 6) {
+          $officename[2] =~ s/:/ ad Laudes tantum:/
+            if $cr[2] < 4.2 && $cr[2] != 2.1 && $srank[0] !~ /infra octavam|post Octavam Asc|Vigilia Pent/i;
+        } elsif ($srank[2] >= 6
+          && $srank[0] !~ /in.*octava|post Octavam Asc|Vigilia Pent/i
+          && $cr[2] < 3.1
+          && $cr[2] != 2.999)
+        {
+
+          # for Tridentine:  either Transfer or no Commemoration in Duplex I. cl. (of Sanctoral) unless dies 8va
+          $commemoratio = '';
+          $comrank = 0;
+          @commemoentries = ();
+          $officename[2] = '';
+        } elsif ($srank[2] >= 5 && $cr[2] < 2 && $srank[0] !~ /infra octavam|post Octavam Asc|Vigilia Pent/i) {
+          $officename[2] =~ s/:/ ad Laudes \& Matutinum:/;
+        }
       }
     } elsif ($transfered) {    #&& !$vflag)
       if ($hora !~ /Vespera|Completorium/i) {
@@ -588,45 +619,19 @@ sub occurrence {
       $officename[2] =~ s/:/ ad Laudes tantum:/ if ($srank[2] >= 5 && $saint{'Commemoratio 2'} || $version =~ /196/);
     }
 
-    if ( ($hora =~ /matutinum/i || (!$officename[2] && $hora !~ /Vespera|Completorium/i))
+    if ( (!$hora || $hora =~ /matutinum/i || (!$officename[2] && $hora !~ /Vespera|Completorium/i))
       && $rank < 7
-      && $trank[0]
-      && !$missa)
+      && $trank[0])
     {
-      my %scrip = %{officestring('Latin', $tname)};
-
-      if (
-           !(exists($saint{"Lectio1"}) && ($saint{Rule} !~ /Lectio1 Quad/i || $tname =~ /Quad(\d|p3\-[3456])/i))
-        && exists($scrip{Lectio1})
-        && $scrip{Lectio1} !~ /evangelii/i
-        && ( $saint{Rank} !~ /\;\;ex /
-          || ($version =~ /trident/i && $saint{Rank} !~ /\;\;(vide|ex) /i)
-          || $saint{Rule} =~ /Lectio1 temp/i)
-      ) {
-        my $ittable = initiarule($month, $day, $year);
-
-        if ($ittable && $ittable !~ /\~[A]$/) {
-
-          # If we have transferred scripture which is not coming "after" the actual day's
-          # we put the source of the transferred Letio1 into the headline
-          my @tsfile = split('~', $ittable);
-          my $tsfile = subdirname('Tempora', $version) . $tsfile[0] . ".txt";
-          %tscrip = %{officestring('Latin', $tsfile)};
-          $tsrank = $tscrip{Rank} || $tscrip{Scriptura};
-          $tsrank =~ s/\s*;;.*|\s*$//s;
-          $officename[2] = "Tempora: $trank[0] (Scriptura ut in: $tsrank)" if $tsfile !~ $tfile && $tsrank;
-        } elsif ($version !~ /monastic/i || $tname !~ /(?:Pasc|Pent)/ || $month > 10) {
-          $officename[2] = "Tempora: $trank[0]";
-        } else {
-          $officename[2] = "Scriptura: $trank[0]";
-        }
-      } else {
-        $officename[2] = "Tempora: $trank[0]";
-      }
       $scriptura = $tname;
+      %scriptura = %{officestring('Latin', $tname)};
+      $officename[3] = "Tempora: $trank[0]\n" if $trank[0] && $officename[2] !~ /$trank[0]/i;
     } elsif ($missa) {
       $scriptura = $tname;
+    } elsif (exists($saint{Lectio1}) && $version !~ /196/) {
+      $officename[3] .= "L1 propria";
     }
+
   } else {    # winner is Tempora
     if ($hora !~ /Vespera/i && $trank[2] < ($version =~ /cist/i ? 1.25 : 1.5) && $transfervigil)
     {         # Vigil transfered to an empty or Simplex only day
@@ -653,7 +658,7 @@ sub occurrence {
       my $c = getdialog('communes');
       $c =~ s/\n//sg;
       my %communesname = split(',', $c);
-      $officename[1] .= " $communetype $communesname{$commune} [$commune]";
+      $officename[1] .= "\n$communetype $communesname{$commune} [$commune]";
     }
 
     if ($version =~ /1960/ && $vespera == 1 && $rank >= 6 && $comrank < 5) {
@@ -676,13 +681,7 @@ sub occurrence {
       $laudesonly = ($missa) ? '' : ($climit1960 == 2) ? ' ad Laudes tantum' : '';
     }
 
-    if ( ($winner =~ /Epi1\-0a/ || ($winner =~ /Epi1\-0/ && $version =~ /altovadensis/i))
-      && ($hora =~ /laudes/i || ($vespera == 3 && $day != 12)))
-    {
-      unshift(@commemoentries, 'Sancti/01-06.txt');
-      $commemoratio = 'Sancti/01-06.txt';
-      $comrank = 5.6;
-    } elsif ($srank[2]
+    if ( $srank[2]
       && $climit1960
       && $tempora{Rule} !~ /omit.*? commemoratio/i
       && $tempora{Rule} !~ /No commemoratio/i)
@@ -707,7 +706,8 @@ sub occurrence {
         $officename[2] =~ s/:/ ad Laudes tantum:/
           if $srank[2] < 4.2
           && $srank[2] != 2.1
-          && $trank[0] !~ /infra octavam|cinerum|majoris hebd|in Octava|Albis|Quattuor Temporum Pentecostes/i
+          && $trank[0] !~
+          /infra octavam|Vigilia Pent|cinerum|majoris hebd|in Octava|Albis|Quattuor Temporum Pentecostes/i
           && $tname !~ /Adv|Quad/i;
       } elsif ($laudesonly) {
         $officename[2] =~ s/:/ $laudesonly:/;
@@ -715,7 +715,7 @@ sub occurrence {
         $officename[2] =~ s/:/ ad Laudes \& Matutinum:/
           if $trank[2] >= 5
           && $srank[2] < 2
-          && $trank[0] !~ /infra octavam|cinerum|majoris hebd|in Octava|Albis/i
+          && $trank[0] !~ /infra octavam|Vigilia Pent|cinerum|majoris hebd|in Octava|Albis/i
           && $tname !~ /Adv|Quad/i;
       }
 
@@ -739,12 +739,12 @@ sub occurrence {
           $officename[2] =~ s/:/ $laudesonly:/ if ($trank[2] >= 5 && $cr[2] < 2) || ($climit1960 == 2);
         } elsif ($version !~ /trident/i && $trank[2] >= 6) {
           $officename[2] =~ s/:/ ad Laudes tantum:/
-            if $cr[2] < 4.2 && $cr[2] != 2.1 && $trank[0] !~ /infra octavam|cinerum|majoris hebd/i;
+            if $cr[2] < 4.2 && $cr[2] != 2.1 && $trank[0] !~ /infra octavam|Vigilia Pent|cinerum|majoris hebd/i;
         } elsif ($laudesonly) {
           $officename[2] =~ s/:/ $laudesonly:/;
         } else {
           $officename[2] =~ s/:/ ad Laudes \& Matutinum:/
-            if $trank[2] >= 5 && $cr[2] < 2 && $trank[0] !~ /infra octavam|cinerum|majoris hebd/i;
+            if $trank[2] >= 5 && $cr[2] < 2 && $trank[0] !~ /infra octavam|Vigilia Pent|cinerum|majoris hebd/i;
         }
       } else {
         $commemoratio = '';
@@ -769,6 +769,14 @@ sub occurrence {
       $comrank = 0;
     }
 
+    if ( ($winner =~ /Epi1\-0a/ || ($winner =~ /Epi1\-0/ && $version =~ /altovadensis/i))
+      && ($hora =~ /laudes/i || ($vespera == 3 && $day != 12)))
+    {
+      unshift(@commemoentries, 'Sancti/01-06.txt');
+      $commemoratio = 'Sancti/01-06.txt';
+      $comrank = 5.6;
+    }
+
     if (!$commemoratio && $sname) {    # if only a Vigil to be commemorated
       $sname =~ s/v\././;
       my %s = %{setupstring('Latin', $sname)};
@@ -776,11 +784,34 @@ sub occurrence {
       if ($s{Rank} =~ /Vigil/i && exists($s{"Commemoratio 2"})) { $commemorated = $sname; }
     }
 
-    if (!($officename[2] || $missa)) {
+  }
 
-      my $ittable = initiarule($month, $day, $year);
+  if (
+    !$missa
+    && (!$hora
+      || $hora =~ /matutinum/i
+      || (!$officename[2] && $hora !~ /Vespera|Completorium/i && $saint{Rule} !~ /Lectio1 temp/i))
+    && $rank < 7
+    && $trank[0]
+  ) {
+    my $ittable = initiarule($month, $day, $year);
 
-      if ($ittable && $ittable !~ /\~[A]$/) {
+    if (
+      $version !~ /196/
+      && (
+        !$sanctoraloffice
+        || !(
+             (exists($saint{"Lectio1"}) || $saint{Rule} =~ /In 1 Nocturno lectiones ex/i)
+          && ($saint{Rule} !~ /Lectio1 Quad/i || $tname =~ /Quad(\d|p3\-[3456])/i)
+        )
+        && exists($scriptura{Lectio1})
+        && $scriptura{Lectio1} !~ /evang[eé]lii/i
+        && ( $saint{Rank} !~ /\;\;ex /
+          || $saint{Rule} =~ /Lectio1 temp/i)
+      )
+    ) {
+
+      if ($ittable && $ittable =~ /\~H$/) {
 
         # If we have transferred scripture which is not coming "after" the actual day's
         # we put the source of the transferred Letio1 into the headline
@@ -789,9 +820,87 @@ sub occurrence {
         %tscrip = %{officestring('Latin', $tsfile)};
         $tsrank = $tscrip{Rank} || $tscrip{Scriptura};
         $tsrank =~ s/\s*;;.*|\s*$//s;
-        $officename[2] = "Scriptura ut in: $tsrank";
+        $officename[3] .= "R1 de Historia ut in $tsrank\n";
+      } elsif ($ittable || $initia || ($winner =~ /Nat1-0|Nat30/ && $version =~ /^Trident/i)) {
+        my ($lnum, $incipit, $source, $verbum);
+
+        my %tw = $sanctoraloffice ? %scriptura : %tempora;
+        %tw = resolveitable(\%tw, $ittable, 'Latin') if $ittable;
+        %tw = resolveTempNat(\%tw, 'Latin', 1, 'none') if $winner =~ /Nat1-0|Nat30/ && $version =~ /^Trident/i;
+
+        my @tsfile = split('~', $ittable);
+
+        if (!$ittable || $ittable =~ /~A/) {
+          unshift(@tsfile, $tfile);
+        }
+
+        my $tweek = our $monthday =~ /^(\d+)/ ? $1 : $weekname;
+
+        while (!$lnum || $lnum < ($version =~ /monastic/i ? 4 : 3)) {
+
+          $lnum++;
+          $tw{"Lectio$lnum"} =~ /(?:([\w\s]+?)\n)?(?:\!([\d\s\w-:]+?)\n)?/s;
+          $incipit = $1;
+          $source = $2;
+          next unless $incipit;
+
+          my $tsfile = shift @tsfile;
+
+          $officename[3] .= "L$lnum $incipit";
+
+          if (!$tsfile || $tsfile =~ /^[ABRH]$/ || $tsfile eq $tfile) {
+            if ($trank[0] =~ /(Dominica|Feria|Sabbato)/) {
+              $officename[3] .= $sanctoraloffice ? " ex $1 curr.\n" : "\n";
+            }
+            next;
+          } elsif ($tsfile eq "$tweek-" . ($dayofweek - 1)) {
+            $officename[3] .= " ex heri\n";
+            next;
+          } elsif ($tsfile eq "$tweek-" . ($dayofweek + 1)) {
+            $officename[3] .= " e cras\n";
+            next;
+          }
+
+          # If we have transferred scripture which is not coming "after" the actual day's
+          # we put the source of the transferred Letio1 into the headline
+          $tsfile = subdirname('Tempora', $version) . $tsfile . ".txt";
+          %tscrip = %{officestring('Latin', $tsfile)};
+          $tsrank = $tscrip{Rank} || $tscrip{Scriptura};
+          $tsrank =~ s/\s*;;.*|\s*$//s;
+
+          $officename[3] .= " e $tsrank\n" if $tsfile !~ $tfile && $tsrank;
+        }
+      } elsif ((!$hora || $hora =~ /matutinum/i)
+        && ($version !~ /monastic/i || $tname !~ /(?:Pasc|Pent)/ || $month > 10))
+      {
+        $officename[3] =~ s/Tempora/Scriptura/;
+      }
+    } elsif (exists($saint{Lectio1}) && $version !~ /196/) {
+      $officename[3] .= "L1 propria";
+    } elsif ($version !~ /196/) {
+      if ( $saint{Rule} =~ /In 1 Nocturno Lectiones ex (Commun[ei]|C\d+[a-z]*)(?: in (\d+) loco)?/i
+        || $communetype eq 'ex')
+      {
+        my $loco = $2;
+        my $com = (!$1 || $1 =~ /^Commun[ei]$/i) ? $commune : subdirname('Commune', $version) . "$1.txt";
+        %com = %{setupstring('Latin', $com)};
+        my $comName = $com{'Officium'};
+        $comName =~ s/Vigilia/Homilia ut in Vigilia/;
+        $comName =~ s/Commune/ex Communi/;
+        $comName =~ s/^In/ut in/;
+        $officename[3] .= "L1 $comName";
+        $officename[3] .= " in $loco loco" if $loco > 1;
       }
     }
+
+    $officename[3] =~ s/propria/Homilia/
+      if $saint{Lectio1} =~ /\!(Matt|Marc|Luc|Joannes)\s+[0-9]+\:[0-9]+\-[0-9]+/i || $srank[0] =~ /(Vigilia)/i;
+
+    #    if ($commemoratio) {
+    #
+    #      my $l1 = lectio(9, 'Latin', 'none');
+    #      $error .= $l1;
+    #    }
   }
 
   if ($month == 1 && $day < 14 && $officename[0] !~ /Epi/i) { $officename[0] = "Nat$day"; }
@@ -884,14 +993,7 @@ sub concurrence {
     $cwrank[2] = $crank = $version =~ /altovadensis/i ? 3.9 : $version =~ /trident/i ? 2.9 : 4.9;
   }
 
-  if ( $cwrank[0] =~ /in.*octava/i
-    && ($wrank[0] =~ /Dominica/i || ($winner =~ /Sancti/ && $wrank !~ /in.*octava/i))
-    && $version =~ /divino/i)
-  {
-
-    # Commemoration of resumed Octave on Sunday from 1st Vespers (Divino only)
-    $octvespera = 1;
-  } elsif ($cwrank[0] =~ /Dominica/i && $trank[0] =~ /in.*octava/i
+  if ($cwrank[0] =~ /Dominica/i && $trank[0] =~ /infra.*octava/i
     || ($cwrank[0] =~ /infra.*octav/i && $version =~ /Trident/))
   {
 
@@ -900,6 +1002,13 @@ sub concurrence {
 
     # On Saturday in Cist. rite, it's always from 1st Vespers
     $octvespera = 1 if $version =~ /cist/i && $dayofweek == 6;
+  } elsif ($cwrank[0] =~ /infra.*octava|Vigilia Pent/i
+    && ($wrank[0] =~ /Dominica/i || ($winner =~ /Sancti/ && $wrank !~ /infra.*octava/i))
+    && $version =~ /divino/i)
+  {
+
+    # Commemoration of resumed Octave on Sunday from 1st Vespers (Divino only)
+    $octvespera = 1;
   }
 
   if ($ctrank[0] =~ /(?<!De )Dominica|Trinitatis/i
@@ -951,10 +1060,10 @@ sub concurrence {
       && $cwinner{Rank} !~ /in Vigilia Epi|in octava|infra octavam|Dominica|C10/i)
 
     # before DA infra octavam always gets commemorated as at 2nd Vespers; after DA also when the office is of the octave
-    || ( $cwinner{Rank} =~ /infra octavam/i
+    || ( $cwinner{Rank} =~ /infra octavam|Vigilia Pent/i
       && $cwinner{Rank} !~ /Dominica/i
       && ($version =~ /trident/i || $sanctoraloffice == $csanctoraloffice)
-      && $winner{Rank} =~ /infra octavam|Quat.*Pent|Dominica (Resurrectionis|Pentecostes)/i)
+      && $winner{Rank} =~ /infra octavam|post Octavam Asc|Quat.*Pent|Dominica (Resurrectionis|Pentecostes)/i)
 
     # infra 8vam Pasch & Pent
     || ($weekname =~ /Pasc[07]/i && $cwinner{Rank} !~ /Dominica/i)
@@ -982,7 +1091,7 @@ sub concurrence {
       && $version !~ /1955|196/
     ) {
       $vespera = 3;
-      $dayname[2] = $tomorrowname[2] . "<br/>Vespera de Officio occurente, Commemoratio Sanctorum crastinorum tantum";
+      $dayname[3] = $tomorrowname[3] = "Vespera de Officio occurente, Commemoratio Sanctorum crastinorum tantum";
       $cwrank = '';
       $ctname = '';
       %cwinner = {};
@@ -996,9 +1105,9 @@ sub concurrence {
       $vespera = 3;
 
       if ($sanctoraloffice) {
-        $dayname[2] .= "<br/>Vespera de Officio occurente; nihil de sequenti";
+        $dayname[3] = "Vespera de Officio occurente; nihil de sequenti";
       } else {
-        $dayname[2] .= "<br/>Vespera de Tempore occurente; nihil de sequenti";
+        $dayname[3] = "Vespera de Tempore occurente; nihil de sequenti";
       }
       $cwrank = '';
       $csname = '';
@@ -1010,12 +1119,14 @@ sub concurrence {
       @ccommemoentries = ();
     } else {
       $vespera = 3;
-      $dayname[2] = '' unless $dayname[2] =~ /Dominica|Advent|Quadr|Pass/i;
+      $dayname[2] = ''
+        unless $dayname[2] =~ /Dominica|Advent|Quadr|Pass|Asc/i
+        || ($comrank >= 2.1 && $dayname[2] !~ /ad Laudes|Rogatio/i);
 
       if ($sanctoraloffice) {
-        $dayname[2] .= "<br/>Vespera de Officio occurente" unless $version =~ /1955|196/;
+        $dayname[3] = "Vespera de Officio occurente" unless $version =~ /1955|196/;
       } else {
-        $dayname[2] .= "<br/>Vespera de Tempore occurente" unless $version =~ /1955|196/;
+        $dayname[3] = "Vespera de Tempore occurente" unless $version =~ /1955|196/;
       }
       $cwrank = '';
       $ctname = '';
@@ -1026,7 +1137,7 @@ sub concurrence {
       $cvespera = 0;
       @ccommemoentries = ();
     }
-  } elsif (!$sanctoraloffice && !$csanctoraloffice) {
+  } elsif (!$sanctoraloffice && !$csanctoraloffice && $cwinner !~ /C10/) {
 
     # two "concurrent" Tempora
     if ($crank >= $rank || $tempora{Rule} =~ /No secunda vespera/i) {
@@ -1039,9 +1150,9 @@ sub concurrence {
 
         # Unless the next day is a genuine Duplex I. classis feast, Semiduplex saints get commemorated
         my $hodie = $comrank >= $ccomrank ? 'hodiernorum tantum' : 'tantum';
-        $tomorrowname[2] = $dayname[2] .= "<br/>Vespera de sequenti; Commemoratio Sanctorum $hodie";
+        $tomorrowname[3] = $dayname[3] = "Vespera de sequenti; Commemoratio Sanctorum $hodie";
       } else {
-        $tomorrowname[2] .= "<br/>Vespera de sequenti.";
+        $tomorrowname[3] = "Vespera de sequenti.";
         @commemoentries = ();
         $commemoratio = '';
       }
@@ -1054,7 +1165,7 @@ sub concurrence {
     } else {
       $vespera = 3;
       $tvesp = 3;
-      $dayname[2] .= "<br/>Vespera de Tempore præcedenti; nihil de sequenti";
+      $dayname[3] = "Vespera de Tempore præcedenti; nihil de sequenti";
       $ctrank = '';
       $ctname = '';
       %cwinner = {};
@@ -1100,8 +1211,35 @@ sub concurrence {
     }
 
     if (
+      # Rubr. 1960 n. 105: a I. cl. feast of a Saint before a I. cl. Sunday are of the same class:
+      # 2nd Vespers of the feast in their entirety, commemoration of the Sunday
+      # (e.g. the Annunciation before Laetare, St. Joseph before a Sunday of Lent)
+      $version =~ /196/
+      && $rank >= 6
+      && $crank >= 6
+      && $crank > $rank
+      && $sanctoraloffice
+      && !$csanctoraloffice
+      && $cwrank[0] =~ /Dominica/i
+    ) {
+      $vespera = 3;
+      $cvespera = 1;
+      $commemoratio = $cwinner;
+      $dayname[2] = "Commemoratio: $cwrank[0]";
+      $dayname[3] = "Vespera de præcedenti; commemoratio de sequenti";
+      $dayname[3] .= " Dominica" if $cwinner{Rank} =~ /Dominica/i;
+    } elsif (
       # On Saturday, 1st Vespers gets commemorated in Festis I. cl. github #3907
-      ($rank >= (($version =~ /19(?:55|6)/ && $dayofweek < 6) ? 6 : 7) && $crank < 6)
+      ($rank >= (($version =~ /19(?:55|6)/ && $version !~ /Barroux/ && $dayofweek < 6) ? 6 : 7) && $crank < 6)
+
+      # Rubr. 1960 nn. 104, 112 a: a I. cl. feast of the Lord before a lesser feast of the Lord:
+      # 2nd Vespers of the former, nothing of the latter (the Epiphany on a Saturday, the Holy Family)
+      || ( $version =~ /196/
+        && $rank >= 6
+        && $crank
+        && $crank < $rank
+        && $winner{Rule} =~ /Festum Domini/i
+        && $cwinner{Rule} =~ /Festum Domini/i)
 
       # Rubr. 1960: on a II. cl Sunday nothing at 1st Vespers in concurrence with a Feast of the Lord
       || ( $version =~ /196/
@@ -1116,7 +1254,7 @@ sub concurrence {
       # no commemoration of Precious Blood on the Feast of the Sacred Heart: Github #4586
       || ($winner =~ /Pent02-5/ && $cwinner =~ /07-01\./)
     ) {
-      $dayname[2] .= "<br/>Vespera de præcedenti; nihil de sequenti";
+      $dayname[3] = "Vespera de præcedenti; nihil de sequenti";
       $cwinner = '';
       %cwinner = ();
       $vespera = 3;
@@ -1163,9 +1301,9 @@ sub concurrence {
         # privilidged Feria, Dominica, or infra 8vam only
         # except for Saturdays at 1st Vespers of the Sunday
         # no Commemoration of the Octaves of Ssmi Corporis and Ssmi Cordis on Precious Blood #4586
-        $dayname[2] .= "<br/>Vespera de sequenti; commemoratio de off. priv. tantum";
+        $dayname[3] = "Vespera de sequenti; commemoratio de off. priv. tantum";
       } else {
-        $dayname[2] .= "<br/>Vespera de sequenti; nihil de præcedenti";
+        $dayname[3] = "Vespera de sequenti; nihil de præcedenti";
         $commemoratio = '';
         $comrank = 0;
         @commemoentries = ();
@@ -1191,7 +1329,7 @@ sub concurrence {
       $winner = $cwinner;
       $cwinner = $commemoratio;
       @dayname = @tomorrowname;
-      $dayname[2] .= "<br/>Vespera de sequenti; commemoratio de præcedenti Dominica";
+      $dayname[3] = "Vespera de sequenti; commemoratio de præcedenti Dominica";
       $rank = $crank;
       $commune = $ccommune;
       $communetype = $ccommunetype;
@@ -1211,12 +1349,12 @@ sub concurrence {
       $cvespera = 1;
       $commemoratio = $cwinner;
       $dayname[2] = "Commemoratio: $cwrank[0]";
-      $dayname[2] .= "<br/>Vespera de præcedenti; commemoratio de sequenti";
-      $dayname[2] .= " Dominica" if $cwinner{Rank} =~ /Dominica/i;
+      $dayname[3] = "Vespera de præcedenti; commemoratio de sequenti";
+      $dayname[3] .= " Dominica" if $cwinner{Rank} =~ /Dominica/i;
     } elsif ($flcrank == $flrank) {    # "flattend ranks" are equal => a capitulo
       $commemoratio = $winner;
       %commune =
-        ($version =~ /trident/i || $flrank >= 5)
+        ($version =~ /trident/i || $flrank >= 5) && $commune
         ? %{officestring($lang1, $commune, 0)}
         : ();                          #  Commune psalms only in Trident or Dpx I./II.cl
       $tomorrowname[2] = "Commemoratio: $wrank[0]";
@@ -1229,7 +1367,7 @@ sub concurrence {
 
       if ($antecapitulum) {
         my %winner2 = %{officestring($lang2, $winner, 0)};
-        my %commune2 = %{officestring($lang2, $commune, 0)};
+        my %commune2 = $commune ? %{officestring($lang2, $commune, 0)} : ();
         $antecapitulum2 =
             (exists($winner2{'Ant Vespera 3'})) ? $winner2{'Ant Vespera 3'}
           : (exists($winner2{'Ant Vespera'})) ? $winner2{'Ant Vespera'}
@@ -1258,7 +1396,7 @@ sub concurrence {
       $rank = $crank;
       $commune = $ccommune;
       $communetype = $ccommunetype;
-      $dayname[2] .= "<br/>A capitulo de sequenti; commemoratio de præcedenti";
+      $dayname[3] = "A capitulo de sequenti; commemoratio de præcedenti";
     } elsif ($crank > $rank) {    # tommorow is outranking today
       $vespera = 1;
       $commemoratio = $winner;
@@ -1270,23 +1408,28 @@ sub concurrence {
       $rank = $crank;
       $commune = $ccommune;
       $communetype = $ccommunetype;
-      $dayname[2] .= "<br/>Vespera de sequenti; commemoratio de præcedenti";
+      $dayname[3] = "Vespera de sequenti; commemoratio de præcedenti";
     } else {                      # today is outranking tomorrow
       $commemoratio = $cwinner;
       $dayname[2] = "Commemoratio: $cwrank[0]";
       $vespera = 3;
       $cvespera = 1;
-      $dayname[2] .= "<br/>Vespera de præcedenti; commemoratio de sequenti";
+      $dayname[3] = "Vespera de præcedenti; commemoratio de sequenti";
 
-      if ($cwinner{Rank} =~ /infra octavam/i || $ccommemoentries[0] =~ /infra octavam/i) {
+      if ( $cwinner{Rank} =~ /infra octavam (.*?)\;|post Octavam Asc|Vigilia Pent/i
+        || $ccommemoentries[0] =~ /infra octavam (.*?)\;|post Octavam Asc|Vigilia Pent/i)
+      {
         my @comentries = ();
         my %cstr = ();
+        my $octave = $1;
 
         foreach $commemo (@commemoentries) {
           if (!(-e "$datafolder/Latin/$commemo") && $commemo !~ /txt$/i) { $commemo =~ s/$/\.txt/; }
           %cstr = %{officestring('Latin', $commemo, 0)};
 
-          unless (!%cstr || ($cstr{Rank} =~ /infra octavam/i && $cstr{Rank} !~ /Dominica/i)) {
+          unless (!%cstr
+            || ($cstr{Rank} =~ /infra octavam $octave|post Octavam Asc|Vigilia Pent/i && $cstr{Rank} !~ /Dominica/i))
+          {
             push(@comentries, $commemo);
           }
         }
@@ -1295,9 +1438,7 @@ sub concurrence {
     }
   }
 
-  if ($hora =~ /completorium/i) {
-    $dayname[2] = '';
-  }
+  $dayname[3] = $dayname[2] = '' if $hora =~ /completorium/i;
 
   ### Restrict commemoration according to the respective rubrics
   if ($vespera == 3) {    # We have 2nd Vespers:
@@ -1315,9 +1456,11 @@ sub concurrence {
       if (!(-e "$datafolder/Latin/$commemo") && $commemo !~ /txt$/i) { $commemo =~ s/$/\.txt/; }
       %cstr = %{officestring('Latin', $commemo, 1)};
 
-      if (($commemo =~ /tempora/i || $cstr{Rank} =~ /infra octavam/i) && $cstr{Rank} !~ /Dominica/i) {
-        next;
-      }    # no superseded Tempora or day within octave can have 1st vespers unless a Sunday
+      if (($commemo =~ /tempora/i || $cstr{Rank} =~ /infra octavam|post Octavam Asc|Vigilia Pent/i)
+        && $cstr{Rank} !~ /Dominica/i)
+      {
+        next;    # no superseded Tempora or day within octave can have 1st vespers unless a Sunday
+      }
 
       if (%cstr) {
         my @cr = split(";;", $cstr{Rank});
@@ -1371,9 +1514,15 @@ sub concurrence {
     @comentries = ();
 
     foreach $commemo (@commemoentries) {
-      if ($commemo =~ /tempora/i && $trank[2] != 1.15 && ($trank[2] < 2 || $trank[0] =~ /Rogatio|Quattuor.*Sept/i)) {
-        next;
-      }    # Feria minor and Vigils have no Vespers if superseded
+      if (
+           $commemo =~ /tempora/i
+        && $trank[2] != 1.15
+        && ( $trank[2] < 2
+          || $trank[0] =~ /Rogatio|Quattuor.*Sept/i
+          || ($trank[0] =~ /infra Octavam (.*)/i && $ctrank[0] =~ /in Octava (.*)/i && $1 eq $2))
+      ) {
+        next;    # Feria minor and Vigils and dies infra 8vam preceding Die in 8va have no Vespers if superseded
+      }
       if (!(-e "$datafolder/Latin/$commemo") && $commemo !~ /txt$/i) { $commemo =~ s/$/\.txt/; }
       %cstr = %{officestring('Latin', $commemo, 0)};
 
@@ -1382,7 +1531,7 @@ sub concurrence {
 
         unless (($cr[2] < $ranklimit && !($cr[2] == 1.15 || $cr[2] == 2.1 || $cr[2] == 2.99 || $cr[2] == 3.9))
           || $cstr{Rule} =~ /No secunda vespera/i
-          || $cr[0] =~ /De VII di/i)
+          || $cr[0] =~ /De VII di|Die VII infra/i)
         {
           push(@comentries, $commemo);
         }    # sort out (Semi-)duplex and infra 8vam communis except for Feria major / Dominica major
@@ -1403,7 +1552,14 @@ sub concurrence {
       if (!(-e "$datafolder/Latin/$commemo") && $commemo !~ /txt$/i) { $commemo =~ s/$/\.txt/; }
       %cstr = %{officestring('Latin', $commemo, 1)};
 
-      if (($commemo =~ /tempora/i || $cstr{Rank} =~ /infra octavam/i) && $cstr{Rank} !~ /Dominica/i) {
+      if (
+        (
+          $commemo =~ /tempora/i || ($cstr{Rank} =~ /infra octavam/i
+            && $cwrank[0] !~ /infra octavam/i
+            && $srank[0] !~ /In Commemoratio.*Defunctorum/)
+        )
+        && $cstr{Rank} !~ /Dominica/i
+      ) {
         next;    # no superseded Tempora or day within octave can have 1st vespers unless a Sunday
       }
 
@@ -1442,7 +1598,6 @@ sub extract_common {
     # Genuine common.
     $communetype = $1;
     $commune = $2;
-    $communetype = 'ex' if ($version =~ /Trident/i && $office_rank >= 2);
 
     if ($paschal_tide) {
       my $divfolder = $datafolder;
@@ -1574,7 +1729,7 @@ sub precedence {
     : '';
 
   ### Get the relevant Office and Commemorations
-  if ($hora =~ /vespera|completorium/i && $votive !~ /C12/i) {
+  if ($hora =~ /vespera|completorium/i) {
     concurrence($day, $month, $year, $version, $dioecesis);
   } else {
     occurrence($day, $month, $year, $version, $dioecesis, 0);
@@ -1684,9 +1839,9 @@ sub precedence {
   if ($scriptura) {
     %scriptura = %{officestring($lang1, $scriptura)};
 
-    if (!$dayname[2] && $scriptura !~ /Nat0[12345]/) {
-      $dayname[2] = "Scriptura: $scriptura{Rank}  $scriptura";
-      $dayname[2] =~ s/;;.*//s;
+    if (!$dayname[2] && !$dayname[3] && $scriptura !~ /Nat0[12345]/) {
+      $dayname[3] = "Scriptura: $scriptura{Rank}  $scriptura";
+      $dayname[3] =~ s/;;.*//s;
     }
   }
 
@@ -1738,14 +1893,14 @@ sub precedence {
           $vtv = 'C12Q';
         }
       }
-      $commemoratio = $commemoratio1 = $cwinner = $scriptura = $commune = '';
-      %commemoratio = %commemoratio1 = %cwinner = %scriptura = %commune = {};
+      $commemoratio = $commemoratio1 = $cwinner = $scriptura;
+      %commemoratio = %commemoratio1 = %cwinner = %scriptura;
       @commemoentries = @ccommemoentries = ();
     } else {
 
       # Redirections for Paschaltide and Votive offices
-      $vtv .= 'p' if ($dayname[0] =~ /Pasc/ && $vtv =~ /C[1-3]/);    # Enable Commune T.P.
-      $vtv =~ s/^V/Votiva\/V/;                                       # Re-direct to subdirectory for Votive offices
+      $vtv .= 'p' if ($dayname[0] =~ /Pasc/ && $vtv =~ /C[1-3](?!\d)/);   # Enable Commune T.P.
+      $vtv =~ s/^V/Votiva\/V/;                                            # Re-direct to subdirectory for Votive offices
 
       if ($commemoratio =~ /Tempora/) {
 
@@ -1764,6 +1919,7 @@ sub precedence {
     $winner = subdirname('Commune', $version) . "$vtv.txt";
     %winner = %{setupstring($lang1, $winner)};
     $rule = $winner{Rule};
+    $rule =~ s/no Te Deum/Feria Te Deum/ if $commune =~ /C11/;
 
     if ($winner{Rank}) {
       my @vrank = split(';;', $winner{Rank});
@@ -1777,12 +1933,21 @@ sub precedence {
       %commune = %{setupstring($lang1, $commune)};
     } else {
 
-      if ($version =~ /^Trident|^Divino/i && $vtv !~ /Votiva/) {
+      if ($vtv !~ /Votiva|C10/ && $rank < 3) {
 
-        # Make Votive Matutinum fully Sanctoral (Duplex, 3 Nocturns) irrespective of rank of the day
-        $rule .= "\n9 lectiones";
-        $rank = 4;
-        $duplex = 3;
+        if ($version =~ /Trident|Divino/i) {
+
+          # Make Votive Matutinum fully Sanctoral (Duplex majus, 3 Nocturns) irrespective of rank of the day
+          $rule .= "\n" . ($version =~ /Monastic/i ? '12' : '9') . ' lectiones' unless $rule =~ /(?:9|12) lectiones/i;
+          $rank = 4.91;
+          $duplex = 3;
+        } elsif ($version =~ /196/) {
+
+          # Make Votive behave like I. classis such that we still provide access to the full Commune
+          $rank = 6;
+          $duplex = 3;
+          $rule .= "\n" . ($version =~ /Monastic/i ? '12' : '9') . ' lectiones' unless $rule =~ /(?:9|12) lectiones/i;
+        }
       }
 
       # Self-referencing of Commune to safeguard "getproprium" function
@@ -1861,12 +2026,12 @@ sub setheadline {
 
     # GABC: If Chant is selected as the main language (in options) display ChantTone in Headline
     our $chantTone;
-    $winner{Rank} =~ /^(.*?)\;/;
-    return ($1 || $winner{Rank}) . " ~ " . rankname($lang1) . " : Tonus $chantTone";
+    $winner{Rank} =~ /^(?<officium>.*?)\;/;
+    return ($+{'officium'} || $winner{Rank}) . " ~ " . rankname($lang1) . " : Tonus $chantTone";
   }
 
-  $winner{Rank} =~ /^(.*?)\;/;
-  ($1 || $winner{Rank}) . " ~ " . rankname($lang1);
+  $winner{Rank} =~ /^(?<officium>.*?)\;/;
+  ($+{'officium'} || $winner{Rank}) . " ~ " . rankname($lang1);
 }
 
 #*** rankname($lang);
@@ -1887,6 +2052,7 @@ sub rankname {
     && ($winner !~ /Pasc[07]-[1-6]/ || $dayofweek == 0))
   {
     my $i = $rank;
+    $i = 5 if $version =~ /196/ && $winner =~ /Pasc5-3/;    # II. classis - Vigilia Asc, ranked 4.95 to yield to II. cl. feasts
 
     if ($version =~ /19(?:55|6)/ && $winner !~ /Pasc5-3/ && $latname =~ /feria/i) { $i = 0 }    # 'Feria';
     if ($latname =~ /Sanctæ Fami/i && $version !~ /196/) { $i = 4; }                            # Duplex majus
@@ -2010,8 +2176,14 @@ sub setChantTone {
     #   II. cl.     => festivus
     #   III. cl.    => festivus minor
     #   IV. cl.     => ferialis
-    my @newtable =
-      ('none', 'ferialis', 'festivus minor', 'festivus minor', 'festivus minor', 'festivus', 'solemnis', 'solemnis');
+    my @newtable = (
+      'none', 'ferialis',
+      'festivus minor',
+      'festivus minor',
+      'festivus minor',
+      $version =~ /Barroux/ ? 'festivus major' : 'festivus',
+      'solemnis', 'solemnis',
+    );
 
     $chantTone = ($version !~ /196/) ? $tradtable[$rank] : $newtable[$rank];
 
@@ -2266,7 +2438,7 @@ sub gettempora {
 
   if ( $caller eq 'Doxology'
     || $caller eq 'Prima responsory'
-    || ($version =~ /monastic|196/i && $caller ne 'Psalmi minor' && $caller ne 'Nunc dimittis'))
+    || ($version =~ /monastic|196|1955/i && $caller ne 'Psalmi minor' && $caller ne 'Nunc dimittis'))
   {
     if ($dayname[0] =~ /^Nat/) {
       $tname = ($day >= 6 && $day < 13) ? 'Epi' : 'Nat';

@@ -1,0 +1,5 @@
+[Lectio5]
+@Sancti/01-26:Lectio4: s/One day.*//s
+
+[Lectio6]
+@Sancti/01-26:Lectio4: s/.*(One day)/$1/s

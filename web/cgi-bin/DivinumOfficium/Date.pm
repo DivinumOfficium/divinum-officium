@@ -3,20 +3,21 @@ package DivinumOfficium::Date;
 use strict;
 use warnings;
 use POSIX qw/floor/;
+use Exporter qw(import);
 
-BEGIN {
-  require Exporter;
-  our $VERSION = 1.00;
-  our @ISA = qw(Exporter);
-  our @EXPORT_OK =
-    qw(getweek leapyear geteaster get_sday nextday day_of_week monthday prevnext ydays_to_date date_to_days days_to_date);
-}
+our $VERSION = 1.00;
+our @EXPORT_OK = qw(
+  getweek leapyear geteaster get_sday nextday
+  day_of_week monthday prevnext
+  ydays_to_date date_to_days date_to_ydays days_to_date
+);
 
 use FindBin qw($Bin);
 use Time::Local;
 
 #*** getweek($flag)
 # returns $week string list using date1 = mm-dd-yyy string as parameter
+# e.g.: 20,2,2016 -> 'Quad1'; 4,4,2016 -> 'Pasc1'
 # next day if $flag
 sub getweek {
   my ($day, $month, $year, $tomorrow, $missa) = @_;
@@ -105,6 +106,13 @@ sub geteaster {
 
 #*** leapyear($year)
 # returns true if year is leap
+# TODO: add robustness & input validation test
+#
+# Given the purpose of this application, we only need to implement the Gregorian leap year rules,
+# meaning that this function is to be used for years from 1582 onward.
+# The Gregorian rules are:
+# - Every year that is exactly divisible by 4 is a leap year, except for years that are exactly divisible by 100,
+# but these centurial years are leap years if they are exactly divisible by 400.
 sub leapyear {
   my $year = shift;
   return 0 unless $year;
@@ -112,11 +120,28 @@ sub leapyear {
 }
 
 #*** day_of_week($day, $month, $year)
-# day of week
+# day of week (0 = Sunday .. 6 = Saturday); returns undef for invalid dates.
 sub day_of_week {
   my ($day, $month, $year) = @_;
 
-  return undef unless $day && $month && $year > 0;
+  return undef
+    unless defined $day
+    && defined $month
+    && defined $year
+    && !ref($day)
+    && !ref($month)
+    && !ref($year)
+    && $day =~ /\A[0-9]+\z/
+    && $month =~ /\A[0-9]+\z/
+    && $year =~ /\A[0-9]+\z/
+    && $year > 0
+    && $month >= 1
+    && $month <= 12;
+
+  my @month_lengths = (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31);
+  $month_lengths[1]++ if leapyear($year);
+  return undef if $day < 1 || $day > $month_lengths[$month - 1];
+
   ($year * 365 + int(($year - 1) / 4) - int(($year - 1) / 100) + int(($year - 1) / 400) - 1 + date_to_ydays(@_)) % 7;
 }
 
@@ -166,7 +191,7 @@ sub nextday {
 
 #*** monthday($day, $month, $year, $version, $tomorrow)
 # returns an empty string or mmn-d format
-# e.g. 081-1 for monday after the firs Sunday of August
+# e.g. 081-1 for monday after the first Sunday of August
 sub monthday {
   my ($day, $month, $year, $modernstyle, $tomorrow) = @_;
   return '' if $month < 7;
@@ -258,106 +283,4 @@ sub prevnext {
   sprintf("%02i-%02i-%04i", $month, $day, $year);
 }
 
-#*** days_to_date($days)
-# returns the ($sec, $min, $hour, $day, $month-1, $year-1900, $wday, $yday, 0) array from the number of days from 01-01-1970
-sub days_to_date {
-  my $days = shift;
-  if ($days > 0 && $days < 24837) { return localtime($days * 60 * 60 * 24 + 12 * 60 * 60); }
-  if ($days < -141427) { error("Date before the Gregorian Calendar!"); }
-  my @d = ();
-  $d[0] = 0;
-  $d[1] = 0;
-  $d[2] = 6;
-  $d[6] = (($days % 7) + 4) % 7;
-  $d[8] = 0;
-
-  my $count = 10957;
-  my $yc = 20;
-  my $add;
-  my $oldadd;
-  my $oldcount = $count;
-  my $oldyc = $yc;
-
-  if ($days < $count) {
-    while ($days < $count) { $yc--; $add = (($yc % 4) == 0) ? 36525 : 36524; $count -= $add; }
-  } else {
-    while ($days >= $count) {
-      $oldcount = $count;
-      $oldyc = $yc;
-      $add = (($yc % 4) == 0) ? 36525 : 36524;
-      $count += $add;
-      $yc++;
-    }
-    $count = $oldcount;
-    $yc = $oldyc;
-  }
-  $add = 4 * 365;
-  if (($yc % 4) == 0) { $add += 1; }
-  $yc *= 100;
-  $oldcount = $count;
-  $oldyc = $yc;
-  while ($count <= $days) { $oldcount = $count; $oldyc = $yc; $count += $add; $add = 4 * 365 + 1; $yc += 4; }
-  $count = $oldcount;
-  $yc = $oldyc;
-  $add = 366;
-  if (($yc % 100) == 0 && ($yc % 400) > 0) { $add = 365; }
-  $oldyc = $yc;
-  while ($count <= $days) { $oldadd = $add; $oldyc = $yc; $count += $add; $add = 365; $yc++; }
-  $count -= $oldadd;
-  $yc = $oldyc;
-  $d[5] = $yc - 1900;
-  $d[7] = $days - $count + 1;
-  my @months = (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31);
-
-  if (($yc % 4) == 0) {
-    $months[1] = 29;
-  } else {
-    $months[1] = 28;
-  }
-  if (($yc % 100) == 0 && ($yc % 400) > 0) { $months[1] = 28; }
-  my $c = 0;
-  while ($count <= $days) { $count += $months[$c]; $c++; }
-  $c--;
-  $count -= $months[$c];
-  $d[4] = $c;
-  $d[3] = $days - $count + 1;
-  return @d;
-}
-
-#*** date_to_days($day, $month-1, $year)
-# returns the number of days from the epoch 01-01-1070
-sub date_to_days {
-  my ($d, $m, $y) = @_;
-  if ($y > 1970 && $y < 2038) { floor(timelocal(0, 0, 12, $d, $m, $y) / 60 * 60 * 24); }
-  my $yc = floor($y / 100);
-  my $c = 20;
-  my $ret = 10957;
-  my $add;
-
-  if ($y < 2000) {
-    while ($c > $yc) { $c--; $add = (($c % 4) == 0) ? 36525 : 36524; $ret -= $add; }
-  } else {
-    while ($c < $yc) { $add = (($c % 4) == 0) ? 36525 : 36524; $ret += $add; $c++; }
-  }
-  $add = 4 * 365;
-  if (($yc % 4) == 0) { $add += 1; }
-  $yc *= 100;
-  while ($yc < ($y - ($y % 4))) { $ret += $add; $add = 4 * 365 + 1; $yc += 4; }
-  $add = 366;
-  if (($yc % 100) == 0 && ($yc % 400) > 0) { $add = 365; }
-  while ($yc < $y) { $ret += $add; $add = 365; $yc++; }
-  my @months = (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31);
-
-  if (($y % 4) == 0) {
-    $months[1] = 29;
-  } else {
-    $months[1] = 28;
-  }
-  if (($y % 100) == 0 && ($y % 400) > 0) { $months[1] = 28; }
-  $c = 0;
-  while ($c < $m) { $ret += $months[$c]; $c++; }
-  $ret += ($d - 1);
-  if ($ret < -141427) { error("Date before the Gregorian Calendar!"); }
-  return $ret;
-}
 1;

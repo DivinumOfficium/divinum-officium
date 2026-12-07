@@ -1,6 +1,11 @@
 [Officium]
 Officium parvum Beatae Mariae Virginis
 
+[Oratio 1]
+@Commune/C11:Oratio:s/^/v. /
+(sed rubrica cisterciensis)
+@Commune/C11:Oratio:s/^/v. / s/$/~/m s/Per Dominum/Per Christum\n\$Amen/
+
 [Commemoratio]
 !Conmemoración de los Santos
 Ant. Santos todos del Señor, dignaos interceder por nuestra salvación y por la de todos los hombres.
@@ -105,7 +110,7 @@ $Qui tecum
 V. Después del parto, oh Virgen, sin mancha permaneciste. 
 R. Madre de Dios, intercede por nosotros.
 
-[Ant Completorium]
+[Ant Completorium_]
 Ant. Bajo tu amparo * nos ponemos, santa Madre de Dios: no desprecies las súplicas que te dirigimos en nuestras necesidades; más líbranos siempre de todo peligro, Virgen gloriosa y bendita.
 
 [Capitulum Completorium_]

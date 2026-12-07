@@ -1,0 +1,9 @@
+[Lectio5]
+@Sancti/01-18:Lectio4:s/ Infatti.*//
+
+[Lectio6]
+@Sancti/01-18:Lectio4:s/.* Infatti/Infatti/s s/$/~/
+@Sancti/01-18:Lectio5:s/ E dunque .*//
+
+[Lectio7]
+@Sancti/01-18:Lectio5:s/.* E dunque /E dunque /

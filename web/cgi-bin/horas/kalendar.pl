@@ -55,6 +55,8 @@ our $smallblack;
 our $smallfont;
 
 require "$Bin/../DivinumOfficium/SetupString.pl";
+require "$Bin/horas.pl";
+require "$Bin/specials.pl";
 require "$Bin/horascommon.pl";
 require "$Bin/specmatins.pl";
 require "$Bin/../DivinumOfficium/dialogcommon.pl";
@@ -120,6 +122,9 @@ require "$Bin/kalendar/$mode.pl";
 if (strictparam('format') eq 'ical') {
   require "$Bin/kalendar/ical.pl";
   ical_output();
+} elsif (strictparam('format') eq 'ical_comm') {
+  require "$Bin/kalendar/ical.pl";
+  ical_comm_output($officium);
 } else {
   html_output($kyear, $kmonth, $mode);
 }
@@ -142,16 +147,13 @@ sub kalendar_table {
   my $output = qq(<P ALIGN="CENTER">\n<TABLE BORDER="$border" WIDTH="90%" CELLPADDING="3" $background>\n);
 
   if ($mode eq 'kal') {
-    $kmonth = 14;
+    $kmonth = 14;    # print whole year
     $kyear = 1977;
     $output .= "<TR><TH>C.E.</TH><TH>D.L.</TH><TH></TH><TH>Dies</TH><TH></TH></TR>\n";
     $cols = 5 + $compare;
   } else {
-    $output .= "<TR><TH>Dies</TH><TH>de Tempore</TH><TH>Sanctorum</TH><TH>Vespera</TH><TH>d.h.</TH></TR>\n";
+    $output .= "<TR><TH>Dies</TH><TH>de Tempore</TH><TH>Sanctorum</TH><TH>Ordo brevis</TH><TH>d.h.</TH></TR>\n";
     $cols = 5;
-
-    #    $output .= "<TR><TH>Dies</TH><TH>de Tempore</TH><TH>Sanctorum</TH><TH>d.h.</TH></TR>\n";
-    #    $cols = 4;
   }
 
   my $to = (MONTHLENGTH)[$kmonth];
@@ -218,6 +220,8 @@ sub html_output {
     my $iyear = $tyear != $kyear ? "&kyear=$kyear" : '';
     print
       "&nbsp;&nbsp;&nbsp;<A HREF='$ENV{PATH_INFO}?format=ical&version=$version1&dioecesis=$dioecesis$iyear'>iCal</A>";
+    print
+      "&nbsp;&nbsp;&nbsp;&nbsp;<A HREF='$ENV{PATH_INFO}?format=ical_comm&version=$version1&dioecesis=$dioecesis$iyear'>iCal with Commemorations</A>";
   }
 
   my $date1 = strictparam('date1');

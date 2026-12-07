@@ -14,7 +14,7 @@ Credo
 Prefatio=Quad5
 
 [Ant Vespera]
-Virgam virtutis suae emittet Dominus ex Sion, et regnabit in saeculum saeculi.;;109
+Virgam virtutis suæ emittet Dominus ex Sion, et regnabit in sæculum sæculi.;;109
 Redemptiónem misit Dóminus populo suo: mandavit in æternum testamentum suum.;;110
 Misericordia mea, et refúgium meum Dominus: susceptor meus, et liberator meus.;;115
 Apud Dominum misericordia, et copiosa apud eum redemptio.;;129
@@ -35,7 +35,7 @@ R. Et fecísti nos Deo nostro regnum.
 Salus autem mea in sempiternum erit, et justitia mea in generationes generationum, allelúja.
 
 [Oratio]
-Deus, qui Unigenitum tuum mundi Redemptorem constituísti, et per eum, devícta morte, nos misericórditer ad vitam reparasti: concéde; ut hæc beneficia recoléntes, tibi perpetu caritáte adhærére, et ejúsdem redemptiónis fructum percípere mereámur.
+Deus, qui Unigénitum tuum mundi Redemptorem constituísti, et per eum, devícta morte, nos misericórditer ad vitam reparásti: concéde; ut hæc benefícia recoléntes, tibi perpetu caritáte adhærére, et ejúsdem redemptiónis fructum percípere mereámur.
 $Per Dominum
 
 [Invit]
@@ -107,7 +107,7 @@ R. Deus, qui sedes super thronum, et júdicas æquitátem, esto refúgium páupe
 * Quia tu solus labórem, et dolórem consíderas. 
 V. Tibi enim derelíctus est pauper, pupíllo tu eris adjútor.
 R. Quia tu solus labórem, et dolórem consíderas. 
-&Glória
+&Gloria
 R. Quia tu solus labórem, et dolórem consíderas. 
 
 [Lectio4]
@@ -117,15 +117,15 @@ R. Quia tu solus labórem, et dolórem consíderas.
 [Responsory4]
 R. A dextris est mihi Dominus, ne commovear:
 * Propter hoc dilatatum est cor meum, et exsultavit lingua mea. 
-V. Dominus pars haereditatis meae, et calicis mei.
+V. Dominus pars hæreditatis meæ, et calicis mei.
 R. Propter hoc dilatatum est cor meum, et exsultavit lingua mea. 
-
-[Lectio5 additio]
-Nam si inter hómines ea demum firma amicítia est, quam morum similitúdo sociarit, cum tamen parilitas voluntatum sæpe in reprobos tendat afféctus: quantum nobis optandum, atque nitendum est, ut in nullo ab iis, quæ Deo sunt placita, discrepemus? De quo dicit Prophéta: Quóniam ira in indignatióne ejus, et vita in voluntáte ejus, quia non áliter nobis erit dígnitas divínæ majestátis, nisi imitatio fúerit voluntátis.
 
 [Lectio5]
 @Tempora/Adv4-0:Lectio6:s/.*(Diligéndo)/$1/ s/$/~/
 @:Lectio5 additio
+
+[Lectio5 additio]
+Nam si inter hómines ea demum firma amicítia est, quam morum similitúdo sociarit, cum tamen parilitas voluntatum sæpe in reprobos tendat afféctus: quantum nobis optandum, atque nitendum est, ut in nullo ab iis, quæ Deo sunt placita, discrepemus? De quo dicit Prophéta: Quóniam ira in indignatióne ejus, et vita in voluntáte ejus, quia non áliter nobis erit dígnitas divínæ majestátis, nisi imitatio fúerit voluntátis.
 
 [Responsory5]
 R. Apud Dominum misericordia
@@ -139,7 +139,7 @@ Dicénte ítaque Dómino: Diliges Dóminum Deum tuum ex toto corde tuo, et ex to
 [Responsory6]
 R. Rememorati sunt, quia Deus adjútor est eorum: 
 * Et Deus excelsus Redemptor eorum est.
-V. Et pavit eos in innoc6ntia cordis sui.
+V. Et pavit eos in innocéntia cordis sui.
 R. Et Deus excelsus Redemptor eorum est.
 &Gloria
 R. Et Deus excelsus Redemptor eorum est.
@@ -156,14 +156,14 @@ Nemo ascéndit in cœlum, nisi qui de cœlo descéndit. Descéndit enim, et mór
 [Responsory7]
 R. Laudábilis populus, 
 * Quem Dominus exercituum benedixit dicens: Opus manuum mearum tu es: hasreditas mea Israel. 
-V. Beata gens, cujus est Dominus Deus; populus eléctus in haereditatem.
+V. Beata gens, cujus est Dominus Deus; populus eléctus in hæreditatem.
 R. Quem Dominus exercituum benedixit dicens: Opus manuum mearum tu es: hasreditas mea Israel. 
 
 [Lectio8]
 Et sicut, inquit, Móyses exaltávit serpentem in erémo, ita exaltari opórtet Fílium hóminis: Quis est serpens exaltátus? Mors Dómini in cruce. Quia enim a serpente mors, per serpéntis effígiem figurata est mors. Morsus serpentum lethalis, mors Dómini vitális. Attenditur serpens, ut nihil valeat serpens. Quid est hoc? Attenditur mors, ut nihil valeat mors. Sed cujus mors? Mors vitæ. None vita Christus? Et tamen mórtuus est Christus.
 
 [Responsory8]
-@Tempore/Pent01-0
+@Tempora/Pent01-0
 
 [Lectio9]
 Ínterim modo fratres, ut a peccáto sanemur, Christum crucifíxum intueámur: quia sicut Móyses, inquit, exaltávit serpentem in erémo, ita exaltari opórtet Fílium hóminis; ut omnis, qui credit in eum, non pereat, sed hábeat vitam ætérnam. Quómodo, qui intuebantur illum serpentem, non peribant morsibus serpentum: sic, qui intuentur fide mortem Christi, sanantur a morsibus peccatórum. Sed illi sanabantur a morte ad vitam temporalem: hic autem ait, ut habeant vitam ætérnam. Hoc enim ínterest inter figurátam imáginem, et rem ipsam: figúra præstabat vitam temporalem; res ipsa, cujus illa figúra erat, præstat vitam ætérnam.
@@ -177,7 +177,7 @@ Exsúlta et lauda * habitátio Sion, quia magnus in médio tui sanctus Israël.
 
 [Capitulum Laudes]
 !Tob 3
-Benedíctum nomen tuum Deus patrum nostrórum: qui cum irátus ftieris, misericórdiam fácies, et in témpore tribulatiónis peccáta dimíttis his, qui ínvocant te.
+v. Benedíctum nomen tuum Deus patrum nostrórum: qui cum irátus ftieris, misericórdiam fácies, et in témpore tribulatiónis peccáta dimíttis his, qui ínvocant te.
 $Deo grátias
 
 [Hymnus Laudes]
@@ -194,7 +194,7 @@ Ecce Deus noster iste, exspectavimus eum, et salvábit nos: sustinuimus eum; exs
 
 [Lectio Prima]
 !Apoc 4:
-Dignus es Dómine Deus noster, accípere glóriam, et honórem, et virtútem: quóniam occísus es, et redemísti nos Deo in sánguine tuo ex omni tribu, et lingua, et pópulo, et natióne, et fecísti nos Deo nostro regnum.
+v. Dignus es Dómine Deus noster, accípere glóriam, et honórem, et virtútem: quóniam occísus es, et redemísti nos Deo in sánguine tuo ex omni tribu, et lingua, et pópulo, et natióne, et fecísti nos Deo nostro regnum.
 
 [Versum Prima]
 V. Qui redemísti mundum.
@@ -212,7 +212,7 @@ R. Redime me Domine, * Et miserere mei.
 
 [Capitulum Sexta]
 !1 Cor 1:
-Ex ipso autem vos estis in Christo Jesu, qui factus est nobis sapiéntia a Deo, et justítia, et sanctificátio, et redémptio.
+v. Ex ipso autem vos estis in Christo Jesu, qui factus est nobis sapiéntia a Deo, et justítia, et sanctificátio, et redémptio.
 $Deo grátias
 
 [Responsory Breve Sexta]
@@ -268,7 +268,13 @@ Allelúja, allelúja.
 !Ps. 73, 12.
 V. Deus autem Rex noster ante sǽcula: operátus est salútem in médio terræ. Allelúja.
 
-[Tractus] 
+[GradualeP]
+Allelúja, allelúja. 
+V. Ave, Rex noster: tu solus nostros es miserátus erróres: Patri obǿdiens,
+ductus es ad crucifigéndum, ut agnus mansuétus ad occisiónem. Allelúja. 
+V. Tibi glória, hosánna: tibi triúmphus et victória: tibi summæ laudis et honóris coróna. Allelúja.
+
+[Tractus]
 !Ps. 85, 9-10. 
 Omnes gentes, quascúmque fecísti, vénient et adorábunt coram te, Dómine: et glorificábunt nomen tuum. 
 V. Quóniam magnus es tu et fáciens mirabília: tu es Deus solus.
@@ -278,12 +284,6 @@ Vere languóres nostros ipse tulit, et dolóres nostros ipse portávit.
 V. Et nos putávimus eum quasi leprósum, et percússum a Deo, et humiliátum. 
 V. Ipse autem vulnerátus est propter iniquitátes nostras, attrítus est propter scélera nostra. 
 V. Disciplína pacis nostræ super eum: et livóre ejus sanáti sumus.
-
-[GradualeP]
-Allelúja, allelúja. 
-V. Ave, Rex noster: tu solus nostros es miserátus erróres: Patri obǿdiens,
-ductus es ad crucifigéndum, ut agnus mansuétus ad occisiónem. Allelúja. 
-V. Tibi glória, hosánna: tibi triúmphus et victória: tibi summæ laudis et honóris coróna. Allelúja.
 
 [Evangelium]
 Sequéntia ++ sancti Evangélii secúndum Joánnem. 

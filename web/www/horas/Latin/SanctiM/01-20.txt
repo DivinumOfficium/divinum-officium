@@ -1,4 +1,18 @@
 @Sancti/01-20
 
-[Responsory3] (nisi rubrica cisterciensis)
+[Rule] (rubrica 1617)
+vide C3;
+12 lectiones
+
+[Responsory3] (nisi rubrica cisterciensis aut rubrica tridentina)
 @Commune/C3:Responsory1
+
+[Lectio5]
+@Sancti/01-20:Lectio4_: s/Dénique.*//
+
+[Lectio6]
+@Sancti/01-20:Lectio4_media: s/Quamobrem.*/~/
+@Sancti/01-20:Lectio4_: s/.*(Dénique)/$1/
+
+[Lectio7]
+@Sancti/01-20:Lectio6

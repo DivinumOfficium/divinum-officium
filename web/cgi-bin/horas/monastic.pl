@@ -10,7 +10,7 @@ use utf8;
 use FindBin qw($Bin);
 use lib "$Bin/..";
 
-# Defines ScriptFunc and ScriptShortFunc attributes.
+# Defines ScriptFunc attributes.
 use DivinumOfficium::Scripting;
 my $a = 4;
 
@@ -596,6 +596,12 @@ sub lectioE {
   @e = grep { !/^!/ } @e;     # remove rubrics
   $e[0] =~ s/^(v. )?/v. /;    # add initial to text
 
+  if ($version =~ /Praedicatorum/) {    # cut on ¶ mark
+    $e[0] =~ s/\s*¶.*//s;
+  } else {                              # remove ¶ mark
+    $e[0] =~ s/\s*¶//s;
+  }
+
   # In the CIST version, before the Gospel reading, there is a Dominus vobiscum dialog
   if ($version =~ /Cist/i) {
     join("\n", Dominus_vobiscum($lang), "\n", "v. $begin", join(' ', @e));
@@ -618,9 +624,9 @@ sub regula_vel_evangelium {
   my %r = %{setupstring($lang, 'Regula/OrdoPraedicatorum.txt')};
 
   if (lectioE_required()) {
-    my %b = %{setupstring($lang, 'Psalterium/Benedictions.txt')};
-    my @b = split /\n/, $b{'Nocturn 3'};
-    push @output, $b[1], '$Amen';
+    my $b = prayer('Divinum auxilium', $lang);
+    my @b = split /\n/, $b;
+    push @output, $b[0], '$Amen';
     push @output, lectioE($lang);
   } else {
     push @output, $r{Benedictio}, '$Amen';

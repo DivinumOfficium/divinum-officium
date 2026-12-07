@@ -122,7 +122,9 @@ V. Loquebántur váriis linguis Apóstoli magnália Dei:
 R. Et convénit multitúdo dicéntium, allelúia.
 
 [Ant Laudes]
-@Tempora/Pasc7-0:Ant Vespera:s/;;.*//
+@Tempora/Pasc7-0:Ant Vespera
+(sed rubrica Barroux)
+@Tempora/Pasc7-0:Ant Vespera:s/in eódem loco/dicéntes/ s/allelúja, allelúja./allelúja./
 
 [HymnusM Laudes] (rubrica cisterciensis)
 @Tempora/Pasc7-0:HymnusM Matutinum:21-46

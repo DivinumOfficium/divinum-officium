@@ -835,13 +835,15 @@ $Deo gratias
 
 [Adv Laudes_C]
 !Phil 3:20-21 
-v. Salvatórem expectámus Dóminum nostrum Jesum Christum, qui reformávit corpus humilitátis nostrae, configurátum córpori claritátis suae. 
+v. Salvatórem expectámus Dóminum nostrum Jesum Christum, qui reformávit corpus humilitátis nostræ, configurátum córpori claritátis suæ. 
 $Deo gratias.
 
 [Adv Laudes]
 @:Adv Laudes_
 (sed rubrica cisterciensis)
 @:Adv Laudes_C
+(sed rubrica praedicatorum)
+@Psalterium/Special/Minor Special:Adv Tertia
 
 [Responsory Adv Laudes]
 R.br. Veni ad liberándum nos * Dómine Deus virtútum.
@@ -923,10 +925,15 @@ R. De Petra desérti ad montem fíliæ Sion.
 (sed rubrica cisterciensis)
 @:Adv Versum 2_C
 
-[Adv Vespera]
+[Adv Vespera_]
 !Gen 49:10
 v. Non auferétur sceptrum de Juda, et dux de fémore ejus, donec véniat qui mitténdus est; et ipse erit exspectátio géntium.
 $Deo gratias
+
+[Adv Vespera]
+@:Adv Vespera_
+(sed rubrica praedicatorum)
+@Psalterium/Special/Minor Special:Adv Tertia
 
 [Responsory Adv Vespera_]
 R.br. Osténde nobis Dómine * Misericórdiam tuam.
@@ -1889,7 +1896,7 @@ _
 (sed tempore post Epiphaniam aut Septuagesimæ aut Quadragesimæ aut Passionis loco horum versuum dicitur)
 @Psalterium/Mariaant:Quadragesimae: s/.*v\./Ant. / s/(P[aeo]r|Through|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/s
 (sed Adventus loco horum versuum dicitur)
-@Psalterium/Mariaant:Advent: s/.*v\./Ant. / s/(P[aeo]r|Through|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/s
+@Psalterium/Mariaant:Advent: s/.*v\./Ant. / s/(P[aeo]r |Through|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/s
 (sed Nativitatis aut Epiphaniæ aut post partum loco horum versuum dicitur)
 @Psalterium/Mariaant:Nativiti: s/.*v\./Ant. / s/[ÁA]m[ée]n.*$/\n/s
 (sed Paschali loco horum versuum dicitur)

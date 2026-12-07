@@ -4,10 +4,14 @@ Septima die infra Octavam Assumptionis Beatæ Mariæ Virginis
 Sexta die infra Octavam Assumptionis Beatæ Mariæ Virginis
 
 [Rank]
-;;Semiduplex;;2;;ex Sancti/08-15
+;;Semiduplex;;2;;vide Sancti/08-15t
+(sed rubrica 1954 aut rubrica 196)
+;;Semiduplex;;2;;vide Sancti/08-15
 
 [Rule]
-ex Sancti/08-15;
+vide Sancti/08-15t;
+(sed rubrica 1954 aut rubrica 196)
+vide Sancti/08-15;
 9 lectiones
 No secunda vespera
 
@@ -22,7 +26,7 @@ No secunda vespera
 
 [Lectio1]
 De Canticis Canticorum
-!Song 7:1-5
+!Cant 7:1-5
 1 Quid videbis in Sulamite, nisi choros castrorum ? Chorus. Quam pulchri sunt gressus tui in calceamentis, filia principis ! Juncturæ femorum tuorum sicut monilia quæ fabricata sunt manu artificis.
 2 Umbilicus tuus crater tornatilis, numquam indigens poculis. Venter tuus sicut acervus tritici vallatus liliis.
 3 Duo ubera tua sicut duo hinnuli, gemelli capreæ.
@@ -49,9 +53,9 @@ De Canticis Canticorum
 
 [Lectio4]
 Sermo sancti Bernardi Abbátis
-!Sermo 1 de Assumpt. B. M. V. n. 1
-Virgo, hódie gloriósa cælos ascendens, supernorum gaudiæ civium copiósis sine dúbio cumulávit augméntis. Hæc est enim, cujus salutatiónis vox et ipsos exsultáre facit in gáudio, quos matérna adhuc víscera claudunt. Quod, si párvuli necdum nati anima liquefácta est, ut María locúta est; quid putámus, quænam illa fúerit cæléstium exsultátio, cum et vocem audíre, et vidére fáciem, et beáta ejus frui præséntia meruérunt?~
-Nobis vero carissimi quæ in ejus assumptione sollemnitatis occasio, quæ causa lætitiæ, quem materia gqudiori? Marie presentie totus illustratur orbis, adeo ut et isa cæ;estis patria clarius rutilrt virgineæ lampadis irradiata fulgore.
+!Sermo 1 de Assumpt. B. M. V.
+Virgo, hódie gloriósa cælos ascendens, supernórum gáudia cívium copiósis sine dúbio cumulávit augméntis. Hæc est enim, cujus salutatiónis vox et ipsos exsultáre facit in gáudio, quos matérna adhuc víscera claudunt. Quod, si párvuli necdum nati anima liquefácta est, ut María locúta est; quid putámus, quænam illa fúerit cæléstium exsultátio, cum et vocem audíre, et vidére fáciem, et beáta ejus frui præséntia meruérunt?~
+Nobis vero, caríssimi, quæ in ejus assumptióne solemnitátis occásio, quæ causa lætítiæ, quæ matéria gaudiórum? Maríæ præséntia totus illustrátur orbis, ádeo ut et ipsa cæléstis pátria clárius rútilet virgíneæ lámpadis irradiáta fulgóre.
 
 [Responsory4]
 @Sancti/08-15:Responsory4
