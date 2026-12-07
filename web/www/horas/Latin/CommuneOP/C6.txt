@@ -12,7 +12,7 @@
 @Commune/C6:Versum 2
 
 [Ant 1]
-Ista est Virgo sapiens, quam Dominus vigilantem invenit: quæ accepta lampade sumpsit secum oleum, et veniente Domino introivit cum eo ad nuptias.
+Ista est Virgo sapiens, quam Dóminus vigilántem invenit: quæ accépta lámpade sumpsit secum oleum, et veniénte Dómino introívit cum eo ad nuptias.
 
 [Oratio]
 @Commune/C6-1:Oratio
@@ -64,9 +64,9 @@ Hæc est Virgo sápiens, * atque gloriósa, quia Dóminus ómnium diléxit eam.;
 @Commune/C6::4 s/.*?, (.)/R. \u$1/
 
 [Lectio4]
-Sermo sancti Máximi Episcopi
+Sermo sancti Máximi Epíscopi
 !Homil. de S. Agnete
-Cum in toto mundo virgineus flos Mariæ immarcescíbiles corónas innéctat, et sceptrígeram pudóris aulam immaculáto consérvet afféctu: eo usque intégritas perseverávit ad palmam, ut in puéllis trophæum sanctitátis arríperet, et per vestígia Matris Vírginis ad cæléstem thálamum perveníret. O quam imitábile virgínibus, Virgo, tui amóris tradidísti exémplum, contemnéndo mundi divítias, exsecrándo carnis concupiscéntias, et solam Christi pulchritudininem adamándo!
+Cum in toto mundo virgíneus flos Mariæ immarcescíbiles corónas innéctat, et sceptrígeram pudóris aulam immaculáto consérvet afféctu: eo usque intégritas perseverávit ad palmam, ut in puéllis trophæum sanctitátis arríperet, et per vestígia Matris Vírginis ad cæléstem thálamum perveníret. O quam imitábile virgínibus, Virgo, tui amóris tradidísti exémplum, contemnéndo mundi divítias, exsecrándo carnis concupiscéntias, et solam Christi pulchritudininem adamándo!
 
 [Responsory4]
 R. Grata facta est a Dómino in certámine, quia apud Deum et apud hómines glorificáta est: in conspéctu príncipum loquebátur sapiéntiam,
@@ -75,16 +75,16 @@ V. Erécta namque in virtútis cúlmine, torménta derísit, práemia calcávit.
 R. Et Dóminus ómnium diléxit eam.
 
 [Lectio5]
-Beatíssima hæc Virgo magnum de se pudicitiæ excitávit exemplum, cum virginitátem prætulit vitæ, trophæum crucis Christi arrīpuit, et tam contra libidínes quam étiam contra supplicia univérsa, fide pótius armáta quam ferro, fórtiter dimicicávit et vicit. Nescit amáre áliquid quod transit: et dum nimis virginitátem díligit, nec ludíbria, nec flammas, nec supplícia, nec carnífices méuit: postrémo nec gládium furéntis percussóris expávit.
+Beatíssima hæc Virgo magnum de se pudicítiæ excitávit exémplum, cum virginitátem prætulit vitæ, trophæum crucis Christi arrīpuit, et tam contra libidínes quam étiam contra supplícia univérsa, fide pótius armáta quam ferro, fórtiter dimicicávit et vicit. Nescit amáre áliquid quod transit: et dum nimis virginitátem díligit, nec ludíbria, nec flammas, nec supplícia, nec carnífices méuit: postrémo nec gládium furéntis percussóris expávit.
 
 [Responsory5]
-R. Hæc est Virgo sapiens, quam Dominus vigilantem invenit: quæ accepta lampade sumpsit secum oleum:
+R. Hæc est Virgo sapiens, quam Dóminus vigilántem invenit: quæ accépta lámpade sumpsit secum oleum:
 * Et veniénte Dómino introívit cum eo ad núptias.
 V. Ista est una de número prudéntum, quæ aptávit lámpades suas.
-R. Et veniente Domino introivit cum eo ad nuptias.
+R. Et veniénte Dómino introívit cum eo ad nuptias.
 
 [Lectio6]
-Veni jam, Virgo, ad thálamum, quem quæssísti: ut sponsam te virgínitas immaculáta cómprobet Christi, et Mártyrem conféssio probáta consígnet. Felix catérva vírginum, quibus stúdium est tuæ sequi confessiónis vestígia! Itaque o spléndida Christo, pulchra Dei Fílio, et ómnibus Angelis atque Archángelis grata: ut nostri meminísse dignéris, quibus póssumus, précibus exorámus: ut nobis ille tríbuat peccatórum indulgéntiam, qui tibi tuórum ómnium labórum trádidit palmam.
+Veni jam, Virgo, ad thálamum, quem quæssísti: ut sponsam te virgínitas immaculáta cómprobet Christi, et Mártyrem conféssio probáta consígnet. Felix catérva vírginum, quibus stúdium est tuæ sequi confessiónis vestígia! Itaque o spléndida Christo, pulchra Dei Fílio, et ómnibus Ángelis atque Archángelis grata: ut nostri meminísse dignéris, quibus póssumus, précibus exorámus: ut nobis ille tríbuat peccatórum indulgéntiam, qui tibi tuórum ómnium labórum trádidit palmam.
 
 [Responsory6]
 @CommuneCist/C6:Responsory8
@@ -94,20 +94,20 @@ Veni jam, Virgo, ad thálamum, quem quæssísti: ut sponsam te virgínitas immac
 @Commune/C7:Lectio8:s/ Deprædári.*//
 
 [Responsory7]
-R. Audívi vocem de cælo veniéntem: veníte, omnes virgines sapientíssimæ,
+R. Audívi vocem de cælo veniéntem: veníte, omnes vírgines sapientíssimæ,
 * Oleum recóndite in vasis vestris, dum sponsus advénerit.
 V. Média nocte clamor factus est: Ecce sponsus venit.
 R. Oleum recóndite in vasis vestris, dum sponsus advénerit.
 
 [Lectio8]
 @Commune/C7::s/.* (?=Deprædári)// s/, cum.*/:~/
-sed ut sic sit opus in público, quá tenus intentio máneat in occulto. Rursum cæléste regnum negotiatóri hómini símile dícitur, qui bonas margaritas quærit, sed unam pretiosam învenit, quam vidélicet invéntam, omnia vendens, emit: quia qui cælestis vitæ dulcédinem, in quantum possib ilítas admíttit, perfécte cognóverit: ea, quæ in terrénis amáverat, libénter cuncta derelínquit.
+sed ut sic sit opus in público, quá tenus inténtio máneat in occúlto. Rursum cæléste regnum negotiatóri hómini símile dícitur, qui bonas margarítas quærit, sed unam pretiósam învenit, quam vidélicet invéntam, ómnia vendens, emit: quia qui cæléstis vitæ dulcédinem, in quantum possib ilítas admíttit, perfécte cognóverit: ea, quæ in terrénis amáverat, libénter cuncta derelínquit.
 
 [Responsory8]
 @Commune/C6a:Responsory1
 
 [Lectio9]
-Recte per Salomónem dícitur: Fortis est ut mors diléctio: quia, sicut mors corpus interimit, sic ab amore rerum corporalium æternæ vitæ cáritas occidit. Nam quem perfecte absorbuérit, ad terræna foris desidéria velut insensibile reddit. Nec enim Sancta hæc, cujus hodie natalitia celebrámus, mori pro Dímino potuisset in córpore, si prius a terrēnis desidēriis mórtua non fuisset in mente.  Erętus namque in virtútis culmine ánimus tormenta despēxit, præmia calcávit.  Quid inter hæc nos barbáti et débiles dícimus, qui ire ad regna cælstia puéllas per ferrum vidémus, quos ira súperat, superbia inflat, ambitio pertúrbat, luxuria ínquitat? Qui si adipisci regna cælórum per bella persecutionum non possumus, hoc ipsum nobis turpe sit, quod Deum núlomus saltem per paccem sequi.
+Recte per Salomónem dícitur: Fortis est ut mors diléctio: quia, sicut mors corpus interimit, sic ab amóre rerum corporálium ætérnæ vitæ cáritas occidit. Nam quem perfécte absorbuérit, ad terræna foris desidéria velut insensíbile reddit. Nec enim Sancta hæc, cujus hódie natalítia celebrámus, mori pro Dímino potuísset in córpore, si prius a terrēnis desidēriis mórtua non fuisset in mente.  Erętus namque in virtútis cúlmine ánimus torménta despēxit, præmia calcávit.  Quid inter hæc nos barbáti et débiles dícimus, qui ire ad regna cælstia puéllas per ferrum vidémus, quos ira súperat, supérbia inflat, ambítio pertúrbat, luxúria ínquitat? Qui si adipísci regna cælórum per bella persecutiónum non póssumus, hoc ipsum nobis turpe sit, quod Deum núlomus saltem per paccem sequi.
 
 [Responsory9]
 @Commune/C7:Responsory8:1-4

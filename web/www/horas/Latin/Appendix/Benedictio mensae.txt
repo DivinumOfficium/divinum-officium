@@ -3,31 +3,31 @@
 (sed rubrica Monastica)
 /: Superior vel Sacerdos hebdomadarius :/~
 /: benedicturus mensam, incipit :/
-Benedicite. /:et alii repetunt:/ Benedicite.
+Benedícite. /:et alii repetunt:/ Benedícite.
 /: Deinde incipit Versum. :/
 
 [Versus Ante]
 $REGULAR_VERSUS
-(sed tempore Nativitatis)
+(sed témpore Nativitátis)
 V. Verbum caro factum est, allelúja.
-(sed die Sabbato Sancto)
-V. Vespere autem sabbati, quæ lucescit in prima sabbati, alleluja.
-(sed tempore Octava Paschæ)
-V. Hæc dies quam fecit Dominus, alleluja.
-(sed tempore Octava Ascensionis)
+(sed die Sábbato Sancto)
+V. Véspere autem sábbati, quæ lucéscit in prima sábbati, alleluja.
+(sed témpore Octáva Paschæ)
+V. Hæc dies quam fecit Dóminus, alleluja.
+(sed témpore Octáva Ascensiónis)
 V. Ascéndit Deus in jubilatióne, allelúja.
-(sed tempore Octava Pentecostes)
+(sed témpore Octáva Pentecóstes)
 V. Spíritus Dómini replévit orbem terrárum, allelúja.
 _
-(sed tempore Nativitatis)
+(sed témpore Nativitátis)
 R. Et habitávit in nobis, allelúja
-(sed die Sabbato Sancto)
-R. Venit Maria Magdalene, et altera Maria, videre sepulcrum, alleluja.
-(sed tempore Octava Paschæ)
-R. Exsultemus et lætemur in ea, alleluja.
-(sed tempore Octava Ascensionis)
+(sed die Sábbato Sancto)
+R. Venit Maria Magdaléne, et áltera Maria, vidére sepúlcrum, alleluja.
+(sed témpore Octáva Paschæ)
+R. Exsultémus et lætémur in ea, alleluja.
+(sed témpore Octáva Ascensiónis)
 R. Et Dóminus in voce tubæ, allelúja.
-(sed tempore Octava Pentecostes)
+(sed témpore Octáva Pentecóstes)
 R. Et hoc quod cóntinet ómnia, sciéntiam habet vocis, allelúja.
 
 [Versus Ante Prandium]
@@ -43,26 +43,26 @@ R. Et hoc quod cóntinet ómnia, sciéntiam habet vocis, allelúja.
 /: Superior vel Sacerdos hebdomadarius :/~
 /: dicit: :/
 $Oremus
-Benedic, Domine, nos, et hæc tua dona, quæ de tua largitate sumus sumpturi. Per Christum Dominum nostrum,
+Bénedic, Dómine, nos, et hæc tua dona, quæ de tua largitáte sumus sumptúri. Per Christum Dóminum nostrum,
 R. Amen.
 
 [Benedictio Ante Prandium]
 /: Deinde Lector :/
 $Jube domne
-Benedictio. Mensæ cœlestis participes faciat nos Rex æternæ gloriæ,
+Benedíctio. Mensæ cœléstis partícipes faciat nos Rex ætérnæ glóriæ,
 R. Amen.
 
 [Benedictio Ante coenam]
 /: Deinde Lector :/
 $Jube domne
-Benedictio. Ad cœnam vitæ æternæ perducat nos Rex æternæ gloriæ.
+Benedíctio. Ad cœnam vitæ ætérnæ perdúcat nos Rex ætérnæ glóriæ.
 R. Amen.
 
 [Incipit Post]
 /: Aguntur gratiæ hoc modo. :/
 /: Dicto a Lectore :/
 Tu autem, Dómine, miserére nobis,
-R. Deo gratias.
+R. Deo grátias.
 /: Omnes surgunt et :/~
 /: Sacerdos :/~
 (sed rubrica Monastica)
@@ -71,27 +71,27 @@ R. Deo gratias.
 
 [Versus Post]
 $REGULAR_VERSUS1
-(sed tempore Nativitatis)
-V. Notum fecit Dominus, alleluja. 
-(sed die Sabbato Sancto)
-V. Vespere autem sabbati, quæ lucescit in prima sabbati, alleluja.
-(sed tempore Octava Paschæ)
-V. Hæc dies quam fecit Dominus, alleluja.
-(sed tempore Octava Ascensionis)
+(sed témpore Nativitátis)
+V. Notum fecit Dóminus, alleluja. 
+(sed die Sábbato Sancto)
+V. Véspere autem sábbati, quæ lucéscit in prima sábbati, alleluja.
+(sed témpore Octáva Paschæ)
+V. Hæc dies quam fecit Dóminus, alleluja.
+(sed témpore Octáva Ascensiónis)
 V. Ascéndens Christus in altum, allelúja.
-(sed tempore Octava Pentecostes)
+(sed témpore Octáva Pentecóstes)
 V. Repléti sunt omnes Spíritu sancto, allelúja.
 $REGULAR_VERSUS2
-(sed tempore Nativitatis)
-R. Salutare suum, alleluja.
-(sed die Sabbato Sancto)
-R. Venit Maria Magdalene, et altera Maria, videre sepulcrum, alleluja.
-(sed tempore Octava Paschæ)
-R. Exsultemus et lætemur in ea, alleluja.
-(sed tempore Octava Ascensionis)
-R. Captivam duxit captivitatem, alleluja.
-(sed tempore Octava Pentecostes)
-R. Et cœperunt loqui, alleluja.
+(sed témpore Nativitátis)
+R. Salutáre suum, alleluja.
+(sed die Sábbato Sancto)
+R. Venit Maria Magdaléne, et áltera Maria, vidére sepúlcrum, alleluja.
+(sed témpore Octáva Paschæ)
+R. Exsultémus et lætémur in ea, alleluja.
+(sed témpore Octáva Ascensiónis)
+R. Captívam duxit captivitátem, alleluja.
+(sed témpore Octáva Pentecóstes)
+R. Et cœpérunt loqui, alleluja.
 
 [Versus Post Prandium]
 @:Versus Post:s/\$REGULAR_VERSUS1/V. Confiteantur tibi, Domine, omnia opera tua./ s/\$REGULAR_VERSUS2/R. Et Sancti tui benedicant tibi./
@@ -128,24 +128,24 @@ R. Amen.
 (sed rubrica Monastica)
 /: Superior vel Sacerdos hebdomadarius :/~
 /: absolute dicat : :/
-v. Agimus tibi gratias omnipotens Deus, pro universis beneficiis tuis : Qui vivis et regnas in sæcula sæculorum.
+v. Ágimus tibi grátias omnípotens Deus, pro univérsis benefíciis tuis : Qui vivis et regnas in sǽcula sæculórum.
 R. Amen.
 /: Deinde alternatim dicitur :/
 
 [Gratiarum Coenam]
 /: Sacerdos dicat : :/
-v. Benedictus Deus in donis suis, et sanctus in omnibus operibus suis : Qui vivit et regnat in sæcula sæculorum.
+v. Benedíctus Deus in donis suis, et sanctus in omnibus opéribus suis : Qui vivit et regnat in sǽcula sæculórum.
 R. Amen.
 /: Deinde alternatim dicitur :/
 
 [Benedictio mensae]
 @:ANTE PRANDIUM
-(sed die Sabbato Sancto)
+(sed die Sábbato Sancto)
 
 
 _
 @:POST PRANDIUM
-(sed die Sabbato Sancto)
+(sed die Sábbato Sancto)
 
 
 _
@@ -200,13 +200,13 @@ $mLitany2
 &Gloria
 @:Gratiarum Prandium
 &psalm(50)
-(sed tempore Nativitatis)
+(sed témpore Nativitátis)
 &psalm(97) 
-(sed tempore Octava Paschæ aut tempore post Octavam Paschæ)
+(sed témpore Octáva Paschæ aut témpore post Octávam Paschæ)
 &psalm(117)
-(sed tempore Octava Ascensionis)
+(sed témpore Octáva Ascensiónis)
 &psalm(46)
-(sed tempore Octava Pentecostes)
+(sed témpore Octáva Pentecóstes)
 &psalm(47)
 $mLitany2
 @:Oratio Post
