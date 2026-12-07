@@ -1726,7 +1726,7 @@ Ant. Crucem sanctam súbiit, qui inférnum confrégit; accínctus est poténtia,
 _
 (deinde dicuntur semper)
 @:Versum et Oratio BMV
-(sed témpore post partum loco horum versuum dicúntur)
+(sed témpore post partum loco horum vérsuum dicúntur)
 @Psalterium/Mariaant:Nativiti:s/.*V\./V\./s
 
 [Suffragium BMV AntL]
@@ -1827,7 +1827,7 @@ _
 @:Suffragium DePatrono
 _
 @:Suffragium DePace
-(atque témpore pascháli loco horum versuum dícitur)
+(atque témpore pascháli loco horum vérsuum dícitur)
 @:Suffragium Paschale
 
 [Versum et Oratio BMV]
@@ -1844,7 +1844,7 @@ _
 @Psalterium/Mariaant:Quadragesimae: s/.*V\./V./s  s/(P[aeo]r|Through|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/
 (sed Advéntus dícitur) 
 @Psalterium/Mariaant:Advent: s/.*V\./V./s s/(P[aeo]r|Through|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/
-(sed Nativitátis aut Epiphaniæ aut post partum dícitur)
+(sed Nativitátis aut Epiphaníæ aut post partum dícitur)
 @Psalterium/Mariaant:Nativiti: s/.*V\./V./s s/[ÁA]m[ée]n.*$/\n/si
 (sed Pascháli dícitur)
 @Psalterium/Mariaant:Paschalis: s/.*V\./V./s s/(P[aeo]r|Through|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/
@@ -1884,7 +1884,7 @@ _
 @:Suffragium DePatrono
 _
 @:Suffragium DePace
-(atque témpore pascháli loco horum versuum dícitur)
+(atque témpore pascháli loco horum vérsuum dícitur)
 @:Suffragium PaschaleV
 
 [Suffragium Vespera] (rubrica cisterciensis)
@@ -1893,13 +1893,13 @@ _
 @:Suffragium BMV Ant:2
 _
 @:Versum et Oratio BMV
-(sed témpore post Epiphaniam aut Septuagesimæ aut Quadragésimæ aut Passiónis loco horum versuum dícitur)
+(sed témpore post Epiphaniam aut Septuagesimæ aut Quadragésimæ aut Passiónis loco horum vérsuum dícitur)
 @Psalterium/Mariaant:Quadragesimae: s/.*v\./Ant. / s/(P[aeo]r|Through|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/s
-(sed Advéntus loco horum versuum dícitur)
+(sed Advéntus loco horum vérsuum dícitur)
 @Psalterium/Mariaant:Advent: s/.*v\./Ant. / s/(P[aeo]r |Through|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/s
-(sed Nativitátis aut Epiphaniæ aut post partum loco horum versuum dícitur)
+(sed Nativitátis aut Epiphaníæ aut post partum loco horum vérsuum dícitur)
 @Psalterium/Mariaant:Nativiti: s/.*v\./Ant. / s/[ÁA]m[ée]n.*$/\n/s
-(sed Pascháli loco horum versuum dícitur)
+(sed Pascháli loco horum vérsuum dícitur)
 @Psalterium/Mariaant:Paschalis: s/.*v\./Ant. / s/(P[aeo]r|Through|Im|Ugyanazon|Przez|Pelo|Skrze).*$/\n/s 
 (deinde dicitur)
 @:Suffragium ConclusioBMV
