@@ -19,7 +19,7 @@
 
 [Ant Matutinum] (rubrica 1930)
 @Sancti/08-15t::7 s/;;\d+//
-(sed feria 5 aut feria 6 aut feria 7)
+(sed féria 5 aut féria 6 aut féria 7)
 @CommuneM/C11:AntMatutinumM:2 s/;;\d+//
 ;;
 ;;
@@ -27,7 +27,7 @@
 ;;
 ;;
 @CommuneM/C11:AntMatutinumM:1 s/;;\d+//
-(sed feria 5 aut feria 6 aut feria 7)
+(sed féria 5 aut féria 6 aut féria 7)
 @Sancti/08-15t::8 s/;;\d+//
 ;;
 ;;

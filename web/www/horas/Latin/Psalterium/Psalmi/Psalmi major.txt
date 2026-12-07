@@ -389,7 +389,7 @@ In cýmbalis * benesonántibus laudáte Deum;;148;149;150
 
 [Cistercian Laudes] (feria 1)
 @:DaymF Laudes:5 s/;;.*/;;50/ s/(.*)(\,.*);;/$1$2$2$2$2$2;;/m
-(sed tempore paschali)
+(sed témpore pascháli)
 @:DaymF Laudes:5 s/;;.*/;;50/ s/(.*)(\,.*);;/$1$2$2$2$2$2$2;;/m
 @:DaymF Laudes:2-5 s/.*;;/;;/gm s/99/117/
 
