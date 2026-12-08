@@ -65,6 +65,9 @@ V. Glória Patri, et Fílio, * et Spirítui Sancto.
 (sed rubrica cisterciensis)
 V. Glória Patri, et Fílio, <FONT COLOR=red>*</FONT> et Spirítui Sancto.
 
+[Gloria2]
+@:Gloria:s/\ \*//g
+
 [Requiem]
 V. Réquiem ætérnam * dona eis, Dómine.
 R. Et lux perpétua * lúceat eis.
