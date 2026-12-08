@@ -53,27 +53,27 @@ Allelúia, * allelúia, allelúia.;;263;264;265
 
 [Nocturn 2 Versum] 
 @SanctiCist/12-25:Nocturn 1 Versum
-(sed féria 1)
+(sed feria 1)
 @SanctiCist/12-25
 
 [Nocturn 3 Versum]
 @SanctiCist/12-25:Nocturn 1 Versum
-(sed féria 1)
+(sed feria 1)
 @SanctiCist/12-25
 
 [Lectio1] 
 @:Lectio9
-(sed féria 1)
+(sed feria 1)
 @TemporaCist/Nat03
 
 [Lectio2] 
 @:Lectio10
-(sed féria 1)
+(sed feria 1)
 @TemporaCist/Nat03
 
 [Lectio3]
 @:Lectio11
-(sed féria 1)
+(sed feria 1)
 @TemporaCist/Nat03
 
 [Lectio4]
@@ -81,17 +81,17 @@ Allelúia, * allelúia, allelúia.;;263;264;265
 
 [Responsory1]
 @:Responsory9
-(sed féria 1)
+(sed feria 1)
 @SanctiCist/12-25:Responsory11
 
 [Responsory2]
 @:Responsory10
-(sed féria 1)
+(sed feria 1)
 @SanctiCist/12-25:Responsory5
 
 [Responsory3]
 @:Responsory11
-(sed féria 1)
+(sed feria 1)
 @SanctiM/12-25:Responsory8
 
 [Responsory4]
@@ -132,7 +132,7 @@ Allelúia, * allelúia, allelúia.;;263;264;265
 @Sancti/01-05:Lectio9: s/Nazarǽus sanctus//s
 
 [Lectio12_]
-Póssumus et áliter dícere, quod étiam eísdem verbis juxta Hebráicam veritátem in Isaía scriptum sit: Éxiet virga de radíce Jesse, et Nazarǽus de radíce ejus conscéndet.
+Póssumus et áliter dícere, quod étiam eísdem verbis juxta Hebráicam veritátem in Isaía scriptum sit: Exiet virga de radíce Jesse, et Nazaræus de radíce ejus conscéndet.
 
 [Lectio12]
 @Sancti/01-05:Lectio9:1:s/.*(Nazarǽus sanctus)/$1/s s/$/~/

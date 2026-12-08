@@ -24,13 +24,13 @@ No secunda vespera
 [Lectio1] (rubrica divino)
 @Tempora/Nat29::s/\-7/-10/
 @Tempora/Nat29:Lectio2:2-4 
-(sed féria 2 aut féria 3 omíttitur)
-(féria 2 aut féria 3 dícitur)
+(sed feria 2 aut feria 3 omittitur)
+(feria 2 aut feria 3 dicitur)
 @Tempora/Nat30
 
 [Lectio1] (rubrica tridentina)
 @TemporaM/Nat1-0
-(sed féria 2 aut féria 3)
+(sed feria 2 aut feria 3)
 @Tempora/Nat30::1-4 s/\-4/-2/
 
 [Responsory1] (rubrica 1963)
@@ -45,14 +45,14 @@ No secunda vespera
 [Lectio2] (rubrica divino)
 @Tempora/Nat29:Lectio2:s/8-12/11-19/ s/8 .*11 /11 /s
 @Tempora/Nat29:Lectio3:2-8
-(sed féria 2 aut féria 3 omíttitur)
-(féria 2 aut féria 3 dicúntur)
+(sed feria 2 aut feria 3 omittitur)
+(feria 2 aut feria 3 dicuntur)
 @Tempora/Nat30::s/\-8/-13/
 @Tempora/Nat30:Lectio3:2-6
 
 [Lectio2] (rubrica tridentina)
 @TemporaM/Nat1-0
-(sed féria 2 aut féria 3 dicúntur)
+(sed feria 2 aut feria 3 dicuntur)
 @Tempora/Nat30:Lectio1:2 s/1/3/
 @Tempora/Nat30:Lectio1:5-6
 
@@ -67,7 +67,7 @@ No secunda vespera
 
 [Lectio3] (rubrica tridentina)
 @TemporaM/Nat1-0
-(sed féria 2 aut féria 3)
+(sed feria 2 aut feria 3)
 @Tempora/Nat30:Lectio2
 
 [Responsory3] (rubrica 1963)
@@ -78,7 +78,7 @@ No secunda vespera
 
 [Lectio4] (rubrica tridentina)
 @TemporaM/Nat1-0
-(sed féria 2 aut féria 3)
+(sed feria 2 aut feria 3)
 @Tempora/Nat30:Lectio3
 
 [Responsory4] (rubrica tridentina)

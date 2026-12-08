@@ -15,15 +15,15 @@
 @Commune/C11
 
 [Ant 1]
-Ascéndit Christus super cælos, et præparávit suæ castíssimæ Matri immortalitátis locum: et hæc est illa præclára festívitas, ómnium Sanctórum festívitatibus incomparábilis, in qua gloriósa et felix, mirántibus cæléstis cúriæ ordínibus, ad æthéreum pervénit thálamum: quo pia sui mémorum ímmemor nequáquam exsístat.
+Ascéndit Christus super cælos, et præparávit suæ castissimæ Matri immortalitátis locum: et hæc est illa præclára festívitás, ómnium Sanctórum festívitatibus incomparábilis, in qua gloriósa et felix, mirántibus cæléstis cúriæ ordínibus, ad æthéreum pervénit thálamum: quo pia sui mémorum ímmemor nequáquam exsístat.
 
 [Oratio]
-Veneránda nobis, Dómine, hujus diéi festívitas opem cónferat salutárem, in qua sancta Dei Génatrix mortem súbiit temporálem, nec tamen mortis nélixibus déprimi pótuit, quæ Fílium tuum Dóminum nostrum de se génuit incarnátum:
+Veneránda nobis, Dómine, hujus diéi festívitás opem cónferat salutárem, in qua sancta Dei Génatrix mortem súbiit temporálem, nec tamen mortis nélixibus déprimi pótuit, quæ Fílium tuum Dóminum nostrum de se génuít incarnátum:
 $Qui tecum
 
 [Oratio 1]
 @Sancti/08-14:Oratio
-(sed féria 1)
+(sed feria 1)
 @:Oratio
 
 [Ant 41]
@@ -33,7 +33,7 @@ $Qui tecum
 @Commune/C11
 
 [Lectio1]
-De Cánticis canticórum
+De Canticis canticorum
 !Cant 3:6; 4:1-2
 6 Quæ est ista quæ ascéndit per desértum sicut vírgula fumi ex aromátibus myrrhæ, et thuris, et univérsi púlveris pigmentárii?
 @Sancti/08-18bmv::3-4 s/\(.*\) //
@@ -71,10 +71,10 @@ V. Benedícta et venerábilis es, Virgo María, quæ sine tactu pudóris invént
 @Sancti/aliquibus locis/12-10-Domus:Responsory8:4
 
 [Responsory7]
-R. Hódie María Virgo cælos ascéndit:
-* Gaudéte, quia cum Christo regnat in ætérnum.
-V. Regína mundi hódie de sǽculo nequam erípitur.
-R. Gaudéte, quia cum Christo regnat in ætérnum.
+R. Hódie Maria Virgo cælos ascendit:
+* Gaudete, quia cum Christo regnat in ætérnum.
+V. Regina mundi hódie de sæculo nequam eripitur.
+R. Gaudete, quia cum Christo regnat in ætérnum.
 
 [Responsory8]
 @SanctiM/03-25:Responsory9:1-3 s/\n\* (.)/ \l$1/ s/qui potens est, †/\n* Qui putens est,/

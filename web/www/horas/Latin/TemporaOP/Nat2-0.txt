@@ -5,11 +5,11 @@
 
 [Responsory Vespera 1]
 R. Læténtur omnes qui sperant in te, Dómine: in ætérnum exsultábunt, et habitábis in eis: et gloriabúntur in te omnes
-* Qui díligunt nomen tuum.
+* Qui diligunt nomen tuum.
 V. Dómine, in lúmine vultus tui ambulábunt, et in nómine tuo exsultábunt tota die.
-R. Qui díligunt nomen tuum.
+R. Qui diligunt nomen tuum.
 &Gloria
-R. Qui díligunt nomen tuum.
+R. Qui diligunt nomen tuum.
 
 [Ant 1]
 @Tempora/Nat2-0::s/, [^,]*$/./
@@ -19,7 +19,7 @@ R. Qui díligunt nomen tuum.
 
 [Lectio4]
 @Tempora/Nat2-0::1-2
-Est procul dúbio inter óleum et nomen Sponsi similitúdo, nec otióse Spíritus Sanctus altérutrum comparávit. Ego autem dico in tríplici quadam qualitáte ólei, quod lucet, pascit et ungit, si vos mélius non habétis.~
+Est procul dúbio inter óleum et nomen Sponsi similitúdo, nec otióse Spíritus Sanctus altérutrum comparávit. Ego autem dico in triplici quadam qualitáte ólei, quod lucet, pascit et ungit, si vos mélius non habétis.~
 @Tempora/Nat2-0::s/.* (?=Fovet)//s
 
 [Responsory9]

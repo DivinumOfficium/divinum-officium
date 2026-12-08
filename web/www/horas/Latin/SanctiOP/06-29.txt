@@ -19,18 +19,18 @@
 @Sancti/06-28r:Oratio
 
 [Invit]
-Christum Regem regum adorémus Dóminum, * Qui martýrio crucis beátum glorificávit Petrum Apóstolum.
+Christum Regem regum adorémus Dóminum, * Qui martyrio crucis beátum glorificávit Petrum Apóstolum.
 
 [Ant Matutinum]
-In platéis ponebántur infírmi in léctulis, ut, veniénte Petro, saltem umbra illíus obumbráret quemquam illórum, et liberaréntur ab infirmitátibus suis.;;18
-Ait Petrus princípibus sacerdótum: Jesum, quem vos interemístis, suspendéntes in ligno, hunc Deus suscitávit: et Príncipem et Salvatórem exaltávit ad dandam pæniténtiam in remissiónem peccatórum.;;33
-Petrus Apóstolus dixit paralýtico: Ænéa, sanet te Dóminus Jesus Christus: surge et sterne tibi. Qui contínuo surréxit: et omnes, qui vidérunt, convérsi sunt ad Dóminum.;;44
-Factum est autem ut quædam discípula, nómine Tabítha, plena opéribus bonis et eleemósynis, infirmáta morerétur: misérunt autem discípuli ad Petrum, rogántes: Ne pigritéris veníre usque ad nos.;;46
+In platéis ponebántur infirmi in léctulis, ut, veniente Petro, saltem umbra illíus obumbráret quemquam illórum, et liberaréntur ab infirmitátibus suis.;;18
+Ait Petrus principibus sacerdotum: Jesum, quem vos interemístis, suspendentes in ligno, hunc Deus suscitávit: et Principem et Salvátorem exaltávit ad dandam pæniténtiam in remissionem peccatórum.;;33
+Petrus Apóstolus dixit paralytico: Ænéa, sanet te Dóminus Jesus Christus: surge et sterne tibi. Qui continuo surrexit: et omnes, qui viderunt, convérsi sunt ad Dóminum.;;44
+Factum est autem ut quædam discipula, nómine Tabítha, plena opéribus bonis et eleemósynis, infirmáta morerétur: misérunt autem discipuli ad Petrum, rogántes: Ne pigritéris venire usque ad nos.;;46
 Adveniénte Petro, circumstetérunt illum omnes víduæ flentes et ostendéntes túnicas et vestes, quas faciébat illis Dorcas.;;60
 Ponens Petrus génu sua orávit, et convérsus ad corpus dixit: Tabítha, surge. At illa apéruit óculos: et viso Petro resédit: dansque illi manum eréxit eam, et sanctis ac víduis assignávit vivam.;;63
-Cornélius centú-rio, vir religiósus ac timens Deum, vidit maniféste Ángelum Dei dicéntem sibi: Cornéli, mitte et accérsi Simónem, qui cognominá-tur Petrus: hic dicet tibi quid te opórteat fácere.;;74
+Cornélius centú-rio, vir religiósus ac timens Deum, vidit maniféste Angelum Dei dicéntem sibi: Cornéli, mitte et accérsi Simónem, qui cognominá-tur Petrus: hic dicet tibi quid te opórteat fácere.;;74
 Apériens Petrus os suum dixit: In veri-táte cómperi quóniam non est personárum accéptor Deus, sed in omni gente, qui timet Deum et ope-rátur justítiam, accéptus est illi.;;96
-Adhuc loquénte Petro, cécidit Spíritus Sanctus super omnes qui audiébant verbum: et erant; loquéntes linguis et ma-gnificántes Deum. Tunc Petrus jussit eos baptizári in nómine Dómini Jesu Christi.;;98
+Adhuc loquente Petro, cécidit Spíritus Sanctus super omnes qui audiébant verbum: et erant; loquéntes linguis et ma-gnificántes Deum. Tunc Petrus jussit eos baptizári in nómine Dómini Jesu Christi.;;98
 
 [Responsory3]
 @Sancti/06-29:Responsory Vespera 1
@@ -57,7 +57,7 @@ V. Tibi enim a Dómino colláta est potéstas ligándi atque solvéndi.
 [Responsory8]
 @Sancti/06-29:Responsory7:1 s/(.*,) (.)/$1\n* \u$2/ s/$/~/
 @Sancti/06-29:Responsory7:2 s/\* //
-V. Simon, ecce Satan expetívit vos ut cribráret sicut tríticum: ego autem rogávi pro te.
+V. Simon, ecce Satan expetivit vos ut cribráret sicut triticum: ego autem rogávi pro te.
 @Sancti/06-29:Responsory7:1-2 s/\n\* // s/.*, (.)/R. \u$1/
 
 [Responsory9]
@@ -68,10 +68,10 @@ V. Simon, ecce Satan expetívit vos ut cribráret sicut tríticum: ego autem rog
 @SanctiCist/06-29:Responsory4:4 s/.* (.*) (.*)$/R. \u$1 $2/
 
 [HymnusM Laudes]
-v. Olívæ binæ pietátis únicæ,
+v. Olivæ binæ pietátis únicæ,
 Fide devótos, spe robústos máxime,
 Fonte replétos caritátis géminæ,
-Post mortem carnis impetráte vívere.
+Post mortem carnis impetráte vivere.
 _
 Sit Trinitáti sempitérna glória,
 Honor, potéstas atque jubilátio,
@@ -81,7 +81,7 @@ Amen.
 
 [Capitulum Sexta]
 !Act. 12:7
-v. Ángelus Dómini ástitit, et lumen refúlsit in habitáculo, percussóque látere Petri excitávit eum dicens: Surge velóciter. Et cecidérunt caténæ de má nibus ejus.
+v. Angelus Dómini ástitit, et lumen refúlsit in habitáculo, percussóque látere Petri excitávit eum dicens: Surge velóciter. Et cecidérunt caténæ de má nibus ejus.
 $Deo gratias
 
 [Capitulum Nona]
