@@ -19,7 +19,7 @@
 
 [Ant Matutinum] (rubrica 1930)
 @CommuneM/C11:AntMatutinumM:2 s/;;\d+//
-(sed féria 7)
+(sed feria 7)
 @Sancti/08-15t::11 s/;;\d+//
 ;;
 ;;
@@ -27,7 +27,7 @@
 ;;
 ;;
 @Sancti/08-15t::8 s/;;\d+//
-(sed féria 7)
+(sed feria 7)
 @CommuneM/C11:AntMatutinumM:1 s/;;\d+//
 ;;
 ;;
@@ -39,7 +39,7 @@
 @CommuneM/C10:Lectio M083:s/ Quidni.*//
 
 [Lectio2]
-Ac si maniféstius dicant: Quanta est hæc, aut, unde ei ascendénti útique de desérto affluéntia tanta deliciárum? Nec enim pares inveniúntur delíciæ vel in nobis, quos in civitáte Dómini lætíficat flúminis ímpetus, qui a vultu glóriæ, voluptátis torrénte potámur. Quæ est ista, quæ de sub sole, ubi nihil est nisi labor et dolor et afflíctio spíritus, ascéndit delíciis spirituálibus áffluens?~
+Ac si manifestius dicant: Quanta est hæc, aut, unde ei ascendenti utique de deserto affluentia tanta deliciarum? Nec enim pares inveniuntur deliciæ vel in nobis, quos in civitate Dómini lætificat fluminis impetus, qui a vultu gloriæ, voluptatis torrente potamur. Quæ est ista, quæ de sub sole, ubi nihil est nisi labor et dolor et afflictio spiritus, ascendit deliciis spiritualibus affluens?~
 @CommuneM/C10:Lectio M083:s/.* (?=Quidni)//s
 
 [Lectio3]

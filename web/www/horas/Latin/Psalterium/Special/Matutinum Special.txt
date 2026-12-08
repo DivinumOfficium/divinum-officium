@@ -1,10 +1,10 @@
 [Invit]
 Dominica = Dóminum, qui fecit nos, * Veníte, adorémus.
-Féria II = Veníte, * Exsultémus Dómino.
-Féria III = Jubilémus Deo, * Salutári nostro.
-Féria IV = Deum magnum Dóminum, * Veníte, adorémus.
-Féria V = Regem magnum Dóminum, * Veníte, adorémus.
-Féria VI = Dóminum, Deum nostrum, * Veníte, adorémus.
+Feria II = Veníte, * Exsultémus Dómino.
+Feria III = Jubilémus Deo, * Salutári nostro.
+Feria IV = Deum magnum Dóminum, * Veníte, adorémus.
+Feria V = Regem magnum Dóminum, * Veníte, adorémus.
+Feria VI = Dóminum, Deum nostrum, * Veníte, adorémus.
 Sabbato = Pópulus Dómini, et oves páscuæ ejus: * Veníte, adorémus.
 Invit 1 = Adorémus Dóminum, * Quóniam ipse fecit nos.
 (sed rubrica praedicatorum)
@@ -12,11 +12,11 @@ Invit 1 = Veníte, exsultémus Dómino: * Jubilémus Deo, salutári nostro.
 
 [Invit Trid_]
 Dominica=Adorémus Dóminum, * Qui fecit nos.
-Féria II=Veníte, * Exsultémus Dómino.
-Féria III=Jubilémus Deo, * Salutári nostro.
-Féria IV=In manu tua, Dómine, * Omnes fines terræ.
-Féria V=Dóminum, qui fecit nos, * Veníte, adorémus.
-Féria VI=Adorémus Dóminum, * Quóniam ipse fecit nos.
+Feria II=Veníte, * Exsultémus Dómino.
+Feria III=Jubilémus Deo, * Salutári nostro.
+Feria IV=In manu tua, Dómine, * Omnes fines terræ.
+Feria V=Dóminum, qui fecit nos, * Veníte, adorémus.
+Feria VI=Adorémus Dóminum, * Quóniam ipse fecit nos.
 Sabbato=Dóminum, Deum nostrum, * Veníte, adorémus.
 
 [Invit TridC]
@@ -118,7 +118,7 @@ Vitæ perénnis cómmoda
 Nobis benígne cónferas.
 _
 Quo carnis actu éxsules
-Effécti ipsi cǽlibes,
+Effécti ipsi cælibes,
 Ut præstolámur cérnui,
 Melos canámus glóriæ.
 _
@@ -187,7 +187,7 @@ Te mentis ardor ámbiat:
 Ut áctuum sequéntium
 Tu, Sancte, sis exórdium.
 _
-Cedant ténebræ lúmini,
+Cedant tenébræ lúmini,
 Et nox diúrno síderi,
 Ut culpa, quam nox íntulit,
 Lucis labáscat múnere.
@@ -292,7 +292,7 @@ Amen.
 @:Day5 Hymnus:s/vúlnerum\./ómnium./ s/ómnium/vúlnerum/ s/astet/adsit/
 
 [Day5 Hymnus]
-{:H-MatFeria:}v. Tu, Trinitátis Únitas,
+{:H-MatFeria:}v. Tu, Trinitátis Unitas,
 Orbem poténter quæ regis,
 Atténde laudis cánticum,
 Quod excubántes psállimus.
@@ -482,7 +482,7 @@ Indúlge, quia mitis es:
 Si corde rogámus pio,
 Certe debes ex promísso.
 _
-Ergo accépta mýsticum
+Ergo accépta mysticum
 Quod sacrásti jejúnium:
 Uti digne paschália
 Capiámus sacraménta.
@@ -545,7 +545,7 @@ Amen.
 Glória, et honor Deo
 Usqueqáque Altíssimo,
 Una Patri, Filióque;
-Ínclyto Paráclito:
+Inclyto Paráclito:
 Cui laus est et potéstas,
 Per ætérna sǽcula.
 Amen.
@@ -869,15 +869,15 @@ R. Et erípuit eos de interitiónibus eórum.
 [MM Capitulum] (rubrica cisterciensis)
 @:MM Capitulum_:1-4
 @Psalterium/Special/Minor Special:Versum Dominica Tertia
-(sed féria 3)
+(sed feria 3)
 @Psalterium/Psalmi/Psalmi matutinum:Daya3:7-8
-(sed féria 4)
+(sed feria 4)
 @Psalterium/Psalmi/Psalmi matutinum:Daya4:7-8
-(sed féria 5)
+(sed feria 5)
 @Tempora/Epi1-0:Versum 1
-(sed féria 6)
+(sed feria 6)
 @:Nocturn 2 Versum Feria6
-(sed féria 7)
+(sed feria 7)
 @:Nocturn 2 Versum Sabbato
 
 [MM Capitulum Adv_]
@@ -907,7 +907,7 @@ R. Salutáre Dei nostri, allelúja.
 v. Fílii tui de longe vénient et fíliæ tuæ de látere surgent. Tunc vidébis, et áfflues; mirábitur et dilatábitur cor tuum: quando convérsa fúerit ad te multitúdo maris; fortitúdo géntium vénerit tibi.
 $Deo gratias
 _
-(nisi rubríca cisterciénsis)
+(nisi rubrica cisterciensis)
 V. Tria sunt múnera quæ obtulérunt Magi Dómino.
 R. Aurum, thus et myrrham.
 (sed rubrica cisterciensis)

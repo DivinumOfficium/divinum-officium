@@ -148,7 +148,7 @@ Fidélis Dóminus * in ómnibus verbis suis: et sanctus in ómnibus opéribus su
 
 [Daya0 Laudes]
 Allelúja, * allelúja.;;92;99;62;66
-Tres púeri * jussu regis in fornácem missi sunt, non timéntes flammam ignis dicéntes: Benedíctus Deus.;;210
+Tres púeri * jussu regis in fornacem missi sunt, non timéntes flammam ignis dicéntes: Benedíctus Deus.;;210
 Allelúja, * allelúja, allelúja.;;148;149;150
 
 [DayaC Laudes]
@@ -267,7 +267,7 @@ Deo nostro * jucúnda sit laudátio.;;146
 Lauda * Jerúsalem Dóminum.;;147
 
 [Day1 Laudes3]
-Ecce véniet * Dóminus princeps regum terræ: beáti, qui paráti sunt occúrrere illi.
+Ecce véniet * Dóminus princeps regum terræ: beáti, qui parati sunt occúrrere illi.
 Cum vénerit * Fílius hóminis, putas invéniet fidem super terram?
 Ecce jam venit * plenitúdo témporis, in quo misit Deus Fílium suum in terras.
 Hauriétis aquas * in gáudio de fóntibus Salvatóris.
@@ -321,7 +321,7 @@ Allelúja, * allelúja, allelúja;;148;149;150
 
 [DaymF Canticles]
 ;;
-Laudámus nomen tuum * ínclitum, Deus noster.;;211
+Laudámus nomen tuum * inclitum, Deus noster.;;211
 Exaltáte * Regem sæculórum in opéribus vestris.;;212
 Dómine, * magnus es tu et præclárus in virtúte tua.;;213
 Pópulus meus, * ait Dóminus, bonis meis adimplébitur.;;214
@@ -330,7 +330,7 @@ Osténde nobis, Dómine, * lucem miseratiónum tuárum.;;216(1-13)
 
 [DaymP Laudes]
 Allelúja, * allelúja, allelúja, allelúja, allelúja, allelúja, allelúja, allelúja, allelúja.;;92;99;62
-Surréxit Christus * de sepúlcro, qui liberávit tres púeros de camíno ignis ardéntis, allelúja.;;210
+Surréxit Christus * de sepúlcro, qui liberávit tres púeros de camino ignis ardéntis, allelúja.;;210
 Allelúja, * allelúja, allelúja.;;148;149;150
 
 [Monastic Laudes]
@@ -389,7 +389,7 @@ In cýmbalis * benesonántibus laudáte Deum;;148;149;150
 
 [Cistercian Laudes] (feria 1)
 @:DaymF Laudes:5 s/;;.*/;;50/ s/(.*)(\,.*);;/$1$2$2$2$2$2;;/m
-(sed témpore pascháli)
+(sed tempore paschali)
 @:DaymF Laudes:5 s/;;.*/;;50/ s/(.*)(\,.*);;/$1$2$2$2$2$2$2;;/m
 @:DaymF Laudes:2-5 s/.*;;/;;/gm s/99/117/
 
@@ -406,9 +406,9 @@ Allelúja, * allelúja, allelúja.;;50
 
 [Monastic Vespera]
 Dixit Dóminus * Dómino meo: Sede a dextris meis;;109
-Fidélia * ómnia mandáta ejus: confirmáta in sǽculum sǽculi;;110
+Fidélia * ómnia mandáta ejus: confirmáta in sæculum sæculi;;110
 In mandátis * ejus cupit nimis;;111
-Sit nomen Dómini * benedíctum in sǽcula;;112
+Sit nomen Dómini * benedíctum in sæcula;;112
 
 [Monastic Vespera] (feria 2)
 Nos qui vívimus, * benedícimus Dómino;;113
@@ -450,7 +450,7 @@ Lauda, * Jerúsalem Dóminum;;147
 Laudáte * Dóminum omnes Gentes.;;115;116
 Benedíximus * vobis in nómine Dómini.;;128
 Habitáre * fratres in unum.;;132
-In ætérnum * et in sǽculum sǽculi.;;144(1-9)
+In ætérnum * et in sæculum sæculi.;;144(1-9)
 Custódit * Dóminus omnes diligéntes se.;;144(10-21)
 
 [Cistercian Vespera]
