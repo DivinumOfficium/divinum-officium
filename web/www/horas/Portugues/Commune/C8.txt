@@ -4,6 +4,9 @@ Dedicação de uma Igreja
 [Missa]
 Terribilis
 
+[Comment]
+# 1 – Dedicação de uma Igreja – Terribilis
+
 [Ant Vespera]
 À vossa casa, ó Senhor, * convém a santidade, na longitude dos dias.;;109
 A minha casa * será chamada casa de oração.;;110
@@ -92,15 +95,15 @@ R. Está bem fundada sobre pedra firme.
 [Ant 1]
 O Senhor santificou * o seu tabernáculo: porque esta é a casa de Deus, na qual será invocado o seu nome, do qual está escrito: E ali estará o meu nome, diz o Senhor.
 
-[Comment]
-# 1 – Dedicação de uma Igreja – Terribilis
-
 [Oratio]
 Ó Deus, que, anualmente, renovais em nosso favor o dia da consagração deste santo Templo e nos conservais incólumes para podermos sempre celebrar estes sagrados mystérios, ouvi as orações do vosso povo e concedei a todos aqueles que entrarem neste templo, para pedir as vossas graças, a alegria de as alcançarem.
 $Per Dominum
 
-[Oratio in 2 loco]
-Ó Deus, que, permanecendo invisível, abrangeis, contudo, o universo, e que, entretanto, mostrais visivelmente os milagres do vosso poder para a salvação do género humano, tornai ilustre este Templo, vindo habitar nele com vosso poder, e dignai-Vos conceder a todos aqueles que nele se reunirem para Vos dirigirem suas orações que, em qualquer tribulação em que elevem até Vós os seus clamores, obtenham os benefícios da vossa consolação.
+[Oratio Dedicationis Altaris]
+!Orações seguintes: às quais, do mesmo modo, se se tratar de Altar fixo, se acrescenta, sob uma única
+conclusão, a Oração do Mistério ou do Santo em cuja honra o Altar é dedicado.
+v. Ó Deus, que da harmoniosa reunião de todos os Santos Vos preparais uma morada eterna, dai à vossa construção incrementos celestes, para que sejamos sempre ajudados pelos méritos daqueles cujas relíquias aqui abraçamos com piedoso amor.
+$Per Dominum.
 
 [Nocturn 1 Versum]
 @:Versum 3
@@ -204,6 +207,9 @@ Amém.
 [Ant 2]
 Zaqueu, * desce depressa, porque hoje me convém ficar em tua casa. E ele desceu depressa e recebeu-O com alegria em sua casa. Hoje veio de Deus a salvação a esta casa, aleluia.
 
+[Oratio in 2 loco]
+Ó Deus, que, permanecendo invisível, abrangeis, contudo, o universo, e que, entretanto, mostrais visivelmente os milagres do vosso poder para a salvação do género humano, tornai ilustre este Templo, vindo habitar nele com vosso poder, e dignai-Vos conceder a todos aqueles que nele se reunirem para Vos dirigirem suas orações que, em qualquer tribulação em que elevem até Vós os seus clamores, obtenham os benefícios da vossa consolação.
+
 [Lectio Prima]
 !Apo 21:4-5
 v. E Deus enxugará todas as lágrimas dos seus olhos; e não haverá mais morte, nem luto, nem clamor, nem dor, porque as primeiras coisas passaram. E Aquele que estava sentado no trono disse: Eis que Eu faço novas todas as coisas.
@@ -264,16 +270,6 @@ Quão dilectos são os vossos tabernáculos, ó Senhor dos exércitos! Minha alm
 &Gloria
 v. Que terrível é este lugar! É verdadeiramente a casa de Deus e a porta do céu: e será chamado o palácio de Deus.
 
-[Oratio in 2 loco] (ad missam)
-Ó Deus, que, permanecendo invisível, abrangeis, contudo, o universo, e que, entretanto, mostrais visivelmente os milagres do vosso poder para a salvação do género humano, tornai ilustre este Templo, vindo habitar nele com vosso poder, e dignai-Vos conceder a todos aqueles que nele se reunirem para Vos dirigirem suas orações que, em qualquer tribulação em que elevem até Vós os seus clamores, obtenham os benefícios da vossa consolação.
-$Per Dominum
-
-[Oratio Dedicationis Altaris]
-!Orações seguintes: às quais, do mesmo modo, se se tratar de Altar fixo, se acrescenta, sob uma única
-conclusão, a Oração do Mistério ou do Santo em cuja honra o Altar é dedicado.
-v. Ó Deus, que da harmoniosa reunião de todos os Santos Vos preparais uma morada eterna, dai à vossa construção incrementos celestes, para que sejamos sempre ajudados pelos méritos daqueles cujas relíquias aqui abraçamos com piedoso amor.
-$Per Dominum.
-
 [Lectio]
 Lição do Livro do Apocalipse do B. Ap.º S. João.
 !Apoc 21:2-5
@@ -318,6 +314,10 @@ v. Dignai-Vos, Senhor, ouvir as nossas orações; e permiti que, oferecendo-Vos 
 [Secreta 2 loco]
 !No dia da dedicação
 v. Ó Deus, que sois o autor dos dons que Vos consagramos, lançai a vossa bênção sobre esta casa de oração, a fim de que todos aqueles que aqui invocarem o vosso Nome sintam o auxílio da vossa defesa.
+
+[Oratio in 2 loco] (ad missam)
+Ó Deus, que, permanecendo invisível, abrangeis, contudo, o universo, e que, entretanto, mostrais visivelmente os milagres do vosso poder para a salvação do género humano, tornai ilustre este Templo, vindo habitar nele com vosso poder, e dignai-Vos conceder a todos aqueles que nele se reunirem para Vos dirigirem suas orações que, em qualquer tribulação em que elevem até Vós os seus clamores, obtenham os benefícios da vossa consolação.
+$Per Dominum
 
 [Communio]
 !Mt 21:13

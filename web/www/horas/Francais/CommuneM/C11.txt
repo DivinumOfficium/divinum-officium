@@ -3,3 +3,9 @@
 
 [Lectio8]
 @Commune/C11:Lectio6:s/.* Salut /Salut /s
+
+[Lectio10]
+@Commune/C11:Lectio8:s/Élevons.*//s
+
+[Lectio11]
+@Commune/C11:Lectio8:s/.*(Élevons)/$1/s

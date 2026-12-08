@@ -5,8 +5,40 @@ Beatus * quem elegisti Domine, habitabit in atriis tuis;;64
 Il giusto fiorirà * come la palma: crescerà come il cedro del Libano.;;91
 Chi vuol venire dietro a me, rinneghi se stesso, e tolga la sua croce, e mi segua.;;256;257;258
 
+[Lectio5]
+@Commune/C2:Lectio4:s/Così poi.*//s
+
+[Lectio6]
+@Commune/C2:Lectio4:s/.*(Così poi)/$1/s s/$/~/
+@Commune/C2:Lectio5:s/Infatti.*//s
+
+[Lectio7]
+@Commune/C2:Lectio5:s/.*(Infatti)/$1/s
+
+[Lectio9]
+@Commune/C2:Lectio7:s/Ma quale.*//s
+
+[Lectio10]
+@Commune/C2:Lectio7:s/.*(Ma quale)/$1/s
+
 [MM Capitulum]
 @Commune/C2:Capitulum Sexta
 _
 V. Il giusto si rallegrerà nel Signore.
 R. E tutti i retti di cuore saranno lodati.
+
+[Lectio9 in 2 loco]
+@Commune/C2:Lectio7 in 2 loco:s/Infatti.*//s
+
+[Lectio10 in 2 loco]
+@Commune/C2:Lectio7 in 2 loco:s/.*(Infatti)/$1/s s/$/~/
+@Commune/C2:Lectio8 in 2 loco:s/Ascoltiamo.*//s
+
+[Lectio11 in 2 loco]
+@Commune/C2:Lectio8 in 2 loco:s/.*(Ascoltiamo)/$1/s
+
+[Lectio9 in 4 loco]
+@Commune/C2:Lectio7 in 4 loco:s/ .Dite.*//s
+
+[Lectio10 in 4 loco]
+@Commune/C2:Lectio7 in 4 loco:s/.*? (.Dite)/$1/s

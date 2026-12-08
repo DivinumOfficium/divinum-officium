@@ -34,3 +34,39 @@ R. Which God hath promised to them that love him.
 _
 V. The just shall rejoice * in the Lord,
 R. And all the upright in heart shall be praised.
+
+[Lectio5 in 2 loco]
+@Commune/C2:Lectio4 in 2 loco:s/ He then suffereth.*//s
+
+[Lectio6 in 2 loco]
+@Commune/C2:Lectio4 in 2 loco:s/.*(He then suffereth)/$1/s s/$/~/s
+@Commune/C2:Lectio5 in 2 loco:s/ But.*//s
+
+[Lectio7 in 2 loco]
+@Commune/C2:Lectio5 in 2 loco:s/.* (But)/$1/s s/$/~/s
+
+[Lectio9 in 2 loco]
+@Commune/C2:Lectio7 in 2 loco:s/For\,.*//s
+
+[Lectio10 in 2 loco]
+@Commune/C2:Lectio7 in 2 loco:s/.*(For\,)/$1/s s/$/~/
+@Commune/C2:Lectio8 in 2 loco:s/But.*//s
+
+[Lectio11 in 2 loco]
+@Commune/C2:Lectio8 in 2 loco:s/.*(But)/$1/s
+
+[Lectio9 in 3 loco]
+@Sancti/09-28:Lectio7:s/From.*//s
+
+[Lectio10 in 3 loco]
+@Sancti/09-28:Lectio7:s/.* From/From/s s/$/~/
+@Sancti/09-28:Lectio8:s/Ye.*//s
+
+[Lectio11 in 3 loco]
+@Sancti/09-28:Lectio8:s/.*(Ye)/$1/s
+
+[Lectio9 in 4 loco]
+@Commune/C2:Lectio7 in 4 loco:s/And what.*//s
+
+[Lectio10 in 4 loco]
+@Commune/C2:Lectio7 in 4 loco:s/.*(And what)/$1/s

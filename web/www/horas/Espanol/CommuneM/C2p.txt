@@ -1,0 +1,35 @@
+[Lectio6]
+@Commune/C2p:Lectio5:s/La misma.*//s
+
+[Lectio7]
+@Commune/C2p:Lectio5:s/.*(La misma)/$1/s
+
+[Lectio10]
+@Commune/C2p:Lectio8:s/Cuando.*//s
+
+[Lectio11]
+@Commune/C2p:Lectio8:s/.*(Cuando)/$1/s s/$/~/
+@Commune/C2p:Lectio9:s/¿Acaso.*//s
+
+[Lectio12]
+@Commune/C2p:Lectio9:s/.*(¿Acaso)/$1/s
+
+[Lectio6 in 2 loco]
+@Commune/C2p:Lectio5 in 2 loco:s/No pudieron.*//s
+
+[Lectio7 in 2 loco]
+@Commune/C2p:Lectio5 in 2 loco:s/.*(No pudieron)/$1/s s/$/~/
+@Commune/C2p:Lectio6 in 2 loco:s/.Es.*//s
+
+[Lectio8 in 2 loco]
+@Commune/C2p:Lectio6 in 2 loco:s/.*(.Es)/$1/s
+
+[Lectio9 in 2 loco]
+@Commune/C2p:Lectio7 in 2 loco:s/Jesucristo.*//s
+
+[Lectio10 in 2 loco]
+@Commune/C2p:Lectio7 in 2 loco:s/.* (Jesucristo)/$1/s s/$/~/
+@Commune/C2p:Lectio8 in 2 loco:s/Las ramas.*//s
+
+[Lectio11 in 2 loco]
+@Commune/C2p:Lectio8 in 2 loco:s/.*(Las ramas)/$1/s

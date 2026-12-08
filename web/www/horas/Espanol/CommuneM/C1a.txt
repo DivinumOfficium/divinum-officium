@@ -1,0 +1,23 @@
+[Lectio5]
+@Commune/C1a:Lectio4:s/Por la contemplación.*//s
+
+[Lectio6]
+@Commune/C1a:Lectio4:s/.*(Por la contemplación)/$1/s s/$/~/
+@Commune/C1a:Lectio5:s/De consiguiente.*//
+
+[Lectio7]
+@Commune/C1a:Lectio5:s/.* (De consiguiente}/$1/s s/$/~/
+@Commune/C1a:Lectio6:s/Los rostros.*//
+
+[Lectio8]
+@Commune/C1a:Lectio6:s/.*(Los rostros)/$1/s
+
+[Lectio9]
+@Commune/C1a:Lectio7:s/Pues .*//s
+
+[Lectio10]
+@Commune/C1a:Lectio7:s/.* Pues /Pues /s s/$/~/
+@Commune/C1a:Lectio8:s/Se dice.*//s
+
+[Lectio11]
+@Commune/C1a:Lectio8:s/.* Se dice/Se dice/s

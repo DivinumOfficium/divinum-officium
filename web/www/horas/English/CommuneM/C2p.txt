@@ -25,11 +25,27 @@ From the Book of Wisdom
 20 He will take equity for an invincible shield:
 21 And he will sharpen his severe wrath for a spear, and the whole world shall fight with him against the unwise.
 
+[Lectio6]
+@Commune/C2p:Lectio5:s/Éadem .*//s
+
+[Lectio7]
+@Commune/C2p:Lectio5:s/.*(Éadem)/$1/s
+
 [Responsory8]
 R. The just shall rejoice in the Lord, and shall hope in him: and praised shall be
 * All ye right of heart, allelúja, allelúja.
 V. Be glad in the Lord, and rejoice, ye just. And glory,
 R. All ye right of heart, allelúja, allelúja.
+
+[Lectio10]
+@Commune/C2p:Lectio8:s/For when.*//s
+
+[Lectio11]
+@Commune/C2p:Lectio8:s/.*(For when)/$1/s s/$/~/
+@Commune/C2p:Lectio9:s/Is.*//s
+
+[Lectio12]
+@Commune/C2p:Lectio9:s/.*(Is)/$1/s
 
 [Lectio6 in 2 loco]
 @Commune/C2p:Lectio5 in 2 loco:s/The bloody .*//s

@@ -1,0 +1,35 @@
+[Lectio6]
+@Commune/C2p:Lectio5:s/Car.*//s
+
+[Lectio7]
+@Commune/C2p:Lectio5:s/.*(Car)/$1/s
+
+[Lectio10]
+@Commune/C2p:Lectio8:s/Aussi.*//s
+
+[Lectio11]
+@Commune/C2p:Lectio8:s/.*(Aussi)/$1/s s/$/~/
+@Commune/C2p:Lectio9:s/Il.*//s
+
+[Lectio12]
+@Commune/C2p:Lectio9:s/.*(Il)/$1/s
+
+[Lectio6 in 2 loco]
+@Commune/C2p:Lectio5 in 2 loco:s/Les coups.*//s
+
+[Lectio7 in 2 loco]
+@Commune/C2p:Lectio5 in 2 loco:s/.*(Les coups)/$1/s s/$/~/
+@Commune/C2p:Lectio6 in 2 loco:s/. Que.*//s
+
+[Lectio8 in 2 loco]
+@Commune/C2p:Lectio6 in 2 loco:s/.*? (. Que)/$1/s
+
+[Lectio9 in 2 loco]
+@Commune/C2p:Lectio7 in 2 loco:s/Jésus.*//s
+
+[Lectio10 in 2 loco]
+@Commune/C2p:Lectio7 in 2 loco:s/.* (Jésus)/$1/s s/$/~/
+@Commune/C2p:Lectio8 in 2 loco:s/Les branches.*//s
+
+[Lectio11 in 2 loco]
+@Commune/C2p:Lectio8 in 2 loco:s/.*(Les branches)/$1/s

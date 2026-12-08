@@ -1,5 +1,37 @@
+[Lectio5]
+@Commune/C2:Lectio4:s/Para.*//s
+
+[Lectio6]
+@Commune/C2:Lectio4:s/.*(Para)/$1/s s/$/~/
+@Commune/C2:Lectio5:s/Lo que.*//s
+
+[Lectio7]
+@Commune/C2:Lectio5:s/.*(Lo que)/$1/s
+
+[Lectio9]
+@Commune/C2:Lectio7:s/Mas ¿qué.*//s
+
+[Lectio10]
+@Commune/C2:Lectio7:s/.*(Mas ¿qué)/$1/s
+
 [MM Capitulum]
 @Commune/C2:Capitulum Sexta
 _
 V. El justo se alegra con el Señor.
 R. Y lo alaban los rectos de corazón.
+
+[Lectio9 in 2 loco]
+@Commune/C2:Lectio7 in 2 loco:s/Pues .*//s
+
+[Lectio10 in 2 loco]
+@Commune/C2:Lectio7 in 2 loco:s/.*(Pues)/$1/s s/$/~/
+@Commune/C2:Lectio8 in 2 loco:s/Oigamos.*//s
+
+[Lectio11 in 2 loco]
+@Commune/C2:Lectio8 in 2 loco:s/.*(Oigamos)/$1/s
+
+[Lectio9 in 4 loco]
+@Commune/C2:Lectio7 in 4 loco:s/ .Y.*//s
+
+[Lectio10 in 4 loco]
+@Commune/C2:Lectio7 in 4 loco:s/.*? (.Y)/$1/s
