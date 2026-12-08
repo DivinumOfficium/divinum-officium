@@ -1,5 +1,37 @@
+[Lectio5]
+@Commune/C2:Lectio4:s/Écoutez.*//s
+
+[Lectio6]
+@Commune/C2:Lectio4:s/.*(Écoutez)/$1/s s/$/~/
+@Commune/C2:Lectio5:s/Il se souvenait.*//s
+
+[Lectio7]
+@Commune/C2:Lectio5:s/.*(Il se souvenait)/$1/s
+
+[Lectio9]
+@Commune/C2:Lectio7:s/Mais au contraire.*//s
+
+[Lectio10]
+@Commune/C2:Lectio7:s/.*(Mais au contraire)/$1/s
+
 [MM Capitulum]
 @Commune/C2:Capitulum Sexta
 _
 V. Le juste se réjouira dans le Seigneur.
 R. Et tous ceux qui ont le cœur droit seront glorifiés.
+
+[Lectio9 in 2 loco]
+@Commune/C2:Lectio7 in 2 loco:s/Mais.*//s
+
+[Lectio10 in 2 loco]
+@Commune/C2:Lectio7 in 2 loco:s/.*(Mais)/$1/s s/$/~/
+@Commune/C2:Lectio8 in 2 loco:s/Mais.*//s
+
+[Lectio11 in 2 loco]
+@Commune/C2:Lectio8 in 2 loco:s/.*(Mais)/$1/s
+
+[Lectio9 in 4 loco]
+@Commune/C2:Lectio7 in 4 loco:s/Et ce.*//s
+
+[Lectio10 in 4 loco]
+@Commune/C2:Lectio7 in 4 loco:s/.*(Et ce)/$1/s

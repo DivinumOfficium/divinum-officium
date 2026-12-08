@@ -1,0 +1,23 @@
+[Lectio5]
+@Commune/C1a:Lectio4:s/Par la contemplation.*//s
+
+[Lectio6]
+@Commune/C1a:Lectio4:s/.*(Par la contemplation)/$1/s s/$/~/
+@Commune/C1a:Lectio5:s/Les quatre faces.*//
+
+[Lectio7]
+@Commune/C1a:Lectio5:s/.* (Les quatre faces}/$1/s s/$/~/
+@Commune/C1a:Lectio6:s/Les faces des.*//
+
+[Lectio8]
+@Commune/C1a:Lectio6:s/.*(Les faces des)/$1/s
+
+[Lectio9]
+@Commune/C1a:Lectio7:s/Car.*//s
+
+[Lectio10]
+@Commune/C1a:Lectio7:s/.* Car/Car/s s/$/~/
+@Commune/C1a:Lectio8:s/C.*//s
+
+[Lectio11]
+@Commune/C1a:Lectio8:s/.* C/C/s

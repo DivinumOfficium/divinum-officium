@@ -39,6 +39,16 @@ R. Kterou zaslíbil Bůh těm, kteří jej milují.
 &Gloria
 R. Kterou zaslíbil Bůh těm, kteří jej milují.
 
+[Lectio9 in 2 loco]
+@Commune/C2:Lectio7 in 2 loco:s/For\,.*//s
+
+[Lectio10 in 2 loco]
+@Commune/C2:Lectio7 in 2 loco:s/.*(For\,)/$1/s s/$/~/
+@Commune/C2:Lectio8 in 2 loco:s/But.*//s
+
+[Lectio11 in 2 loco]
+@Commune/C2:Lectio8 in 2 loco:s/.*(But)/$1/s
+
 [Lectio9 in 4 loco]
 @Commune/C2:Lectio7 in 4 loco:s/A co vám .*//s
 

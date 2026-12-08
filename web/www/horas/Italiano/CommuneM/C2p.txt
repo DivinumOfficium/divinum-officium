@@ -1,3 +1,19 @@
+[Lectio6]
+@Commune/C2p:Lectio5:s/La stessa.*//s
+
+[Lectio7]
+@Commune/C2p:Lectio5:s/.*(La stessa)/$1/s
+
+[Lectio10]
+@Commune/C2p:Lectio8:s/Ma.*//s
+
+[Lectio11]
+@Commune/C2p:Lectio8:s/.*(Ma)/$1/s s/$/~/
+@Commune/C2p:Lectio9:s/Sono.*//s
+
+[Lectio12]
+@Commune/C2p:Lectio9:s/.*(Sono)/$1/s
+
 [Lectio6 in 2 loco]
 @Commune/C2p:Lectio5 in 2 loco:s/La piaga .*//s
 

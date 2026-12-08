@@ -1,4 +1,23 @@
 @Sancti/02-07
 
-[Responsory3]
+
+[Rule] (rubrica 1617)
+vide C5;mtv
+12 lectiones
+
+[Responsory3] (nisi rubrica 1617)
 @Commune/C4:Responsory1
+
+[Lectio5]
+@Sancti/02-07:Lectio4: s/Mox.*//
+
+[Lectio6]
+@Sancti/02-07:Lectio4: s/.*(Mox)/$1/ s/$/~/
+@Sancti/02-07:Lectio5: s/Magno.*//
+
+[Lectio7]
+@Sancti/02-07:Lectio5: s/.*(Magno)/$1/ s/$/~/
+@Sancti/02-07:Lectio6: s/\..*/./
+
+[Lectio8]
+@Sancti/02-07:Lectio6: s/.*?\.\s//

@@ -3,3 +3,9 @@
 
 [Lectio8]
 @Commune/C11:Lectio6:s/.*(.Ave)/$1/s
+
+[Lectio10]
+@Commune/C11:Lectio8:s/Ahora\, también .*//s
+
+[Lectio11]
+@Commune/C11:Lectio8:s/.*(Ahora\, también)/$1/s
