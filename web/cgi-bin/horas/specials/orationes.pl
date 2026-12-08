@@ -654,6 +654,7 @@ sub getcommemoratio {
   my $ind = shift;
   my $lang = shift;
   my %w = %{officestring($lang, $wday, $ind == 1)};
+  my %latw = ($lang eq 'Latin') ? %w : %{officestring('Latin', $wday, $ind == 1)};
   my %c;
 
   our ($rule, $hora, $vespera, $version, $rank, $winner, @dayname, $month, $day, %winner, %winner2);
@@ -669,7 +670,7 @@ sub getcommemoratio {
     && $hora eq 'Vespera'
     && $ind == 3
     && $rank >= 6
-    && $w{Rank} !~ /Adv|Quad|Passio|Epi|Corp|Nat|Cord|Asc|Dominica|;;6/i)
+    && $latw{Rank} !~ /Adv|Quad|Passio|Epi|Corp|Nat|Cord|Asc|Dominica|;;6/i)
   {
     return '';
   }

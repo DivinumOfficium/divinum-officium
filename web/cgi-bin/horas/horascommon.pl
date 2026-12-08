@@ -1214,7 +1214,7 @@ sub concurrence {
       # Rubr. 1960 n. 105: a I. cl. feast of a Saint before a I. cl. Sunday are of the same class:
       # 2nd Vespers of the feast in their entirety, commemoration of the Sunday
       # (e.g. the Annunciation before Laetare, St. Joseph before a Sunday of Lent)
-      $version =~ /196/
+         $version =~ /196/
       && $rank >= 6
       && $crank >= 6
       && $crank > $rank
@@ -1229,6 +1229,7 @@ sub concurrence {
       $dayname[3] = "Vespera de præcedenti; commemoratio de sequenti";
       $dayname[3] .= " Dominica" if $cwinner{Rank} =~ /Dominica/i;
     } elsif (
+
       # On Saturday, 1st Vespers gets commemorated in Festis I. cl. github #3907
       ($rank >= (($version =~ /19(?:55|6)/ && $version !~ /Barroux/ && $dayofweek < 6) ? 6 : 7) && $crank < 6)
 
@@ -2052,7 +2053,8 @@ sub rankname {
     && ($winner !~ /Pasc[07]-[1-6]/ || $dayofweek == 0))
   {
     my $i = $rank;
-    $i = 5 if $version =~ /196/ && $winner =~ /Pasc5-3/;    # II. classis - Vigilia Asc, ranked 4.95 to yield to II. cl. feasts
+    $i = 5
+      if $version =~ /196/ && $winner =~ /Pasc5-3/;  # II. classis - Vigilia Asc, ranked 4.95 to yield to II. cl. feasts
 
     if ($version =~ /19(?:55|6)/ && $winner !~ /Pasc5-3/ && $latname =~ /feria/i) { $i = 0 }    # 'Feria';
     if ($latname =~ /Sanctæ Fami/i && $version !~ /196/) { $i = 4; }                            # Duplex majus
