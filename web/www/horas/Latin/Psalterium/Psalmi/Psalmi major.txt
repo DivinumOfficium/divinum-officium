@@ -398,11 +398,11 @@ Allelúja, * allelúja, allelúja.;;50
 @:Monastic Laudes:2-5 s/.*;;/;;/gm
 
 [Daym6F Laudes]
-@:Monastic Laudes:1
-@:Monastic Laudes:2 s/$/(1-'7b')/
+@:Monastic Laudes 7:1
+@:Monastic Laudes 7:2 s/$/(1-'7b')/
 ;;142('8a'-'12b')
 @:DaymF Canticles:7
-@:Monastic Laudes:5
+@:Monastic Laudes 7:5
 
 [Monastic Vespera]
 Dixit Dóminus * Dómino meo: Sede a dextris meis;;109
