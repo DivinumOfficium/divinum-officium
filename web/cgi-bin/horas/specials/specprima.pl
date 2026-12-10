@@ -205,9 +205,9 @@ sub martyrologium {
       }
     }
 
-    $output = join("\n", map { length($_) > 4 && !/^\/:/ ? "r. $_" : $_ } @a) . "\n";
-    $output =~ s/^r/v/;
-    $output =~ s/\_/"r. $mobile"/e if $mobile =~ /\S/;
+    $output = "v. $a[0]\n";
+    $output .= "r. $mobile" if $mobile =~ /\S/;
+    $output .= join("\n", map { length($_) > 4 && !/^\/:/ ? "r. $_" : $_ } @a[1..$#a]) . "\n";
     $output =~ s/\_\n//g;
 
     $output = join("\n", @a) . "\n" if $lang eq 'Latin-gabc';
@@ -801,103 +801,26 @@ sub _luna {
 
   my $lday = _luna_day($month, $day, $year);
   $day += 0;
+  my %comment = %{setupstring($lang, 'Psalterium/Comment.txt')};
+  my @ordinals = split("\n", $comment{'Numeri ordinales'});
+  my $month_name = (split("\n", $comment{Menses}))[$month - 1];
 
   if ($lang =~ /Latin/i) {
-    my @ordinals = (
-      'prima', 'secúnda', 'tértia', 'quarta',
-      'quinta', 'sexta', 'séptima', 'octáva',
-      'nona', 'décima', 'undécima', 'duodécima',
-      'tértia décima', 'quarta décima', 'quinta décima', 'sexta décima',
-      'décima séptima', 'duodevicésima', 'undevicésima', 'vicésima',
-      'vicésima prima', 'vicésima secúnda', 'vicésima tértia', 'vicésima quarta',
-      'vicésima quinta', 'vicésima sexta', 'vicésima séptima', 'vicésima octáva',
-      'vicésima nona', 'tricésima',
-    );
-
     "Luna $ordinals[$lday-1]. Anno Dómini $year\n";
   } elsif ($lang =~ /Portugues/) {
-    my @ordinals = (
-      'primeira',
-      'segunda',
-      'terceira',
-      'quarta',
-      'quinta',
-      'sexta',
-      'sétima',
-      'oitava',
-      'nona',
-      'décima',
-      'undécima',
-      'duodécima',
-      'décima terceira',
-      'décima quarta',
-      'décima quinta',
-      'décima sexta',
-      'décima sétima',
-      'décima oitava',
-      'décima nona',
-      'vigésima',
-      'vigésima primeira',
-      'vigésima segunda',
-      'vigésima terceira',
-      'vigésima quarta',
-      'vigésima quinta',
-      'vigésima sexta',
-      'vigésima sétima',
-      'vigésima oitava',
-      'vigésima nona',
-      'trigésima',
-    );
-
-    "Lua $ordinals[$lday-1]. Ano do Senhor de $year";
+     "Lua $ordinals[$lday-1]. Ano do Senhor de $year";
   } elsif ($lang =~ /Polski/) {
-    my @months_pl = (
-      '', 'stycznia', 'lutego', 'marca', 'kwietnia', 'maja',
-      'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada',
-      'grudnia',
-    );
-    my @ordinals = (
-      '', 'pierwszego', 'drugiego', 'trzeciego',
-      'czwartego', 'piątego', 'szóstego', 'siódmego',
-      'ósmego', 'dziewiątego', 'dziesiątego', 'jedenastego',
-      'dwunastego', 'trzynastego', 'czternastego', 'piętnastego',
-      'szesnastego', 'siedemnastego', 'osiemnastego', 'dziewiętnastego',
-      'dwudziestego', 'dwudziestego pierwszego', 'dwudziestego drugiego', 'dwudziestego trzeciego',
-      'dwudziestego czwartego', 'dwudziestego piątego', 'dwudziestego szóstego', 'dwudziestego siódmego',
-      'dwudziestego ósmego', 'dwudziestego dziewiątego', 'trzydziestego', 'trzydziestego pierwszego',
-    );
-
-    "Roku Pańskiego $year, dnia $ordinals[$day] $months_pl[$month], $ordinals[$lday] dnia księżyca.\n_\n";
+    "Roku Pańskiego $year, dnia $ordinals[$day-1] $month_name, $ordinals[$lday-1] dnia księżyca.";
   } elsif ($lang =~ /Francais/) {
     "Le $lday" . "e jour de la Lune, l’année du Seigneur $year";
   } elsif ($lang =~ /Italiano/) {
-    my @months_it = (
-      'Gennaio', 'Febbraio', 'Marzo', 'Aprile', 'Maggio', 'Giugno',
-      'Luglio', 'Agosto', 'Settembre', 'Ottobre', 'Novembre', 'Dicembre',
-    );
-
-    "Anno del Signore $year, $day $months_it[$month - 1], Luna $lday";
+    "Anno del Signore $year, $day $month_name, Luna $lday";
   } elsif ($lang =~ /Espanol/) {
-    my @months_es = (
-      'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio',
-      'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre',
-    );
-
-    "Año del Señor $year, $day de $months_es[$month - 1], Luna $lday";
+    "Año del Señor $year, $day de $month_name, Luna $lday";
   } elsif ($lang =~ /Bohemice/) {
-    my @months_cz = (
-      'ledna', 'února', 'března', 'dubna', 'května', 'června',
-      'července', 'srpna', 'září', 'října', 'listopadu', 'prosince',
-    );
-
-    "Léta Páně $year, $day. $months_cz[$month - 1], $lday. dne věku měsíce.";
+    "Léta Páně $year, $day. $month_name, $lday. dne věku měsíce.";
   } else {
-    my @months = (
-      'January', 'February', 'March', 'April', 'May', 'June',
-      'July', 'August', 'September', 'October', 'November', 'December',
-    );
-
-    sprintf("$months[$month - 1] $day%s $year, the $lday%s day of the Moon,",
+    sprintf("$month_name $day%s $year, the $lday%s day of the Moon,",
       _number_suffix($day), _number_suffix($lday),);
   }
 }

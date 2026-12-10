@@ -899,7 +899,8 @@ sub officestring($$;$) {
 
   if ($m) {
     my @months = split("\n", $comment{Menses});
-    $m = $months[$m - 8];
+    $m = $months[$lang eq 'Latin' ? $m - 8 : $m - 1];
+    $m = "of $m" if $lang eq 'English';
   }
 
   if ($w) {
