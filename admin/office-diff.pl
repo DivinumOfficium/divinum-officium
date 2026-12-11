@@ -11,8 +11,8 @@
 # affects a whole season shows up as one group instead of hundreds of diffs.
 #
 # Each group is also checked with the cosmetic filters (by default accents,
-# case, punctuation and spacing): a group whose old and new text become the
-# same under them is tagged "cosmetic". Groups are listed with substantive
+# case, punctuation, spacing and Unicode normalization): a group whose old
+# and new text become the same under them is tagged "cosmetic". Groups are listed with substantive
 # ones first, most widespread first.
 #
 # New warnings or errors from the scripts (the .err files) are reported first
@@ -28,6 +28,7 @@ use Algorithm::Diff;
 use File::Find;
 use File::Temp qw(tempdir);
 use Storable qw(nstore retrieve);
+use Unicode::Normalize qw(NFC NFD);
 
 my $USAGE = <<'USAGE';
 Usage: perl admin/office-diff.pl [option..] BEFORE AFTER
@@ -36,9 +37,9 @@ Compare two snapshots made by admin/office-snapshot.pl.
 
 Options:
 --ignore=LIST     differences to ignore entirely, comma-separated:
-                  accents, case, ij, punctuation, spacing
+                  accents, case, ij, punctuation, spacing, unicode
 --cosmetic=LIST   differences that make a group "cosmetic"
-                  [default: accents,case,punctuation,spacing]
+                  [default: accents,case,punctuation,spacing,unicode]
 --report=FILE     write the report to FILE instead of standard output
 --failures=FILE   write the names of differing pages to FILE
 --max-pages=N     pages listed per group [default: 12]
@@ -47,11 +48,13 @@ Options:
 --help            this text
 
 Filters:
-accents      á é í ó ú ý ǽ etc. and the ligatures æ œ, in all languages
+accents      all accents (á é ő ǽ etc.) and the ligatures æ œ, in all languages
 case         upper and lower case
 ij           i and j
 punctuation  . , : ; ! ? and quotation marks
 spacing      all white space
+unicode      characters that look the same (Unicode NFC), e.g. a decomposed
+             accent, or a Greek question mark for a semicolon
 USAGE
 
 my @ignore;
@@ -80,9 +83,9 @@ my ($before, $after) = @ARGV;
 -d $before or die "$before is not a folder\n";
 -d $after or die "$after is not a folder\n";
 
-my %filters = map { $_ => 1 } qw(accents case ij punctuation spacing);
+my %filters = map { $_ => 1 } qw(accents case ij punctuation spacing unicode);
 @ignore = map { split /\s*,\s*/ } @ignore;
-@cosmetic = @cosmetic ? (map { split /\s*,\s*/ } @cosmetic) : qw(accents case punctuation spacing);
+@cosmetic = @cosmetic ? (map { split /\s*,\s*/ } @cosmetic) : qw(accents case punctuation spacing unicode);
 
 for (@ignore, @cosmetic) {
   die "Unknown filter '$_'\n" unless $filters{$_};
@@ -493,14 +496,17 @@ sub decode_entities {
 sub normalize {
   my ($s, @f) = @_;
 
+  # First, so that the other filters see composed characters.
+  $s = NFC($s) if grep { $_ eq 'unicode' } @f;
+
   for (@f) {
     if ($_ eq 'accents') {
-      $s =~ s/[æǽ]/ae/g;
-      $s =~ s/[ÆǼ]/Ae/g;
-      $s =~ s/œ́?/oe/g;
+      $s = NFD($s);
+      $s =~ s/\p{Mn}//g;
+      $s =~ s/æ/ae/g;
+      $s =~ s/Æ/Ae/g;
+      $s =~ s/œ/oe/g;
       $s =~ s/Œ/Oe/g;
-      $s =~ tr/áéíóúýàèìòùâêîôûäëïöüÿÁÉÍÓÚÝÀÈÌÒÙÂÊÎÔÛÄËÏÖÜ/aeiouyaeiouaeiouaeiouyAEIOUYAEIOUAEIOUAEIOU/;
-      $s =~ s/\x{301}//g;
     } elsif ($_ eq 'case') {
       $s = lc $s;
     } elsif ($_ eq 'ij') {
