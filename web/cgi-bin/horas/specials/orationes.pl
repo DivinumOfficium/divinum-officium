@@ -140,7 +140,11 @@ sub oratio {
   }
 
   #* deletes added commemoratio unless in laudes and vespers
-  my $comm_regex_str = '!(' . &translate('Commemoratio', $lang) . '|Commemoratio)';
+  # Some translations end with a colon (e.g. Portuguese), which the headings in
+  # the data files do not have.
+  my $comm_label = &translate('Commemoratio', $lang);
+  $comm_label =~ s/\s*:\s*$//;
+  my $comm_regex_str = '!(' . $comm_label . '|Commemoratio)';
 
   if (
     ($w =~ /(?<prelude>.*?)$comm_regex_str/is && $hora !~ /(laudes|vespera)/i)
