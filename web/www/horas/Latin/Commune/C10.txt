@@ -201,23 +201,87 @@ Bonus regéndæ castitátis pudor est comes, qui primus, in ipso cognitiónis in
 [Introitus]
 @Commune/C11
 
+[Introitus] (tempore Adventus)
+@Commune/C10a
+
+[Introitus] (tempore Nativitatis aut Epiphaniæ aut post partum)
+@Commune/C10b
+
+[Oratio] (ad missam et tempore Adventus)
+@Commune/C12:Oratio 2:1
+$Per eundem
+
+[Oratio] (ad missam et tempore Nativitatis aut Epiphaniæ aut post partum)
+@Commune/C10b
+
 [Lectio]
 @Commune/C11
+
+[Lectio] (tempore Adventus)
+@Commune/C10a
+
+[Lectio] (tempore Nativitatis aut Epiphaniæ aut post partum)
+@Commune/C10b
 
 [Graduale]
 @Commune/C11
 
-[Evangelium]
+[Graduale] (tempore Adventus)
+@Commune/C10a
+
+[Graduale] (tempore post Epiphaniam nisi Septuagesimæ nisi Quadragesimæ nisi Passionis)
+@Commune/C10c
+
+[Graduale] (tempore Nativitatis aut Epiphaniæ aut post partum)
+@Commune/C10b
+
+[GradualeP]
+@Commune/C10Pasc
+
+[Tractus]
+@Commune/C10c
+
+[Tractus] (tempore Nativitatis aut Epiphaniæ aut post partum)
+@Commune/C10b
+
+[Evangelium] 
 @Commune/C11
+
+[Evangelium] (tempore Adventus)
+@Commune/C10a
+
+[Evangelium] (tempore Nativitatis aut Epiphaniæ aut post partum)
+@Commune/C10b
+
+[Evangelium] (tempore Paschali)
+@Commune/C10Pasc
 
 [Offertorium]
 @Commune/C11
 
+[Offertorium] (tempore post Epiphaniam aut Septuagesimæ aut Quadragesimæ aut Passionis)
+@Commune/C10c
+
+[Offertorium] (tempore Nativitatis aut Epiphaniæ aut post partum)
+@Commune/C10b
+
 [Secreta]
 @Commune/C11
+
+[Secreta] (tempore Adventus)
+@Commune/C10a
 
 [Communio]
 @Commune/C11
 
+[Communio] (tempore Adventus)
+@Commune/C10a
+
 [Postcommunio]
 @Commune/C11
+
+[Postcommunio] (tempore Adventus)
+@Commune/C10a
+
+[Postcommunio] (tempore Nativitatis aut Epiphaniæ aut post partum)
+@Commune/C10b
