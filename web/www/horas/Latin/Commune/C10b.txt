@@ -35,7 +35,7 @@ V. Post partum, Virgo, invioláta permansísti: Dei Génetrix, intercéde pro no
 [Tractus]
 @:Graduale:s/\s+Al.*//s
 _
-@Commune/C11::s/^.*?\s(\!)//s
+@Commune/C11::3-8
 
 [Evangelium]
 @Sancti/12-25m2
