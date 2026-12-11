@@ -44,7 +44,7 @@ sub gethymn {
     $hymn = $h{$name};
   }
 
-  if ($version !~ /196[02]/ && $hymn =~ /\*/) {    # doxology needed
+  if (($version !~ /196/ || $version =~ /Barroux/) && $hymn =~ /\*/) {    # doxology needed
     my ($dox, $dname) = doxology($lang);
     if ($dname) { $hymn =~ s/\*.*/$dox/s }
     $section .= " {Doxology: $dname}"
