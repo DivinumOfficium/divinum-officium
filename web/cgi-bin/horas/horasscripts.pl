@@ -625,6 +625,8 @@ sub psalm : ScriptFunc {
       shift(@lines) =~ /\((?<title>.*?)\)\s*$/;
       $title .= " — $1";
     }
+  } elsif ($psnum == 13 && $version =~ /1963/ && $version !~ /Barroux/) {
+    splice(@lines, 4, 3);
   }
 
   # take only needed lines if boundary given
