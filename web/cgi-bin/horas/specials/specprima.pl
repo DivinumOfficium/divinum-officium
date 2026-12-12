@@ -207,7 +207,7 @@ sub martyrologium {
 
     $output = "v. $a[0]\n";
     $output .= "r. $mobile" if $mobile =~ /\S/;
-    $output .= join("\n", map { length($_) > 4 && !/^\/:/ ? "r. $_" : $_ } @a[1..$#a]) . "\n";
+    $output .= join("\n", map { length($_) > 4 && !/^\/:/ ? "r. $_" : $_ } @a[1 .. $#a]) . "\n";
     $output =~ s/\_\n//g;
 
     $output = join("\n", @a) . "\n" if $lang eq 'Latin-gabc';
@@ -808,7 +808,7 @@ sub _luna {
   if ($lang =~ /Latin/i) {
     "Luna $ordinals[$lday-1]. Anno Dómini $year\n";
   } elsif ($lang =~ /Portugues/) {
-     "Lua $ordinals[$lday-1]. Ano do Senhor de $year";
+    "Lua $ordinals[$lday-1]. Ano do Senhor de $year";
   } elsif ($lang =~ /Polski/) {
     "Roku Pańskiego $year, dnia $ordinals[$day-1] $month_name, $ordinals[$lday-1] dnia księżyca.";
   } elsif ($lang =~ /Francais/) {
@@ -820,8 +820,7 @@ sub _luna {
   } elsif ($lang =~ /Bohemice/) {
     "Léta Páně $year, $day. $month_name, $lday. dne věku měsíce.";
   } else {
-    sprintf("$month_name $day%s $year, the $lday%s day of the Moon,",
-      _number_suffix($day), _number_suffix($lday),);
+    sprintf("$month_name $day%s $year, the $lday%s day of the Moon,", _number_suffix($day), _number_suffix($lday),);
   }
 }
 
