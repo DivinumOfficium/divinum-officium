@@ -5,6 +5,30 @@ The blood * of the holy Martyrs was poured for Christ on earth, therefore they h
 Avenge, O Lord, the blood of thy saints, which is shed over the Earth;;78
 Beati, * qui persecutionem patiuntur propter iustitiam, quoniam ipsorum est regnum coelorum;;259;254;255
 
+[Lectio5]
+@Commune/C3:Lectio4:s/These .*//s
+
+[Lectio6]
+@Commune/C3:Lectio4:s/.* (These)/$1/s s/$/~/
+@Commune/C3:Lectio5:s/Thus .*//s
+
+[Lectio7]
+@Commune/C3:Lectio5:s/.* (Thus)/$1/s
+
+[Lectio9]
+@Commune/C3:Lectio7:s/It behoveth .*//s
+
+[Lectio10]
+@Commune/C3:Lectio7:s/.* (It behoveth)/$1/s s/$/~/
+@Commune/C3:Lectio8:s/Before .*//s
+
+[Lectio11]
+@Commune/C3:Lectio8:s/.* (Before)/$1/s s/$/~/
+@Commune/C3:Lectio9:s/For .*//s
+
+[Lectio12]
+@Commune/C3:Lectio9:s/.*(For)/$1/s s/\&teDeum .*//s
+
 [Responsory12]
 R. But the souls of the just are in the hand of God, and the torment of death shall not touch them. In the sight of the unwise they seemed to die
 * But they are in peace.
@@ -18,3 +42,19 @@ R. But they are in peace.
 _
 V. The souls of the just are in the hand of God, 
 R. The torment of death shall not touch them.
+
+[Lectio7 in 2 loco]
+@Commune/C3:Lectio6 in 2 loco:s/Thou hast.*//
+
+[Lectio8 in 2 loco_]
+The Lord has long since imbued you with these things through His grace, and subsequently, the Apostle Paul has armed you with them. These are the weapons with which the Saints fought—those whose virtues you cherish and whose victories you admire. Imitate, O Christian, the Saints whom you love; and follow the life and precepts of those whose virtues you contemplate. Let their example shape you, just as they themselves were shaped by the example of those who went before them. For no one can truly imitate the virtue of another without first imitating that person’s way of life.
+
+[Lectio8 in 2 loco]
+@Commune/C3:Lectio6 in 2 loco:s/.*(Thou hast)/$1/ s/$/~/s
+@:Lectio8 in 2 loco_
+
+[Lectio9 in 2 loco]
+@Commune/C3:Lectio7 in 2 loco:s/Hence .*//s
+
+[Lectio10 in 2 loco]
+@Commune/C3:Lectio7 in 2 loco:s/.* (Hence)/$1/s

@@ -1,5 +1,35 @@
+[Lectio5]
+@Commune/C3:Lectio4:s/Des exhortations .*//s
+
+[Lectio6]
+@Commune/C3:Lectio4:s/.* (Des exhortations)/$1/s s/$/~/
+@Commune/C3:Lectio5:s/C.est.*//s
+
+[Lectio7]
+@Commune/C3:Lectio5:s/.* (C.est)/$1/s
+
+[Lectio9]
+@Commune/C3:Lectio7:s/Il faut .*//s
+
+[Lectio10]
+@Commune/C3:Lectio7:s/.* (Il faut)/$1/s s/$/~/
+@Commune/C3:Lectio8:s/L.ultime .*//s
+
+[Lectio11]
+@Commune/C3:Lectio8:s/.* (L.ultime)/$1/s s/$/~/
+@Commune/C3:Lectio9:s/Quand .*//s
+
+[Lectio12]
+@Commune/C3:Lectio9:s/.*(Quand)/$1/s s/\&teDeum .*//s
+
 [MM Capitulum]
 @Commune/C3:Capitulum Sexta
 _
 V. Les âmes des justes sont entre les mains de Dieu.
 R. Et le tourment de la mort ne les touchera pas.
+
+[Lectio9 in 2 loco]
+@Commune/C3:Lectio7 in 2 loco:s/Et de là .*//s
+
+[Lectio10 in 2 loco]
+@Commune/C3:Lectio7 in 2 loco:s/.* (Et de là)/$1/s

@@ -5,8 +5,38 @@ Il sangue dei santi martiri * è stato sparso in terra per Cristo; pertanto si s
 Vendica, o Signore, * il sangue dei tuoi Santi, che è stato sparso sopra la terra.;;78
 Beati * quei che soffrono persecuzione per amore della giustizia: perchè di essi è il regno de' cieli.;;259;254;255
 
+[Lectio5]
+@Commune/C3:Lectio4:s/Infatti .*//s
+
+[Lectio6]
+@Commune/C3:Lectio4:s/.* (Infatti)/$1/s s/$/~/
+@Commune/C3:Lectio5:s/Anche.*//s
+
+[Lectio7]
+@Commune/C3:Lectio5:s/.* (Anche)/$1/s
+
+[Lectio9]
+@Commune/C3:Lectio7:s/È necessario .*//s
+
+[Lectio10]
+@Commune/C3:Lectio7:s/.* (È necessario)/$1/s s/$/~/
+@Commune/C3:Lectio8:s/L.ultima .*//s
+
+[Lectio11]
+@Commune/C3:Lectio8:s/.* (L.ultima)/$1/s s/$/~/
+@Commune/C3:Lectio9:s/Dice .*//s
+
+[Lectio12]
+@Commune/C3:Lectio9:s/.*(Dice)/$1/s s/\&teDeum .*//s
+
 [MM Capitulum]
 @Commune/C3:Capitulum Sexta
 _
 V. Le anime dei giusti sono nelle mani di Dio.
 R. Non saranno toccate dal tormento della morte.
+
+[Lectio9 in 2 loco]
+@Commune/C3:Lectio7 in 2 loco:s/Indi anche .*//s
+
+[Lectio10 in 2 loco]
+@Commune/C3:Lectio7 in 2 loco:s/.* (Indi anche)/$1/s

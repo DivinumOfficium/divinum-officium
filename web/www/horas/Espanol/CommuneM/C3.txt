@@ -1,5 +1,35 @@
+[Lectio5]
+@Commune/C3:Lectio4:s/Pues .*//s
+
+[Lectio6]
+@Commune/C3:Lectio4:s/.* (Pues)/$1/s s/$/~/
+@Commune/C3:Lectio5:s/El mismo.*//s
+
+[Lectio7]
+@Commune/C3:Lectio5:s/.* (El mismo)/$1/s
+
+[Lectio9]
+@Commune/C3:Lectio7:s/Hemos .*//s
+
+[Lectio10]
+@Commune/C3:Lectio7:s/.* (Hemos)/$1/s s/$/~/
+@Commune/C3:Lectio8:s/La última .*//s
+
+[Lectio11]
+@Commune/C3:Lectio8:s/.* (La última)/$1/s s/$/~/
+@Commune/C3:Lectio9:s/Dice .*//s
+
+[Lectio12]
+@Commune/C3:Lectio9:s/.*(Dice)/$1/s s/\&teDeum .*//s
+
 [MM Capitulum]
 @Commune/C3:Capitulum Sexta
 _
 V. La vida de los justos está en manos de Dios.
 R. Y ningún tormento de muerte los alcanzará.
+
+[Lectio9 in 2 loco]
+@Commune/C3:Lectio7 in 2 loco:s/. de ahí.*/./s
+
+[Lectio10 in 2 loco]
+@Commune/C3:Lectio7 in 2 loco:s/.* de (ahí)/De $1/s
