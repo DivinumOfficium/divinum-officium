@@ -1,0 +1,9 @@
+[Lectio5]
+@Commune/C3:Lectio4:s/Die Festlichkeiten .*//s
+
+[Lectio6]
+@Commune/C3:Lectio4:s/.* (Die Festlichkeiten)/$1/s s/$/~/
+@Commune/C3:Lectio5:s/Aber auch .*//s
+
+[Lectio7]
+@Commune/C3:Lectio5:s/.* (Aber auch)/$1/s

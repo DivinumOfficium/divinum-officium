@@ -46,7 +46,7 @@ R. Omnes testimónio fídei probáti.
 @Commune/C3:Responsory5
 
 [Lectio7]
-@Commune/C3:Lectio5:s/.* Sed et Paulus /Sed et Paulus /s
+@Commune/C3:Lectio5:s/.* (Sed et Paulus)/$1/s
 
 [Responsory7]
 @Commune/C3:Responsory6
@@ -67,14 +67,14 @@ R. Et corónas accepérunt a Dómino Deo.
 @Commune/C3:Responsory7
 
 [Lectio10]
-@Commune/C3:Lectio7:s/.* Pensánda /Pensánda /s s/$/~/
+@Commune/C3:Lectio7:s/.* (Pensánda)/$1/s s/$/~/
 @Commune/C3:Lectio8:s/Última .*//s
 
 [Responsory10]
 @Commune/C3:Responsory8
 
 [Lectio11]
-@Commune/C3:Lectio8:s/.* Última /Última /s s/$/~/
+@Commune/C3:Lectio8:s/.* (Última)/$1/s s/$/~/
 @Commune/C3:Lectio9:s/Ait .*//s
 
 [Responsory11]
@@ -84,7 +84,7 @@ V. Sapiéntiam Sanctórum narrent pópuli, et laudem eórum pronúntiet omnis Ec
 R. Et nómina eórum vivent in generatiónem et generatiónem.
 
 [Lectio12]
-@Commune/C3:Lectio9:s/.* Ait /Ait /s s/\&teDeum .*//s
+@Commune/C3:Lectio9:s/.*(Ait)/$1/s s/\&teDeum .*//s
 
 [Responsory12]
 R. Justórum ánimæ in manu Dei sunt, et non tanget illos torméntum mortis. Visi sunt óculis insipiéntium mori:
@@ -123,7 +123,7 @@ His te jamdúdum Dóminus per grátiam ímbuit, et póstmodum Apóstolus Paulus 
 @Commune/C3:Lectio7 in 2 loco:s/Hinc .*//s
 
 [Lectio10 in 2 loco]
-@Commune/C3:Lectio7 in 2 loco:s/.* Hinc /Hinc /s
+@Commune/C3:Lectio7 in 2 loco:s/.* (Hinc)/$1/s
 
 [Lectio11 in 2 loco]
 @Commune/C3:Lectio8 in 2 loco
