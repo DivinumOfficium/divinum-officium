@@ -1899,6 +1899,9 @@ sub precedence {
       @commemoentries = @ccommemoentries = ();
     } else {
 
+      # Redirections for Sanctæ Mariæ Sabbato (Votiva)
+      $vtv = $C10 if $vtv =~ /C10/i;
+
       # Redirections for Paschaltide and Votive offices
       $vtv .= 'p' if ($dayname[0] =~ /Pasc/ && $vtv =~ /C[1-3](?!\d)/);   # Enable Commune T.P.
       $vtv =~ s/^V/Votiva\/V/;                                            # Re-direct to subdirectory for Votive offices
