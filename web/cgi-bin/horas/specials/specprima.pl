@@ -820,7 +820,7 @@ sub _luna {
   } elsif ($lang =~ /Bohemice/) {
     "Léta Páně $year, $day. $month_name, $lday. dne věku měsíce.";
   } else {
-    sprintf("$month_name $day%s $year, the $lday%s day of the Moon,", _number_suffix($day), _number_suffix($lday),);
+    sprintf("$month_name $day%s $year, the $lday%s day of the Moon,", _number_suffix($day), _number_suffix($lday));
   }
 }
 
