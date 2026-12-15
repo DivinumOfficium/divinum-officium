@@ -6,6 +6,9 @@
 [Responsory Vespera 1]
 @Tempora/Adv2-0:Responsory2
 
+[Ant Vespera 3]
+@Psalterium/Psalmi/Psalmi major:Day0 Vespera
+
 [Invit]
 @Psalterium/Psalmi/Psalmi matutinum:Adv 0 Ant Matutinum:7 s/;;.*// s/\* // s/, (.)/: * \u$1/
 
