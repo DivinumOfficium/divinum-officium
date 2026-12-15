@@ -30,15 +30,18 @@ Agnum, sponsum Vírginum, * Veníte, adorémus Dóminum Jesum Christum.
 [AntMatutinum9]
 Hæc est Virgo sápiens, * atque gloriósa, quia Dóminus ómnium diléxit eam.;;97
 
+[Psalmi Matutinum]
+8 18 23 44 45 86 95 96 97
+
 [Ant Matutinum]
-@Commune/C6:Ant Matutinum:2 s/;;.*/;;8/
-@CommuneM/C6:AntMatutinumM:1 s/;;.*/;;18/
-@Commune/C6:Ant Matutinum:1 s/;;.*/;;23/
+@Commune/C6:Ant Matutinum:2
+@CommuneM/C6:AntMatutinumM:1
+@Commune/C6:Ant Matutinum:1
 @Commune/C6:Ant Matutinum:4
 @Commune/C6:Ant Matutinum:5
-@Commune/C7:Ant Matutinum2:1 s/;;.*/;;86/
+@Commune/C7:Ant Matutinum2:1
 @CommuneCist/C6:Ant Matutinum:9
-@CommuneCist/C6:Ant Matutinum:6 s/;;.*/;;96/
+@CommuneCist/C6:Ant Matutinum:6
 @:AntMatutinum9
 
 [Nocturn 1 Versum]
