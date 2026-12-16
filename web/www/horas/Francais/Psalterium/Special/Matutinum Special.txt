@@ -1,36 +1,54 @@
 [Invit]
-Dominica = Le Seigneur qui nous a fait, * Venez, adorons-Le.
+Dominica = Le Seigneur qui nous a faits, * Venez, adorons-Le.
 Feria II = Venez, * Acclamons joyeusement le Seigneur.
-Feria III = Jubilons devant Dieu, * Notre Sauveur.
-Feria IV = Au grand Dieu, Seigneur, * Venez, rendons hommage d’adoration.
-Feria V = Au grand Roi, Seigneur, * Venez, rendons hommage d’adoration.
-Feria VI = Au Seigneur notre Dieu, * Venez rendons hommage d’adoration.
+Feria III = Acclamons Dieu, * Notre Sauveur.
+Feria IV = Le Seigneur, le grand Dieu, * Venez, adorons-Le.
+Feria V = Le Seigneur, le grand Roi, * Venez, adorons-Le.
+Feria VI = Le Seigneur notre Dieu, * Venez, adorons-Le.
 Sabbato = Peuple du Seigneur et brebis de son pâturage, * Venez, adorons-Le.
-Invit 1 = Adorons le Seigneur, * Car c’est lui qui nous a fait.
+Invit 1 = Adorons le Seigneur, * Car c’est Lui qui nous a faits.
+(sed rubrica praedicatorum)
+Invit 1 = Venez, exultons dans le Seigneur : * Acclamons Dieu, notre Sauveur.
 
-[Invit Trid]
-Dominica=Adorons le Seigneur, * Car c’est lui qui nous a faits.
+[Invit Trid_]
+Dominica=Adorons le Seigneur, * Qui nous a faits.
 Feria II=Venez, * Acclamons joyeusement le Seigneur.
-Feria III=Jubilons devant Dieu, * Notre Sauveur.
-Feria IV=En votre main, Seigneur, * Sont tous les confins de la terre.
+Feria III=Acclamons Dieu, * Notre Sauveur.
+Feria IV=En Votre main, Seigneur, * Sont tous les confins de la terre.
 Feria V=Le Seigneur qui nous a faits, * Venez, adorons-Le.
-Feria VI=Adorons le Seigneur, * Car c’est lui qui nous a fait.
+Feria VI=Adorons le Seigneur, * Car c’est Lui qui nous a faits.
 Sabbato=Le Seigneur notre Dieu, * Venez, adorons-Le.
 
+[Invit TridC]
+@:Invit Trid_:1-4
+@:Invit Trid_:6:s/VI=/V=/
+@:Invit Trid_:5:s/V=/VI=/
+@:Invit Trid_:7
+
+[Invit Trid]
+@:Invit Trid_
+(sed rubrica cisterciensis)
+@:Invit TridC
+
 [Invit Adv]
-Le Roi qui doit venir, le Seigneur, * Venez, adorons-Le.
+Le Seigneur, le Roi qui doit venir, * Venez, adorons-Le.
 
 [Invit Adv3]
-Tout près est le Seigneur, * Venez, adorons-Le.
+Le Seigneur est déjà proche, * Venez, adorons-Le.
 
 [Invit Quad]
-Ne pensez point que ce soit chose vaine de vous lever matin, avant le jour : * Car le Seigneur a promis la couronne à ceux qui veillent.
+Ne croyez pas vain de vous lever de grand matin, avant le jour : * Car le Seigneur a promis la couronne à ceux qui veillent.
 
 [Invit Quad5_]
 Aujourd’hui, si vous entendez la voix du Seigneur, * N’endurcissez pas vos cœurs.
 
-[Invit Pasch]
+[Invit Pasch_]
 Le Seigneur est vraiment ressuscité, * Alléluia.
+
+[Invit Pasch]
+@:Invit Pasch_
+(sed rubrica praedicatorum aut rubrica cisterciensis)
+Alléluia, alléluia, * Alléluia.
 
 [Day0 Hymnus]
 {:H-MatDom1:}v. Levons-nous et veillons aux heures de la nuit,
