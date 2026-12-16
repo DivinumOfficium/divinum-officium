@@ -161,14 +161,40 @@ sub postprocess_short_resp_gabc {
 sub minor_reponsory {
   my $lang = shift;
 
-  our ($hora, $version, %dayname);
+  our ($hora, $version, %dayname, $winner);
 
   my %capit = %{setupstring($lang, 'Psalterium/Special/Minor Special.txt')};
   my $name = gettempora('Capitulum minor') . " $hora";
   $name = 'Completorium' if $hora eq 'Completorium';
   $name .= 'M' if ($version =~ /Monastic/);
 
-  if ($version =~ /Praedicatorum/ && $dayname[0] =~ /^Quad\d/) {
+  if ($version =~ /Praedicatorum/ && $hora eq 'Completorium') {
+
+    # Dominican Compline in Lent: from the 1st Sunday of Lent to Passion Sunday,
+    # R. In pace on Sundays and feasts and R. In manus on ferias; in Passiontide,
+    # R. In manus repeated in place of the Gloria when the Office is of the season.
+    my $tempora = $winner =~ m{Tempora[^/]*/};
+    my ($week, $day) = (0, -1);
+
+    if ($tempora && $winner =~ /Quad(\d)-(\d)/) {
+      ($week, $day) = ($1, $2);
+    } elsif ($dayname[0] =~ /^Quad(\d)/) {
+      $week = $1;
+    }
+    my $resp;
+
+    if ($week && $week <= 4) {
+      $resp = $capit{'Responsory Completorium OP Quad'} if !$tempora || $day == 0;
+    } elsif ($week && $tempora) {
+      $resp = $capit{'Responsory Completorium'} =~ s/\n&Gloria1\n/\n/r;
+    }
+
+    if ($resp) {
+      my @resp = split("\n", $resp =~ s/\s*$//r);
+      postprocess_short_resp(@resp, $lang);
+      return join("\n", @resp);
+    }
+  } elsif ($version =~ /Praedicatorum/ && $dayname[0] =~ /^Quad\d/) {
     $name .= 'OP';
     $name =~ s/Quad/Quad3/ if $dayname[0] =~ /^Quad[34]/;
   }
