@@ -5,7 +5,7 @@
 
 [Responsory Vespera 1]
 @Sancti/08-15t:Responsory8:1-2
-@Commune/C11:Tractus:1 s/^/V. /
+@Commune/C11:Tractus:s/^!.*\n//gm 1 s/^/V. /
 @Sancti/08-15t:Responsory8:4
 
 [Ant Vespera 3]
