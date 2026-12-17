@@ -11,15 +11,15 @@ Tito jsou Svatí, * kteří pro svědectí Boží vydali svá těla, a v krvi Be
 [Ant Matutinum]
 Podél proudů vod * zasadil vinici spravedlivých, a v zákoně Páně byla jejich vůle.;;1
 Hlásali * přikázání Páně a usazeni jsou na jeho svaté hoře.;;2
-@Commune/C2::4:s/svého svatého/své svaté/
+@Commune/C2::4:s/svého svatého/své svaté/ s/$/;;4/
 Ať se radují všichni, * kteří v tebe doufají, Hospodine, neboť ty žehnáš spravedlivým; štítem své dobré vůle jsi je korunoval.;;5
-@Commune/C2::6:s/jej/je/
+@Commune/C2::6:s/jej/je/ s/$/;;8/
 Svatým, kteří jsou na jeho zemi, * ukázal všechny své podivuhodné záměry mezi nimi.;;15
-@:Ant Vespera 3:4:s/$/;;23/
+@:Ant Vespera 3:4:s/;;.*/;;23/
 Spravedliví však * budou žít navěky, a u Hospodina je jejich odměna.;;32
 Duše spravedlivých však * jsou v rukou Božích, a nedotknou se jich útrapy smrti.;;33
 Zazáří spravedliví * jako slunce v království jejich Otce, alleluja.;;45
-@Commune/C3::4:s/;1/;6/
+@Commune/C3::4:s/$/;;64/
 @Commune/C3:Ant Vespera 3:2:s/;;110/;;78/
 @Sancti/06-26:Ant 2:s/$/;;259;254;255/
 

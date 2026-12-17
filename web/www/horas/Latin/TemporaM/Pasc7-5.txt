@@ -1,14 +1,13 @@
 @Tempora/Pasc7-5
 
+[Rule]
+3 lectiones
+
 [Ant Matutinum]
-@Tempora/Pasc7-0::1 s/;;47//
-;;
-;;
-;;
-;;
-;;
+@TemporaM/Pasc7-3
+
+[Nocturn 2 Versum]
 @Tempora/Pasc7-0:Versum Tertia
-@TemporaM/Pasc7-3:AntMatutinumM
 
 [Responsory3]
 @Tempora/Pasc7-2:Responsory2

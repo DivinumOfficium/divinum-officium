@@ -670,7 +670,7 @@ sub antetpsalm {
   my $lastant;
 
   for (my $i = 0; $i < @$psalmi_ref; $i++) {
-    my ($ant, $psalms) = split(';;', $psalmi_ref->[$i], 2);
+    my ($ant, $psalms) = split(';;+', $psalmi_ref->[$i], 2);
 
     if ($ant) {
       if ($lastant) { pop(@s); push(@s, "Ant. $lastant", "\n"); }

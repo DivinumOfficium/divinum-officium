@@ -12,20 +12,11 @@
 [HymnusM Matutinum]
 @Commune/C3
 
+[Psalmi Matutinum]
+@CommuneM/C3
+
 [Ant Matutinum]
-@Commune/C1p::1 s/;;18/;;1/
-;;2
-;;10
-;;14
-;;15
-;;23
-@Commune/C1p:Ant Vespera:5 s/\d+/32/
-;;33
-;;45
-;;60
-;;63
-;;78
-@Commune/C1p::7 s/;;74/;;259;254;255/
+@CommuneM/C1p
 
 [Lectio9] (nisi rubrica cisterciensis)
 @CommuneM/C2p:Lectio9 in 2 loco

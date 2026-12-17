@@ -18,18 +18,21 @@ Responsory Breve cum Alleluja
 Exsultémus Dómino Regi summo, * Qui suum sanctificávit tabernáculum. (Allelúja.)
 
 [AM8]
-Domum istam prótege, Dómine: et Angeli tui custódiant muros ejus.;;95
+Domum istam prótege, Dómine: et Angeli tui custódiant muros ejus.
+
+[Psalmi Matutinum]
+@Commune/C8::s/86 87/84 86/
 
 [Ant Matutinum]
 @Commune/C8::1
-@Commune/C8::5 s/;;86/;;45/
-@CommuneCist/C8::12 s/;;98/;;47/
+@Commune/C8::5
+@CommuneCist/C8::12 s/;;.*//
 @Commune/C8::4
-@Commune/C8::6 s/;;87/;;84/
-@Commune/C8::2 s/;;45/;;86/
+@Commune/C8::6
+@Commune/C8::2
 @Commune/C8::7
 @:AM8
-@Commune/C8:Responsory2:1 s/R. // s/.$/.;;96/
+@Commune/C8:Responsory2:1 s/R. //
 
 [Lectio1]
 @Commune/C8::1-6

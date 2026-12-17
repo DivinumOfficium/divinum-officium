@@ -285,7 +285,7 @@ sub psalmi_matutinum {
   my ($w, $c) = getantmatutinum($lang);
 
   if ($w) {
-    @psalmi = split("\n", $w);
+    @psalmi = @$w;
     $comment = $c;
     $prefix .= ' ' . translate('et Psalmi', $lang);
   }
@@ -1981,10 +1981,11 @@ sub getantmatutinum {
     $target = 19;                  # Target lines (Monastic default)
 
     if ($winner{Rule} =~ /3 lectio/i) {    # in Monastic infra Octavam (with Ferial psalms)
+      $flag = 0;
       my $i = $dayofweek;
       $i -= 3 if $i > 3;
       if ($version =~ /cist/i) { $i = 1; }
-      @nocturns = ($i, 0);                 # Versicle for 1st Nocturn dep. on $dayofweek; No V&R for 2nd Noct.
+      @nocturns = ($i || 1);               # Versicle for 1st Nocturn dep. on $dayofweek; No V&R for 2nd Noct.
       $target = 14;
     }
   } elsif ($version =~ /Trident/i && $rank >= 2 && $winner =~ /Sancti/i) {
@@ -1995,21 +1996,28 @@ sub getantmatutinum {
   my ($wprop, $cprop) = getproprium('Ant Matutinum', $lang, $flag);
   return unless $wprop;
 
-  my $w = $wprop;    # for Backwards compatibility pass through if target is met
   my @wprop = split("\n", $wprop);
-  my @w = ();
 
   if (@wprop < $target) {
-    foreach my $noc (@nocturns) {
-      $ppN = @wprop if @wprop < $ppN;           # limit psalm lines in if exceeded
-      push(@w, shift(@wprop)) for 1 .. $ppN;    # pass-through psalm lines for nocturn if they exist
-      last unless $noc;                         # for 3 lectio, no versicle to be appended;
+    my ($wps, $cps) = getproprium('Psalmi Matutinum', $lang, $flag);
 
-      my ($vers, $cvers) = getproprium("Nocturn $noc Versum", $lang, 1);
-      my @vers = split("\n", $vers);
-      push(@w, @vers);                          # add "interspersed" Versicle
+    if (my (@psalms) = split(" ", $wps =~ s/\s*$//r)) {
+      @wprop = map {    # insert psalm numbers if needed
+        unless (($wprop[$_] =~ /;;\d+/)) {
+          $wprop[$_] . ";;$psalms[$_]";
+        } else {
+          $wprop[$_];
+        }
+      } 0 .. $#psalms;
     }
-    $w = join("\n", @w);
+
+    for (0 .. $#nocturns) {    # insert Versicles
+      my ($vers, $cvers) = getproprium("Nocturn $nocturns[$_] Versum", $lang, 1);
+      my $i = ($_ + 1) * $ppN + $_ * 2;
+      $i = @wprop if ($i > @wprop);
+      splice(@wprop, $i, 0, split("\n", $vers));
+    }
   }
-  return ($w, $cprop);
+
+  return (\@wprop, $cprop);
 }

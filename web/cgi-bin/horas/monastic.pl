@@ -162,7 +162,7 @@ sub psalmi_matutinum_monastic {
     my ($w, $c) = getantmatutinum($lang);
 
     if ($w) {
-      @psalmi = split("\n", $w);
+      @psalmi = @$w;
       $comment = $c;
       $prefix .= ' ' . translate('et Psalmi', $lang);
     }
@@ -198,33 +198,20 @@ sub psalmi_matutinum_monastic {
 
     if (exists($winner{'Ant Matutinum'})) {
       my ($w, $c) = getantmatutinum($lang);
-      my @p = split("\n", $w);
-      my $skip = "";
+      my @p = @$w;
 
-      for (my $i = 0; $i < @p; $i++) {
-        my $p = $p[$i];
-        if ($psalmi[$i] =~ /;;(.*)/s) { $p = ";;$1"; }
+      @psalmi = map {
+        my ($t, $junk) = split(/;;/, $p[$_]);
+        my ($junk, $n) = split(/;;/, $psalmi[$_]);
+        $n ? "$t;;$n" : "$t";
+      } 0 .. $#psalmi;
 
-        if ($i == 0 || $i == 8) {
-          $p = "$p[$i]$p";
-        } elsif ($version =~ /Cist/i
-          && $dayname[0] !~ /Pasc/
-          && ($i == 2 || $i == 4))
-        {
-
-          # CIST: there are three Ant. for first Nocturn
-          if ($i == 4 && ($dayofweek == 1 || $dayofweek == 4)) {
-
-            # CIST: on Monday, Psalm 36 is divided and the Ant. can't be placed inbetween.
-            # Same on Thursday.
-            $skip = 1;
-          } else {
-            $p = "$p[$i]$p";
-          }
-        } elsif ($version =~ /Cist/i && $i == 5 && $skip) {
-          $p = "$p[$i-1]$p";
-        }
-        $psalmi[$i] = $p;
+      # CIST: on Monday, Psalm 36 is divided and the Ant. can't be placed inbetween.
+      # Similar on Thursday.
+      if ($version =~ /Cist/i && $dayname[0] !~ /Pasc/ && ($dayofweek == 1 || $dayofweek == 4)) {
+        my ($t, $n) = split(/;;/, $psalmi[4]);
+        $psalmi[4] = ";;$n";
+        $psalmi[5] = "$t$psalmi[5]";
       }
       setbuild1("Antiphonas", "per Octavam cum Psalmis de Feria");
     }

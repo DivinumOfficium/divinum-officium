@@ -21,20 +21,11 @@
 [HymnusM Matutinum]
 @Commune/C2:HymnusM Vespera
 
+[Psalmi Matutinum]
+@CommuneM/C2
+
 [Ant Matutinum]
-@Commune/C1p::1 s/;;18/;;1/
-;;2
-;;4
-;;5
-;;8
-;;10
-@Commune/C1p:Ant Vespera:5 s/\d+/74/
-;;20
-;;23
-;;63
-;;64
-;;95
-@Commune/C1p::7 s/;;74/;;256;257;258/
+@CommuneM/C1p
 
 [Lectio1]
 De libro Sapiéntiæ
