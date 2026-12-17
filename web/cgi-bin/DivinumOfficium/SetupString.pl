@@ -899,7 +899,9 @@ sub officestring($$;$) {
 
   if ($m) {
     my @months = split("\n", $comment{Menses});
-    $m = $months[$lang eq 'Latin' ? $m - 8 : $m - 1];
+
+    # A list of 12 starts with January; shorter ones (e.g. Latin) start with August.
+    $m = $months[@months == 12 ? $m - 1 : $m - 8];
     $m = "of $m" if $lang eq 'English';
   }
 

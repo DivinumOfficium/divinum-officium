@@ -394,7 +394,8 @@ sub strip_headers {
 # Normalize a warning so that line numbers and dates don't make it new.
 sub norm_err {
   my $s = shift;
-  $s =~ s/^\[[^\]]*\] //;    # CGI::Carp timestamp
+  $s =~ s/\[\w{3} \w{3} [ \d]\d \d\d:\d\d:\d\d \d{4}\] //g;    # CGI::Carp timestamps, also nested
+  $s =~ s{\S*/(web/cgi-bin/)}{$1}g;                            # checkout path (base tree or working tree)
   $s =~ s/ line \d+/ line N/g;
   $s =~ s/\d{1,2}-\d{1,2}-\d{4}/DATE/g;
   return $s;
