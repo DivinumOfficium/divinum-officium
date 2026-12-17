@@ -803,7 +803,11 @@ sub _luna {
   $day += 0;
   my %comment = %{setupstring($lang, 'Psalterium/Comment.txt')};
   my @ordinals = split("\n", $comment{'Numeri ordinales'});
-  my $month_name = (split("\n", $comment{Menses}))[$month - 1];
+  my @months = split("\n", $comment{Menses});
+
+  # Lists that do not start with January are for officestring: use English.
+  @months = split("\n", setupstring('English', 'Psalterium/Comment.txt')->{Menses}) if @months != 12;
+  my $month_name = $months[$month - 1];
 
   if ($lang =~ /Latin/i) {
     "Luna $ordinals[$lday-1]. Anno Dómini $year\n";
