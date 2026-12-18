@@ -1,12 +1,6 @@
 [Officium]
 Dominica de Passione
 
-[Rule]
-no Gloria
-Credo
-Prefatio=Quad5
-Suffragium=Ecclesiæ,Papa;;
-
 [Introitus]
 @Tempora/Quad5-0
 
@@ -17,9 +11,6 @@ Suffragium=Ecclesiæ,Papa;;
 @Tempora/Quad5-0
 
 [Graduale]
-@Tempora/Quad5-0
-
-[Evangelium]
 @Tempora/Quad5-0
 
 [Offertorium]

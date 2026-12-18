@@ -1,13 +1,6 @@
 [Rank]
 In Vigilia Nativitatis Domini;;Duplex I classis;;6.9
 
-[Rule]
-no Gloria
-
-[Rule] (rubrica 196)
-no Gloria
-Tempora none
-
 [Introitus]
 @Sancti/12-24
 
@@ -19,9 +12,6 @@ Tempora none
 
 [Graduale]
 @Sancti/12-24
-
-[Evangelium]
-@Sancti/03-19
 
 [Offertorium]
 @Sancti/12-24

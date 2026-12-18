@@ -1,11 +1,6 @@
 [Rank]
 The Most Holy Name of Jesus;;Duplex optional;;2;;
 
-[Rule]
-Gloria
-Credo
-Prefatio=Nat
-
 [Introitus]
 @Tempora/Nat2-0
 
@@ -16,9 +11,6 @@ Prefatio=Nat
 @Tempora/Nat2-0
 
 [Graduale]
-@Tempora/Nat2-0
-
-[Evangelium]
 @Tempora/Nat2-0
 
 [Offertorium]

@@ -1,13 +1,6 @@
 [Officium]
 Dominica II. Post Pentecosten
 
-[Rule]
-ex Tempora/Pent01-4
-Gloria
-Credo
-Prefatio=Nat
-Prefatio1960=Trinitate
-
 [Introitus]
 @Tempora/Pent02-0
 
@@ -22,9 +15,6 @@ Prefatio1960=Trinitate
 @Tempora/Pent02-0
 
 [Graduale]
-@Tempora/Pent02-0
-
-[Evangelium]
 @Tempora/Pent02-0
 
 [Offertorium]
