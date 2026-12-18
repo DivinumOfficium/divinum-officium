@@ -6,13 +6,6 @@ In Vigilia Epiphaniæ;;Semiduplex;;4.9;;ex Sancti/01-01
 (sed rubrica tridentina)
 In Vigilia Epiphaniæ;;Semiduplex;;2.9;;ex Sancti/01-01
 
-[Rule]
-ex Sancti/01-01;
-Gloria
-CredoDA
-Prefatio=Nat
-Suffragium=Maria2;;
-
 [Introitus]
 !Sab 18:14-15
 @Tempora/Nat1-0
@@ -28,7 +21,7 @@ $Qui tecum
 @Tempora/Nat1-0
 
 [Evangelium]
-Continuación + del Santo Evangelio según San Mateo
+Continuación ++ del Santo Evangelio según San Mateo
 !Mt 2:19-23
 v. En aquel tiempo: Muerto Herodes, he aquí que un Ángel del Señor se apareció en sueños a José en Egipto, diciendo: Levántate, toma al Niño y a su Madre y vete a la tierra de Israel, porque han muerto los que buscaban la vida del Niño. Levantándose, tomó al Niño y a su Madre y vino a la tierra de Israel. Mas al oír que Arquelao reinaba en Judea en lugar de su padre Herodes, temió ir allá; y avisado en sueños, se retiró a la región de Galilea. Y viniendo, habitó en la ciudad llamada Nazaret, para que se cumpliese lo dicho por los Profetas: Será llamado Nazareno.
 

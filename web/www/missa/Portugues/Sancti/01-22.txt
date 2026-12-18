@@ -1,10 +1,6 @@
 [Officium]
 Ss. Vincentii et Anastasii Martyrum
 
-[Rule]
-vide C3;
-Gloria
-
 [Comment]
 # 22 I – S. S. Vicente e Anastácio, Mártires
 ! 3 classe
@@ -22,9 +18,6 @@ $Per Dominum
 
 [Graduale]
 @Commune/C3:Graduale
-
-[Evangelium]
-@Commune/C3:Evangelium
 
 [Offertorium]
 @Commune/C3:Offertorium
