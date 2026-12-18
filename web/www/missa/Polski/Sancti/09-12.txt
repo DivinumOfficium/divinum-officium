@@ -4,7 +4,8 @@ S. Nominis Beatae Mariae Virginis;;Duplex majus;;4;;ex C11
 [Rule]
 vide C11;
 Gloria
-Prefatio=Maria=święto
+Evangelium non appropriatum
+Prefatio=Maria=święto;
 
 [Comment]
 # 12 IX – Najświętszego Imienia Maryi
@@ -32,9 +33,6 @@ $Per Dominum
 Błogosławiona i godna czci jesteś, Panno Maryjo, któraś bez naruszenia dziewictwa stała się Matką Zbawiciela.
 V. Bogarodzico Dziewico, Ten, którego cały świat nie zdoła ogarnąć, zamknął się w Twoim łonie, stawszy się człowiekiem. Alleluja, alleluja.
 V. Po porodzeniu, Dziewico, pozostałaś nienaruszona; Bogarodzico, przyczyń się za nami. Alleluja. 
-
-[Evangelium]
-@Tempora/Adv3-3:Evangelium
 
 [Offertorium]
 @Commune/C10:Offertorium

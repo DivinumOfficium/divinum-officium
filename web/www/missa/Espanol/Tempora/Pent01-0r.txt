@@ -1,10 +1,8 @@
 [Officium]
 Domingo de la Santísima Trinidad
 
-[Rule]
-Gloria
-Credo
-Prefatio=Trinitate
+[Rank]
+;;Duplex I classis;;6.5
 
 [Introitus]
 !Tob 12:6
@@ -35,11 +33,6 @@ V. Bendito eres, Señor, en el firmamento del cielo, y digno de alabanza por sie
 !Dan 3:52
 Bendito eres, Señor, Dios de nuestros padres, y digno de alabanza por siempre. Aleluya.
 
-[Evangelium]
-Continuación + del Santo Evangelio según San Mateo
-!Mt 28:18-20
-En aquel tiempo dijo Jesús a sus discípulos: Me ha sido dado todo poder en el cielo y en la tierra. Id, pues, y haced discípulos a todas las naciones, bautizándolos en el nombre del Padre, del Hijo y del Espíritu Santo, enseñándoles a guardar todo lo que os he mandado; y he aquí que yo estoy con vosotros todos los días hasta la consumación del mundo.
-
 [Offertorium]
 !Tob 12:6
 Bendito sea Dios Padre, y el Hijo unigénito de Dios, y también el Espíritu Santo, porque ha mostrado con nosotros su misericordia.
@@ -65,6 +58,3 @@ $Per Dominum
 !Por el Domingo
 Colmados, Señor, como estamos de tan grandes dones, te rogamos que recibamos los dones de la salvación y no cesemos jamás de alabarte.
 $Per Dominum
-
-[Rank]
-;;Duplex I classis;;6.5

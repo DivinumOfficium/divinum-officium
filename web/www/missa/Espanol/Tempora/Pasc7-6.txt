@@ -1,31 +1,6 @@
 [Officium]
 Sábado de Témporas de Pentecostés
 
-[Rule]
-no Gloria
-(rubrica 1960 et missa brevior) LectioL1
-(rubrica 1960) celebranda aut forma longior aut forma brevior
-LectioL5
-Sequentia
-Credo
-Prefatio=Spiritu=hodierna die;
-Suffr=Ecclesiæ;Papa;;
-
-[Graduale](missa brevior)
-Aleluya.
-V. (De rodillas.) Ven, Espíritu Santo, llena el corazón de tus fieles, enciende en ellos la llama de tu amor.
-
-[GradualeL1](missa brevior)
-Aleluya.
-!Jn 6:64
-El Espíritu es el que da vida; la carne de nada aprovecha.
-_
-#Gloria
-v. Gloria a Dios en las alturas, y en la tierra paz a los hombres de buena voluntad. Te alabamos, te bendecimos, te adoramos, te glorificamos. Te damos gracias por tu gran gloria, Señor Dios, Rey celestial, Dios Padre omnipotente. Señor Hijo único, Jesucristo. Señor Dios, Cordero de Dios, Hijo del Padre. Tú que quitas los pecados del mundo, ten misericordia de nosotros. Tú que quitas los pecados del mundo, recibe nuestra súplica. Tú que estás sentado a la diestra del Padre, ten misericordia de nosotros. Porque solo tú eres Santo, solo tú Señor, solo tú Altísimo, Jesucristo, con el Espíritu Santo + en la gloria de Dios Padre. Amén.
-
-[Sequentia](missa longior)
-@Tempora/Pasc7-0::s/Allelúja.//
-
 [Introitus]
 !Rom 5:5.
 v. La caridad de Dios se ha derramado en nuestros corazones, aleluya, por su Espíritu, que habita dentro de nosotros, aleluya, aleluya.
@@ -44,6 +19,14 @@ $Deo gratias
 Aleluya.
 !Jn 6:64
 El Espíritu es el que da vida; la carne de nada aprovecha.
+
+[GradualeL1] (missa brevior)
+Aleluya.
+!Jn 6:64
+El Espíritu es el que da vida; la carne de nada aprovecha.
+_
+#Gloria
+v. Gloria a Dios en las alturas, y en la tierra paz a los hombres de buena voluntad. Te alabamos, te bendecimos, te adoramos, te glorificamos. Te damos gracias por tu gran gloria, Señor Dios, Rey celestial, Dios Padre omnipotente. Señor Hijo único, Jesucristo. Señor Dios, Cordero de Dios, Hijo del Padre. Tú que quitas los pecados del mundo, ten misericordia de nosotros. Tú que quitas los pecados del mundo, recibe nuestra súplica. Tú que estás sentado a la diestra del Padre, ten misericordia de nosotros. Porque solo tú eres Santo, solo tú Señor, solo tú Altísimo, Jesucristo, con el Espíritu Santo + en la gloria de Dios Padre. Amén.
 
 [OratioL1]
 Te pedimos, Señor, que nos abrase el Espíritu Santo con aquel fuego que nuestro Señor Jesucristo envió a la tierra, y en el que tanto ansió verla inflamada.
@@ -124,11 +107,18 @@ Hermanos: Justificados por la fe, tengamos paz con Dios, por nuestro Señor Jesu
 Alabad al Señor todas las naciones, y ensalzadle todos los pueblos.
 V. Porque se ha confirmado sobre nosotros su misericordia, y la fidelidad del Señor es eterna.
 
+[Graduale] (missa brevior)
+Aleluya.
+V. (De rodillas.) Ven, Espíritu Santo, llena el corazón de tus fieles, enciende en ellos la llama de tu amor.
+
 [Sequentia]
 @Tempora/Pasc7-0
 
+[Sequentia] (missa longior)
+@Tempora/Pasc7-0::s/Allelúja.//
+
 [Evangelium]
-Continuación + del santo Evangelio según San Lucas
+Continuación ++ del santo Evangelio según San Lucas
 !Lc 4:38-44
 En aquel tiempo: Salió Jesús de la sinagoga y entró en casa de Simón. Hallábase la suegra de Simón con una fuerte calentura; y le rogaron por ella. E inclinándose hacia ella, mandó a la fiebre, y la fiebre la dejó. Y levantándose luego, les servía. Al caer el sol, todos los que tenían enfermos con diversas enfermedades, se los traían. Y él, poniendo las manos sobre cada uno de ellos, los sanaba. Y de muchos salían los demonios gritando y diciendo: ¡Tú eres el Hijo de Dios! E increpándolos, no les dejaba hablar, porque sabían que él era el Cristo. Y partiendo luego que fue de día, se fue a un lugar desierto. Las gentes le anduvieron buscando, y lo encontraron; y hacían por detenerle, no queriendo que se apartase de ellos. Mas él les dijo: A otras ciudades es menester también que anuncie el reino de Dios, pues para esto he sido enviado. E iba predicando por las sinagogas de Galilea.
 

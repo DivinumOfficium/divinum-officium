@@ -7,7 +7,7 @@ In Commemoratione S. Pauli Apostoli
 ;;Duplex;;3;;vide C1
 
 [Rule]
-Evangelium non appropriatum
+Evangelium appropriatum
 ex C1;
 Gloria
 CredoDA
@@ -54,7 +54,7 @@ V. Per te omnes gentes cognovérunt grátiam Dei.
 V. Intercéde pro nobis ad Deum, qui te elégit.
 
 [Evangelium]
-@Sancti/06-11:Evangelium
+@Sancti/06-11
 
 [Offertorium]
 @Sancti/01-25

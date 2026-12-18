@@ -1,11 +1,6 @@
 [Officium]
 Dominica Sanctissimæ Trinitatis
 
-[Rule]
-Gloria
-Credo
-Prefatio=Trinitate
-
 [Introitus]
 @Tempora/Pent01-0
 
@@ -20,9 +15,6 @@ Prefatio=Trinitate
 @Tempora/Pent01-0
 
 [Graduale]
-@Tempora/Pent01-0
-
-[Evangelium]
 @Tempora/Pent01-0
 
 [Offertorium]

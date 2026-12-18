@@ -4,12 +4,6 @@ Día VI de la Octava de Navidad
 [Officium] (rubrica 196)
 Día VI de la Octava de Navidad
 
-[Rule]
-ex Sancti/12-25m3;
-Gloria
-Credo
-Prefatio=Nat
-
 [Introitus]
 @Sancti/12-25m3:Introitus
 
@@ -22,9 +16,6 @@ $Per eundem
 
 [Graduale]
 @Sancti/12-25m3:Graduale
-
-[Evangelium]
-@Sancti/12-25m2:Evangelium
 
 [Offertorium]
 !Ps 88:12, 15

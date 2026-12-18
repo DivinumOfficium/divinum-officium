@@ -1,11 +1,6 @@
 [Officium]
 Die III infra octavam Paschae
 
-[Rule]
-ex Pasc0-0;
-Credo
-Sequentia
-
 [Introitus]
 @Tempora/Pasc0-2
 
@@ -20,9 +15,6 @@ Sequentia
 
 [Sequentia]
 @Tempora/Pasc0-0
-
-[Evangelium]
-@Tempora/Pasc0-2
 
 [Offertorium]
 @Tempora/Pasc0-2

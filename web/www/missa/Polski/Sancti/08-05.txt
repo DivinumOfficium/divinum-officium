@@ -4,7 +4,7 @@ S. Mariae ad Nives;;Duplex majus;;4;;ex C11
 [Rule]
 ex C11;
 Gloria
-CredoDA
+Credo
 Prefatio=Maria=święto;
 
 [Comment]
@@ -26,9 +26,6 @@ Msza wspólna nr 2 Salve, sancta Parens
 
 [Graduale]
 @Commune/C10:Graduale
-
-[Evangelium]
-@Commune/C10:Evangelium
 
 [Offertorium]
 @Commune/C10:Offertorium

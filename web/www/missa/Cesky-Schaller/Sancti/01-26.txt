@@ -4,10 +4,6 @@ S. Polycarpi Episcopi et Martyris;;Duplex;;3;;vide C2
 [Rank1570]
 S. Polycarpi Episcopi et Martyris;;Simplex;;1.1;;vide C2
 
-[Rule]
-vide C2;
-Gloria
-
 [Comment]
 # 25 I – Św. Polikarpa, Biskupa i Męczennika
 ! 3 klasy
@@ -30,9 +26,6 @@ Nie dziwcie się, bracia, jeśli was świat nienawidzi. My wiemy, żeśmy przesz
 
 [Graduale]
 @Commune/C2b:Graduale
-
-[Evangelium]
-@Commune/C2a:Evangelium
 
 [Offertorium]
 @Commune/C2b:Offertorium
