@@ -1,4 +1,5 @@
 [Rule]
+ex C11;
 Gloria
 Credo
 Prefatio=Maria=święto;
@@ -29,9 +30,6 @@ Alleluja, alleluja
 !Pnp 6:3; 6:9
 V. Cała piękna jesteś i pełna wdzięku, córko syjońska! Piękna jak księżyc, wybrana jak słońce, trwogę budząca jak wojsko uszykowane do boju. Alleluja.
 V. Pobłogosławił Cię Pan Swoją mocą, bo przez Cię wniwecz obrócił naszych nieprzyjaciół. Alleluja.
-
-[Evangelium]
-@Sancti/08-22:Evangelium
 
 [Offertorium]
 @Sancti/09-15:Offertorium

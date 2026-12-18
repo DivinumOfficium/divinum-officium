@@ -1,11 +1,6 @@
 [Rank]
 Sanctissimi Nominis Jesu;;Duplex optional;;2;;
 
-[Rule]
-Gloria
-Credo
-Prefatio=Nat
-
 [Introitus]
 @Tempora/Nat2-0:Introitus
 
@@ -23,9 +18,6 @@ Prefatio=Nat
 
 [Tractus]
 @Tempora/Nat2-0:Tractus
-
-[Evangelium]
-@Tempora/Nat2-0:Evangelium
 
 [Offertorium]
 @Tempora/Nat2-0:Offertorium

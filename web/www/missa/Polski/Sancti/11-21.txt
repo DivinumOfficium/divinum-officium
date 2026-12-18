@@ -4,7 +4,8 @@ In Presentatione Beatae Mariae Virginis;;Duplex majus;;4;;ex C11
 [Rule]
 ex C11;
 Gloria
-Credo
+Evangelium non appropriatum
+CredoDA
 Prefatio=Maria=Ofiarowanie;
 
 [Comment]
@@ -28,9 +29,6 @@ $Per Dominum ejusdem
 
 [Tractus]
 @Commune/C10:Tractus
-
-[Evangelium]
-@Commune/C10:Evangelium
 
 [Offertorium]
 @Commune/C10:Offertorium
