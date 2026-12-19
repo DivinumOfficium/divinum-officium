@@ -1,23 +1,6 @@
 [Officium]
 Feria Quinta in Cœna Domini
 
-[Rank]
-;;Feria privilegiata Duplex I classis;;7
-
-[Rule]
-Gloria
-Prefatio=Quad5
-Communicantes
-Post Missam
-Maundi
-Ter miserere
-no Pax
-no Qui dixisti
-Benedicamus Domino
-no Benedictio
-no Ultima Evangelium
-celebranda aut de missa chrismatis aut missa in coena Domini
-
 [Post Missam]
 !!Pange Lingua
 ! Missa expleta, statim proceditur ad solemnem translationem et repositionem  Sacramenti, quod ad Communionem sequenti die faciendam in pyxide asservatur.
@@ -125,6 +108,23 @@ _
 ! Mox in choro dicitur Completorium, candelis exstinctis et absque cantu.
 _
 ! Ad locum autem repositionis sanctissimæ Eucharistiæ fit publica adoratio, inde ab expleta Missa in Cena Domini instituenda et protrahenda saltem usque ad mediam noctem.
+
+[Rank]
+;;Feria privilegiata Duplex I classis;;7
+
+[Rule]
+Gloria
+Prefatio=Quad5
+Communicantes
+Post Missam
+Maundi
+Ter miserere
+no Pax
+no Qui dixisti
+Benedicamus Domino
+no Benedictio
+no Ultima Evangelium
+celebranda aut de missa chrismatis aut missa in coena Domini
 
 [Introitus]
 @Tempora/Quad6-4

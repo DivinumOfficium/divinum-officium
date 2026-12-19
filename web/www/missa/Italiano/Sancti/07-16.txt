@@ -4,12 +4,6 @@ In Commemoratione Beatae Mariae Virginis de Monte Carmelo.;;Duplex majus;;4;;ex 
 [Rank1960]
 In Commemoratione Beatae Mariae Virgine de Monte Carmelo.;;Simplex;;1.1;;vide C11
 
-[Rule]
-ex C11;
-Gloria
-CredoDA
-Prefatio=Maria=Commemorazione;
-
 [Introitus]
 !Sedulius.
 v. Rallegriamoci tutti nel Signore, celebrando questo giorno di festa in onore della beata Vergine Maria! Della sua festa gioiscono gli angeli, e insieme lodano il Figlio di Dio.
@@ -32,11 +26,6 @@ Tu sei benedetta e venerabile, o Vergine Maria, che senza offesa del pudore sei 
 V. O Vergine Madre di Dio, nel tuo seno, fattosi uomo, si rinchiuse Colui che l'universo non può contenere. 
 Alleluia, alleluia.
 V. Per te, o Madre di Dio, ci fu ridata la vita perduta; tu che ricevesti prole dal cielo e generasti al mondo il Salvatore. Alleluia.
-
-[Evangelium]
-Seguito ++ del Santo Vangelo secondo Luca.
-!Luc 11:27-28
-In quel tempo, mentre Gesù parlava alla folla, avvenne che una donna, tra la folla, alzò la voce e disse: «Beato il seno che ti ha portato e il petto che ti ha nutrito». Ma egli disse: «Beati, piuttosto, coloro che ascoltano la parola di Dio, e la custodiscono».
 
 [Offertorium]
 !Jer 18:20

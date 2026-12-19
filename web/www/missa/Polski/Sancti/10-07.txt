@@ -1,6 +1,13 @@
 [Rank1960]
 Festum Beatae Mariae Virginis a Rosario;;Duplex 2 classis;;5;;ex C11
 
+[Rule]
+ex C11;
+Gloria
+Evangelium non appropriatum
+Credo
+Prefatio=Maria=święto;
+
 [Comment]
 # 07 X – N. M. P. Różańcowej
 ! 2 klasy
@@ -28,9 +35,6 @@ Pan posiadł mnie na początku dróg swoich, zanim cokolwiek od początku uczyni
 W obronie wiary i sprawiedliwości niech cudów dokona Twoja prawica.
 V. Posłuchaj, córko, spójrz i nakłoń twego ucha, bo Król pragnie twej piękności. Alleluja, alleluja.
 V. Uroczystość chwalebnej Panny Maryi, z rodu Abrahama, pochodzącej z pokolenie Judy, ze sławnego domu Dawida. Alleluja.
-
-[Evangelium]
-@Sancti/03-25:Evangelium
 
 [Offertorium]
 !Syr 24:25; Syr 39:17

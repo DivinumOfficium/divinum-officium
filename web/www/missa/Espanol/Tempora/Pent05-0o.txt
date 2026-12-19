@@ -1,6 +1,9 @@
 [Officium]
 Domingo V después de Pentecostés
 
+[Rank]
+;;Semiduplex;;5
+
 [Introitus]
 !Ps 26:7, 9
 v. Escucha, Señor, la voz de mi clamor; sé mi ayudador; no me abandones ni me desprecies, oh Dios, Salvador mío.
@@ -25,11 +28,6 @@ V. Señor, Dios de los ejércitos, escucha las oraciones de tus siervos. Aleluya
 !Ps 20:1
 V. Señor, en tu fortaleza se alegra el rey; en tu victoria, ¡cuánto se regocija! Aleluya.
 
-[Evangelium]
-Continuación + del Santo Evangelio según San Mateo
-!Mt 5:20-24
-En aquel tiempo dijo Jesús a sus discípulos: Si vuestra justicia no fuere mayor que la de los escribas y fariseos, no entraréis en el reino de los cielos. Oísteis que fue dicho a los antiguos: No matarás; y quien matare será reo de juicio. Mas yo os digo que todo el que se airare contra su hermano será reo de juicio; y quien dijere a su hermano: Racá, será reo ante el sanedrín; y quien dijere: Insensato, será reo del fuego del infierno. Por tanto, si al presentar tu ofrenda ante el altar te acordares allí de que tu hermano tiene algo contra ti, deja tu ofrenda delante del altar, y ve primero a reconciliarte con tu hermano; y entonces vuelve a presentar tu ofrenda.
-
 [Offertorium]
 !Ps 15:7-8
 Bendigo al Señor, que me aconseja; pongo a Dios siempre ante mí; teniéndolo a mi diestra no seré conmovido.
@@ -45,12 +43,3 @@ Una cosa pido al Señor; esta busco: habitar en la casa del Señor todos los dí
 [Postcommunio]
 Concédenos, te rogamos, Señor, que quienes has colmado con el don celestial seamos limpiados de nuestros pecados ocultos y librados de las asechanzas de nuestros enemigos.
 $Per Dominum
-
-[Rank]
-;;Semiduplex;;5
-
-[Rule]
-Gloria
-Credo
-Prefatio=Trinitate
-Suffr=Sanctorum;Maria3,Ecclesiæ,Papa;;

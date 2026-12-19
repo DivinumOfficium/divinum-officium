@@ -1,11 +1,6 @@
 [Rank]
 In Dedicatione Basilicarum Ss. Apostolorum Petri et Pauli;;Duplex maius;;4;;ex C8
 
-[Rule]
-ex C8;
-Gloria
-CredoDA
-
 [Comment]
 # 18 XI – Dedicação da Basílica dos S. S. Pedro e Paulo
 ! 3 classe
@@ -22,9 +17,6 @@ CredoDA
 
 [Graduale]
 @Commune/C8:Graduale
-
-[Evangelium]
-@Commune/C8:Evangelium
 
 [Offertorium]
 @Commune/C8:Offertorium

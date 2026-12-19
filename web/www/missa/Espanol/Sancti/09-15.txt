@@ -1,13 +1,6 @@
 [Rank]
 Los Siete Dolores de la Sma. Virgen María
 
-[Rule]
-ex C11;
-Gloria
-Sequentia
-Credo
-Prefatio=Maria=Transfixióne;
-
 [Introitus]
 @Tempora/Quad5-5:Introitus
 
@@ -111,9 +104,6 @@ Cuando este cuerpo muera,
 haz que al alma se le dé
 la gloria del Paraíso.
 Amén. Aleluya.
-
-[Evangelium]
-@Tempora/Quad5-5:Evangelium
 
 [Offertorium]
 @Tempora/Quad5-5

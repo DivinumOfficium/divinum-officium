@@ -1,17 +1,6 @@
 [Officium]
 Feria Quinta in Cœna Domini
 
-[Rank]
-;;Feria privilegiata Duplex I classis;;7
-
-[Rule]
-Gloria
-Credo
-Prefatio=Quad5
-Communicantes
-Post Missam
-no Pax
-
 [Post Missam]
 !!Pange Lingua
 ! Hodie paretur locus aptus in aliqua Capella Ecclesiæ, vel Altari: et decenter, quoad fieri potest: ornetur cum velis et luminibus: ubi Calix cum Hostia, ut supra reservata, reponatur. Finita autem Missa, accenduntur intorticia, et fit Processio more solito, alio tamen Subdiacono parato Crucem ferente. Celebrans indutus Pluviali albo, stans ante Altare, imponit incensum in duobus thuribulis absque benedictione: deinde in medio genuflexus, cum altero incensat ter Sacramentum: et accepto Calice cum Sacramento de manu Diaconi stantis, et cooperto extremitatibus Veli, quo ejus humeri teguntur, procedit médius inter eúndem Diaconum a dextris et Subdiaconum a sinistris sub baldachino, duobus Acolythis Sacramentum continue incensantibus, usque ad locum præparatum, ubi pro crastino servandum est. Interea dum fit Processio, cantatur Hymnus Pange, lingua, gloriosi Corporis mystérium.
@@ -205,6 +194,17 @@ R. Et cum spíritu tuo.
 v. Orémus.
 Adésto, Dómine, quǽsumus, offício servitútis nostræ: et quia tu discípulis tuis pedes laváre dignátus es, ne despícias ópera mánuum tuárum, quæ nobis retinénda mandásti: ut, sicut hic nobis, et a nobis exterióra abluúntur inquinaménta; sic a te ómnium nostrum interióra lavéntur peccáta. Quod ipse præstáre dignéris, qui vivis et regnas Deus: per ómnia sǽcula sæculórum.
 R. Amen.
+
+[Rank]
+;;Feria privilegiata Duplex I classis;;7
+
+[Rule]
+Gloria
+Credo
+Prefatio=Quad5
+Communicantes
+Post Missam
+no Pax
 
 [Introitus]
 !Gal 6:14.
