@@ -364,9 +364,29 @@ sub oratio {
       last if $ctotalnum > 2;
       @sf1 = split(',', $sf);
       my $i = ($dayofweek % @sf1);
-      my $adlibitum = $suffr{'ad libitum'};
-      $adlibitum =~ s/\s*$//;
-      $suffr{"$type $sf1[$i]"} =~ s/(\!.*)$/$1 ($adlibitum)/m if @sf1 == 3;
+
+      if (@sf1 == 3) {
+
+        # Either Maria3, Papa, Ecclesia is displayed
+        # but the rubrics say (vel ad libitum)
+        my $adlibitum = $suffr{'ad libitum'};
+        $adlibitum =~ s/\s*$//;
+        $suffr{"$type $sf1[$i]"} =~ s/(\!.*)$/$1 ($adlibitum)/m;
+      } elsif (@sf1 == 2) {
+        my $i2 = ($i + 1) % 2;
+        my $alternative = $suffr{"$type $sf1[$i2]"};
+        my @alternative = split("\n", $alternative);
+
+        # Either Papa or Ecclesia is displayed
+        # but the alternative is also given in smaller script
+        if ($alternative[0] =~ /\!(.*?)\s*$/s) {
+          $alternative = $1;
+          my $vel = $suffr{'ad libitum'};
+          $vel =~ s/^(.*?)\s.*$/$1/s;
+          $suffr{"$type $sf1[$i]"} .= "\n\!x!!$vel $alternative";
+          $suffr{"$type $sf1[$i]"} .= "\n\!x!" . @alternative[1];
+        }
+      }
       $retvalue .= "_\n" . delconclusio($suffr{"$type $sf1[$i]"});
     }
   }
