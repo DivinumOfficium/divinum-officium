@@ -1,1 +1,19 @@
 @Sancti/03-10
+
+[Rule] (rubrica 1617)
+vide C3;
+12 lectiones;
+In 3 Nocturno lectiones ex Commune in 2 loco
+
+[Lectio5]
+@Sancti/03-10:Lectio4
+
+[Lectio6]
+@Sancti/03-10:Lectio5: s/Verum.*//
+
+[Lectio7]
+@Sancti/03-10:Lectio5: s/.*(Verum)/$1/ s/$/~/
+@Sancti/03-10:Lectio6: s/Cum vero.*//
+
+[Lectio8]
+@Sancti/03-10:Lectio6: s/.*(Cum vero)/$1/

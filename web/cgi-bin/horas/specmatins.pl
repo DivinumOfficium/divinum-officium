@@ -1088,7 +1088,7 @@ sub lectio : ScriptFunc {
   # Issue 5027 No. 5: Acknowledgement of this contraction for Tridentine version (trial)
   if ( $version !~ /1960|Cist/i
     && $num == 8
-    && ($rule =~ /Contract8/i || $version =~ /Trident/i)
+    && ($rule =~ /Contract8/i || $version =~ /^Trident/i)
     && !exists($winner{Responsory9})
     && (exists($winner{Lectio93}) || $homilyflag || ($version !~ /Monastic/i && tempora_lesson_last($homilyflag, 7))))
   {
