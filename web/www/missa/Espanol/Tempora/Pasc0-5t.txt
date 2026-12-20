@@ -1,12 +1,6 @@
 [Officium]
 Viernes de Pascua
 
-[Rule]
-ex Pasc0-0;
-Credo
-Sequentia
-Suffr=Ecclesiæ,Papa;;
-
 [Introitus]
 @Tempora/Pasc0-5:Introitus
 
@@ -31,7 +25,7 @@ Decid a las naciones que reina el Señor desde el madero.
 @Tempora/Pasc0-0:Sequentia
 
 [Evangelium]
-Continuación + del Santo Evangelio según San Mateo
+Continuación ++ del Santo Evangelio según San Mateo
 !Matt 28:16-20
 En aquel tiempo: Los once discípulos partieron para Galilea, al monte que Jesús les había señalado. Y allí, al verle, le adoraron, aun los que en un principio dudaron. Entonces acercóse Jesús y les habló, diciendo: Se me ha dado toda potestad en el cielo y en la tierra; id, pues, y enseñad a todas las naciones, bautizándolas en el nombre del Padre, y del Hijo, y del Espíritu Santo, enseñándoles a observar todo cuanto os he mandado. Y sabed que yo estaré con vosotros hasta la consumación de los siglos.
 

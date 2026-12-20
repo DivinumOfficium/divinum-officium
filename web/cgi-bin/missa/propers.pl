@@ -364,9 +364,29 @@ sub oratio {
       last if $ctotalnum > 2;
       @sf1 = split(',', $sf);
       my $i = ($dayofweek % @sf1);
-      my $adlibitum = $suffr{'ad libitum'};
-      $adlibitum =~ s/\s*$//;
-      $suffr{"$type $sf1[$i]"} =~ s/(\!.*)$/$1 ($adlibitum)/m if @sf1 == 3;
+
+      if (@sf1 == 3) {
+
+        # Either Maria3, Papa, Ecclesia is displayed
+        # but the rubrics say (vel ad libitum)
+        my $adlibitum = $suffr{'ad libitum'};
+        $adlibitum =~ s/\s*$//;
+        $suffr{"$type $sf1[$i]"} =~ s/(\!.*)$/$1 ($adlibitum)/m;
+      } elsif (@sf1 == 2) {
+        my $i2 = ($i + 1) % 2;
+        my $alternative = $suffr{"$type $sf1[$i2]"};
+        my @alternative = split("\n", $alternative);
+
+        # Either Papa or Ecclesia is displayed
+        # but the alternative is also given in smaller script
+        if ($alternative[0] =~ /\!(.*?)\s*$/s) {
+          $alternative = $1;
+          my $vel = $suffr{'ad libitum'};
+          $vel =~ s/^(.*?)\s.*$/$1/s;
+          $suffr{"$type $sf1[$i]"} .= "\n\!x!!$vel $alternative";
+          $suffr{"$type $sf1[$i]"} .= "\n\!x!" . @alternative[1];
+        }
+      }
       $retvalue .= "_\n" . delconclusio($suffr{"$type $sf1[$i]"});
     }
   }
@@ -1285,23 +1305,45 @@ sub Ultimaev : ScriptFunc {
   return '' if ($absolutio);
   my (%com, %comlat);
 
-  foreach my $commemo (@commemoentries) {
-    if (!(-e "$datafolder/$lang/$commemo") && $commemo !~ /txt$/i) { $commemo =~ s/$/\.txt/; }
-    %comlat = %{officestring('Latin', $commemo)};
-    %com = $lang eq 'Latin' ? %comlat : %{officestring($lang, $commemo)};
-    if (exists($com{Evangelium}) && $comlat{Rule} !~ /Evangelium non appropriatum/i) { last; }
+  unless ($version =~ /1955|196/) {
+
+    # Last Gospel is taken from the first commemorated office which provides one
+    foreach my $commemo (@commemoentries) {
+      if (!(-e "$datafolder/$lang/$commemo") && $commemo !~ /txt$/i) { $commemo =~ s/$/\.txt/; }
+
+      # We must not get the fully resolved hash file to be able to capture Evangelium inheritance from
+      # Commune or other Offices. Wholefile includes are necessary to capture office variants properly.
+      %comlat = %{officestring('Latin', $commemo, 0, 'resolve@' => RESOLVE_WHOLEFILE)};
+      %com = %{officestring($lang, $commemo)};
+
+      last
+        if (exists($comlat{Evangelium})
+          && $comlat{Rule} !~ /Evangelium appropriatum/i)
+        && ( $comlat{Evangelium} !~ /\@/
+          || $comlat{Rule} =~ /Evangelium non appropriatum/i
+          || $comlat{Rank} =~ /post Cin|Quadragesim|Passio|Quattuor|Vigil|Dominica|Feria S.*Rogatio/i)
+        && ($version !~ /Trident/i || $comlat{Rank} =~ /Dominica|Feria|Sabbato|Vigil/);
+    }
   }
 
   # Before Divino Afflatu, only Sundays, Ferias with proper Gospel and Vigil were commemorated
+  # For DA also those "strictly proper" which is either by being unique or by legal fiction
+  # If Evangelium exists in the file, it is seen as strictly proper unless Rule says "Ev. appropriatum"
+  # If Evangelium is a link to another office, it only seen as strictly proper if Rule says "Ev. non appr."
   # No more proper Last Gospel after 1955, except for the 3rd Mass of Christmas
   if (
        $version =~ /196/
     || ($version =~ /1955/ && $winner !~ /12-25/)
     || (
       !exists($win{'Ultima Evangelium'})
-      && ( !exists($com{Evangelium})
-        || $com{Rule} =~ /Evangelium non appropriatum/
-        || ($version =~ /Trident/i && $comlat{Rank} !~ /Dominica|Feria|Vigil/))
+      && (
+           !exists($comlat{Evangelium})
+        || $comlat{Rule} =~ /Evangelium appropriatum/i
+        || ( $comlat{Evangelium} =~ /\@/
+          && $comlat{Rule} !~ /Evangelium non appropriatum/i
+          && $comlat{Rank} !~ /post Cin|Quadragesim|Passio|Quattuor|Vigil|Dominica/i)
+        || ($version =~ /Trident/i && $comlat{Rank} !~ /Dominica|Feria|Vigil/)
+      )
     )
   ) {
 

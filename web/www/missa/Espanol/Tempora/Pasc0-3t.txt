@@ -1,12 +1,6 @@
 [Officium]
 Miércoles de Pascua
 
-[Rule]
-ex Pasc0-0;
-Credo
-Sequentia
-Suffr=Ecclesiæ,Papa;;
-
 [Introitus]
 @Tempora/Pasc0-3:Introitus
 
@@ -29,11 +23,6 @@ V. Resucitó verdaderamente el Señor, y se apareció a Pedro.
 
 [Sequentia]
 @Tempora/Pasc0-0:Sequentia
-
-[Evangelium]
-Continuación + del Santo Evangelio según San Juan
-!Joannes 21:1-14
-En aquel tiempo: Se apareció Jesús de nuevo a los discípulos a la orilla del mar de Tiberíades; y fue de esta manera: Hallábanse juntos Simón Pedro, y Tomás, llamado el Dídimo, y Natanael, el cual era de Caná de Galilea, y los hijos de Zebedeo, más otros dos de sus discípulos. Díceles Simón Pedro: Voy a pescar. Respóndenle ellos: Vamos también contigo. Fueron, pues, y entraron en la barca; y aquella noche nada cogieron. Venida la mañana, se apareció Jesús en la ribera; pero los discípulos no conocieron que fuese Él. Díjoles Jesús: Muchachos, ¿tenéis algo que comer? Respondiéronle: No. Díceles Él: Echad la red a la derecha de la barca, y encontraréis. Echáronla, pues, y ya no podían arrastrarla por los muchos peces que sacaba. Entonces el discípulo aquél que Jesús amaba, dijo a Pedro: ¡Es el Señor! Simón Pedro apenas oyó: Es el Señor, vistióse la túnica (pues estaba desnudo), y lanzóse al mar. Los demás discípulos vinieron en la barca, tirando de la red llena de peces (pues no estaban lejos de tierra, sino como unos doscientos codos). Al saltar a tierra vieron ascuas encendidas y un pez puesto encima, y pan. Díjoles Jesús: Dadme de los peces que acabáis de coger. Subió Simón Pedro y sacó a tierra la red llena de ciento cincuenta y tres peces grandes. Y siendo tantos, no se rasgó la red. Díceles Jesús: Venid, comed. Y ningún discípulo osaba preguntarle: ¿Quién eres tú?, sabiendo que era el Señor. Acercóse, pues, Jesús, tomó el pan, se lo dio y lo mismo hizo del pez. Esta fue la tercera vez que Jesús se apareció a sus discípulos, después que resucitó de entre los muertos.
 
 [Offertorium]
 !Ps 77:23-25

@@ -1,11 +1,6 @@
 [Officium]
 Dominica Sanctissimae Trinitatis
 
-[Rule]
-Gloria
-Credo
-Prefatio=Trinitate
-
 [Introitus]
 @Tempora/Pent01-0r:Introitus
 
@@ -19,7 +14,9 @@ Prefatio=Trinitate
 @Tempora/Pent01-0r:Graduale
 
 [Evangelium]
-@Tempora/Pent01-0r:Evangelium
+Continuação ++ do santo Evangelho segundo S. Mateus.
+!Mt 28:18-20
+Naquele tempo, disse Jesus aos discípulos: «Todo o poder me foi dado no céu e na terra. Ide, pois; ensinai todos os povos, baptizando-os em nome do Pai, e do Filho, e do Espírito Santo. Ensinai-os a observar tudo o que vos mandei. E sabei que estou convosco todos os dias até à consumação dos séculos».
 
 [Offertorium]
 @Tempora/Pent01-0r:Offertorium

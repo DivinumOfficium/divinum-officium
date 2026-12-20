@@ -1,13 +1,6 @@
 [Officium]
 Dominica II. Post Pentecosten
 
-[Rule]
-ex Tempora/Pent01-4
-Gloria
-Credo
-Prefatio=Nat
-Prefatio1960=Trinitate
-
 [Introitus]
 @Tempora/Pent02-0r:Introitus
 
@@ -21,7 +14,11 @@ Prefatio1960=Trinitate
 @Tempora/Pent02-0r:Graduale
 
 [Evangelium]
-@Tempora/Pent02-0r:Evangelium
+Ciąg dalszy ++ Ewangelii świętej według Łukasza.
+!Łk 14:16-24
+Onego czasu: Powiedział Jezus faryzeuszom tę przypowieść: «Człowiek pewien zgotował wieczerzę wielką i wezwał wielu. I posłał sługę swego w godzinę wieczerzy, aby powiedział zaproszonym, żeby przyszli, bo już wszystko gotowe. I poczęli się wszyscy społem wymawiać. Pierwszy rzekł mu: Kupiłem wieś i koniecznie muszę pójść, a obejrzeć ją; proszę cię, miej mnie za wymówionego. A drugi rzekł: Kupiłem pięć par wołów i idę ich próbować; proszę cię, miej mnie za wymówionego. A inny powiedział: Żonę pojąłem, a przeto nie mogę przyjść.
+I wróciwszy ów sługa oznajmił to panu swemu. Wtedy rozgniewany gospodarz rzekł do sługi swego: Wynijdź rychło na ulice i na drogi miejskie, a ubogich i ułomnych, i chromych, i ślepych wprowadź tu.
+I rzekł sługa: Panie, stało się, jak rozkazałeś, a jeszcze jest miejsce. I rzekł Pan do sługi: Wynijdź na drogi i opłotki, a przymuszaj do wejścia, aby dom mój był zapełniony. A powiadam wam, że żaden z owych mężów, którzy byli zaproszeni, nie zakosztuje wieczerzy mojej».
 
 [Offertorium]
 @Tempora/Pent02-0r:Offertorium

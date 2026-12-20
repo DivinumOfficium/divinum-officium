@@ -6,27 +6,6 @@ En la Octava de San Juan Apóstol y Evangelista
 (sed rubrica tridentina)
 ;;Duplex;;3.1;;ex Sancti/12-27
 
-[Rule]
-vide Sancti/12-27;
-Feria Te Deum
-Comkey=70
-9 lectiones
-no secunda Vespera
-Lectio1 TempNat
-Gloria
-Prefatio=Apostolis
-Suffragium=Maria2;Papa,Ecclesiæ;;
-
-[Rule] (rubrica tridentina)
-ex Sancti/12-27;
-9 lectiones
-Psalmi Dominica
-Antiphonas Horas
-Feria Te Deum
-Gloria
-Prefatio=Apostolis
-Credo
-
 [Commemoratio Oratio] (rubrica tridentina)
 !Por los Santos Inocentes
 @Sancti/12-28:Oratio
