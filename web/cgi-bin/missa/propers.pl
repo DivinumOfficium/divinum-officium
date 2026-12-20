@@ -1078,7 +1078,7 @@ sub graduale : ScriptFunc {
 sub evangelium : ScriptFunc {
   my $lang = shift;
   my $t = getitem('Evangelium', $lang);
-  $t =~ s/\s*¶//;
+  $t =~ s/\s*¶//s;    # remove any stray ¶ marks
   our ($rule, $version);
 
   if ($t && $t !~ /^\s*$/) {
@@ -1368,6 +1368,7 @@ sub Ultimaev : ScriptFunc {
   }
 
   if ($t && $t !~ /^\s*$/) {
+    $t =~ s/\s*¶//s;    # remove any stray ¶ marks
     $t =~ s/\((.*?)\)/setfont($smallfont, $1)/eg;
     $t =~ s/\n/\n\$Gloria tibi\n/;
     $t = "$t\$Deo gratias";
