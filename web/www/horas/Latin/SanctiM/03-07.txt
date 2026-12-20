@@ -1,4 +1,23 @@
 @Sancti/03-07
 
+[Rule] (rubrica 1617)
+vide C5a;
+12 lectiones
+In 1 Nocturno lectiones ex Commune 1 loco
+
 [Rule] (rubrica 1963)
 scriptura1960
+
+[Lectio5]
+@Sancti/03-07:Lectio4
+
+[Lectio6]
+@Sancti/03-07:Lectio5_: s/Neapoli.*//
+
+[Lectio7]
+@Sancti/03-07:Lectio5_: s/.*(Neapoli.*?teípsum.)/$1 ~/
+@Sancti/03-07:Lectio6: s/Ab Urbano.*//
+
+[Lectio8]
+@Sancti/03-07:Lectio6: s/.*(Ab Urbano)/$1/
+
