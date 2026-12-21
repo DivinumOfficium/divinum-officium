@@ -1,0 +1,9 @@
+[Lectio10]
+@Sancti/04-11:Lectio8:s/And therefore.*//
+
+[Lectio11]
+@Sancti/04-11:Lectio8:s/.*And therefore/And therefore/s s/$/~/
+@Sancti/04-11:Lectio9:s/My disciples.*//s
+
+[Lectio12]
+@Sancti/04-11:Lectio9:s/.*My disciples/My disciples/s

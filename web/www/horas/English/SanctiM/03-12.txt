@@ -40,16 +40,16 @@ Amen.
 [Lectio8]
 @Sancti/03-12:Lectio6:s/.*He would/Quátuor/s
 
-[Lectio9]
-@Sancti/03-12:Lectio7:s/But the.*//s
+[Lectio9] (rubrica 196)
+@Sancti/04-11:Lectio7:s/But the.*//s
 
-[Lectio10]
-@Sancti/03-12:Lectio7:s/.*But the/But the/s s/$/~/
-@Sancti/03-12:Lectio8:s/And therefore.*//
+[Lectio10] (rubrica 196)
+@Sancti/04-11:Lectio7:s/.*But the/But the/s s/$/~/
+@Sancti/04-11:Lectio8:s/And therefore.*//
 
-[Lectio11]
-@Sancti/03-12:Lectio8:s/.*And therefore/And therefore/s s/$/~/
-@Sancti/03-12:Lectio9:s/My disciples.*//s
+[Lectio11] (rubrica 196)
+@Sancti/04-11:Lectio8:s/.*And therefore/And therefore/s s/$/~/
+@Sancti/04-11:Lectio9:s/My disciples.*//s
 
-[Lectio12]
-@Sancti/03-12:Lectio9:s/.*My disciples/My disciples/s
+[Lectio12] (rubrica 196)
+@Sancti/04-11:Lectio9:s/.*My disciples/My disciples/s

@@ -40,18 +40,18 @@ Amen.
 [Lectio8]
 @Sancti/03-12:Lectio6:s/.*Czterem/Czterem/s
 
-[Lectio9]
+[Lectio9] (rubrica 196)
 @Commune/C4:Lectio7 in 2 loco:s/Jest.*//s
 
-[Lectio10]
+[Lectio10] (rubrica 196)
 @Commune/C4:Lectio7 in 2 loco:s/.*Jest/Jest/s s/$/~/
 @Commune/C4:Lectio8 in 2 loco:s/Z tych.*//
 
-[Lectio11]
+[Lectio11] (rubrica 196)
 @Commune/C4:Lectio8 in 2 loco:s/.*Z tych/Z tych/s s/$/~/
 @Commune/C4:Lectio9 in 2 loco:s/Korona.*//s
 
-[Lectio12]
+[Lectio12] (rubrica 196)
 @Commune/C4:Lectio9 in 2 loco:s/.*Korona/Korona/s
 
 [Ant Laudes]

@@ -1,0 +1,12 @@
+[Lectio9]
+@Commune/C4:Lectio7 in 2 loco
+
+[Lectio10]
+@Commune/C4:Lectio8 in 2 loco:s/Z tych.*//
+
+[Lectio11]
+@Commune/C4:Lectio8 in 2 loco:s/.*Z tych/Z tych/s s/$/~/
+@Commune/C4:Lectio9 in 2 loco:s/Korona.*//s
+
+[Lectio12]
+@Commune/C4:Lectio9 in 2 loco:s/.*Korona/Korona/s

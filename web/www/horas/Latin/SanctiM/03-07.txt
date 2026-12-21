@@ -12,10 +12,10 @@ scriptura1960
 @Sancti/03-07:Lectio4
 
 [Lectio6]
-@Sancti/03-07:Lectio5_: s/Neapoli.*//
+@Sancti/03-07:Lectio5_: s/Neapoli .*//
 
 [Lectio7]
-@Sancti/03-07:Lectio5_: s/.*(Neapoli.*?teípsum.)/$1 ~/
+@Sancti/03-07:Lectio5_: s/.*(Neapoli .*?teípsum.).*/$1 ~/
 @Sancti/03-07:Lectio6: s/Ab Urbano.*//
 
 [Lectio8]
