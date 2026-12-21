@@ -2,7 +2,7 @@
 Petit Office de la Bienheureuse Vierge Marie
 
 [Oratio 2]
-Ô Dieu qui avez voulu que votre Verbe prît chair du sein de la Bienheureuse Vierge Marie, accordez-nous, nous vous en supplions, que nous soyons aidés par l’intercession de celle que nous croyons être vraiment la Mère de Dieu. 
+Ô Dieu qui avez voulu que votre Verbe prît chair, à l’annonce de l’Ange, dans le sein de la Bienheureuse Vierge Marie, accordez-nous, nous vous en supplions, que nous soyons aidés par l’intercession de celle que nous croyons être vraiment la Mère de Dieu. 
 $Per eumdem
 
 [Ant Laudes]
@@ -64,3 +64,55 @@ $Deo gratias
 _
 V. Priez pour nous, sainte Mère de Dieu.
 R. Afin que nous soyons rendus dignes des promesses du Christ.
+
+[Ant Completorium]
+@:Ant Completorium_
+(sed tempore paschali)
+@Commune/C10:Ant 1_Pasch:s/^/Ant. /
+
+[Ant Completorium_]
+Ant. Sous votre protection * nous nous réfugions, sainte Mère de Dieu ; ne méprisez pas nos supplications dans nos besoins, mais délivrez-nous de tous les dangers, ô Vierge glorieuse et bénie.
+
+[Hymnus Completorium_C]
+v. La Mère a enfanté
+Celui qu’annonça Gabriel,
+Celui que Jean, porté dans le sein maternel,
+Avait reconnu dans sa retraite.
+
+[Hymnus minor]
+@:Hymnus minor_
+(sed rubrica 1570 aut rubrica monastica aut rubrica praedicatorum)
+@:HymnusM minor
+
+[Hymnus minor_]
+
+#Hymne
+v. Souvenez-vous, Créateur du monde,
+Que vous avez un jour,
+En naissant d’une Vierge toute pure,
+Pris un corps semblable au nôtre.
+_
+r. Marie, Mère de la grâce,
+Douce Mère de la clémence,
+Protégez-nous contre l’ennemi,
+Et recevez-nous à l’heure de la mort.
+_
+@Psalterium/Doxologies:Nat: s/^/r. /
+
+[Oratio Completorium]
+v. Que la glorieuse intercession de la bienheureuse et glorieuse Marie toujours Vierge, nous Vous en prions, Seigneur, nous protège et nous conduise à la vie éternelle.
+$Per Dominum
+
+[Versum 1]
+@Commune/C11:Versum 2
+(sed rubrica cisterciensis)
+@:Versum 2
+
+[Versum 2]
+@Commune/C10
+(sed rubrica cisterciensis)
+@CommuneM/C10:MM Capitulum:s/.*(V\.)/$1/s
+
+[Versum 3]
+@:Versum 1
+
