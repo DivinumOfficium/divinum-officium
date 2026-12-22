@@ -9,10 +9,13 @@ Divinum auxilium
 @Commune/C8::s/112/147/
 
 [AntMatutinumM]
-Introíbo * in domum tuam, Dómine, † et adorábo ad templum sanctum tuum.;;5
-Dóminus * in templo sancto suo, † Dóminus in cælo sedes ejus.;;10
-Adoráte * Dóminum in aula sancta ejus.;;28
-Beáti, * qui hábitant in domo tua, Dómine; † in sǽcula sæculórum laudábunt te.;;83
+Introíbo * in domum tuam, Dómine, † et adorábo ad templum sanctum tuum.
+Dóminus * in templo sancto suo, † Dóminus in cælo sedes ejus.
+Adoráte * Dóminum in aula sancta ejus.
+Beáti, * qui hábitant in domo tua, Dómine; † in sǽcula sæculórum laudábunt te.
+
+[Psalmi Matutinum]
+5 10 23 28 45 47 83 86 87 90 95 98 260;261;262
 
 [Ant Matutinum]
 @:AntMatutinumM:1-2
@@ -20,12 +23,12 @@ Beáti, * qui hábitant in domo tua, Dómine; † in sǽcula sæculórum laudáb
 @:AntMatutinumM:3
 @Commune/C8::2-3
 @:AntMatutinumM:4
-@Commune/C8::4 s/83/86/
-@Commune/C8::8 s/95/87/
+@Commune/C8::4
+@Commune/C8::8
 @Commune/C8::7
-@Commune/C8::6 s/87/95/
+@Commune/C8::6
 @Commune/C8::9
-@Commune/C8::5 s/86/260;261;262/
+@Commune/C8::5
 
 [Lectio1]
 @Commune/C8::1-5 s/-5/-3/

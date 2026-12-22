@@ -1,5 +1,8 @@
 @Tempora/Pasc7-3
 
+[Rule]
+3 lectiones
+
 [AntMatutinumM]
 Apparuérunt * Apóstolis dispertítæ linguæ tamquam ignis, † Sedítque supra síngulos eórum Spíritus Sanctus, † allelúja.
 
@@ -10,8 +13,15 @@ Apparuérunt * Apóstolis dispertítæ linguæ tamquam ignis, † Sedítque supr
 ;;
 ;;
 ;;
-@Tempora/Pasc7-0:Versum 1
 @:AntMatutinumM
+;;
+;;
+;;
+;;
+;;
+
+[Nocturn 3 Versum]
+@Tempora/Pasc7-0:Versum 1
 
 [Responsory3]
 R. Ultimo festivitátis die dicébat Jesus: † Qui in me credit, flúmina de ventre ejus fluent aquæ vivæ. 

@@ -27,16 +27,8 @@ Exsúltent in Dómino sancti, * Allelúja.
 [HymnusM Matutinum]
 @Commune/C2:HymnusM Vespera
 
-[Ant Matutinum]
-@Commune/C1p::1 s/;;18/;;1/
-;;2
-;;3
-@Commune/C1p::4 s/;;46/;;4/
-;;5
-;;6
-@Commune/C1p::7 s/;;74/;;10/
-;;14
-;;20
+[Psalmi Matutinum]
+1 2 3 4 5 6 10 14 20
 
 [Lectio1]
 @Commune/C2
