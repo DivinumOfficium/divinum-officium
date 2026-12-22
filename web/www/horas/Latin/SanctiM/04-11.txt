@@ -1,4 +1,45 @@
 @Sancti/04-11
 
-[Responsory1]
+[Rule] (rubrica 1617)
+vide C4-1;mtv
+12 lectiones
+
+[Lectio1]
+@SanctiM/01-18
+
+[Responsory1] (nisi rubrica 1617)
 @Commune/C4a:Responsory8
+
+[Lectio2]
+@SanctiM/01-18
+
+[Lectio3]
+@SanctiM/01-18
+
+[Lectio4]
+@SanctiM/01-18
+
+[Lectio5]
+@Sancti/04-11:Lectio4
+
+[Lectio6]
+@Sancti/04-11:Lectio5
+
+[Lectio7]
+@Sancti/04-11:Lectio6: s/Statuit.*//
+
+[Lectio8]
+@Sancti/04-11:Lectio6: s/.*(Statuit)/$1/
+
+[Lectio9]
+@Sancti/04-11:Lectio7
+
+[Lectio10]
+@Sancti/04-11:Lectio8:s/His.*//s
+
+[Lectio11]
+@Sancti/04-11:Lectio8:s/.*(His)/$1/s s/$/~/
+@Sancti/04-11:Lectio9:s/Coróna.*//s
+
+[Lectio12]
+@Sancti/04-11:Lectio9:s/.*(Coróna)/$1/s

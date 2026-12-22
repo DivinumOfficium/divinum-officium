@@ -550,7 +550,8 @@ my %_cache_latin_name;
 # Returns ($lang, $fname, $basedir, $fullpath).
 sub setupstring_layers($$) {
 
-  my ($lang, $ofname) = @_;
+  my ($calledlang, $ofname) = @_;
+  my $lang = $calledlang;
   my $fname = $ofname;
   my $basedir = our $datafolder;
 
@@ -570,7 +571,7 @@ sub setupstring_layers($$) {
   # missa uses comments and Commune files from horas dir
   $basedir =~ s/missa/horas/g
     if (index($basedir, 'missa') >= 0 && $fname =~ /Comment.txt$|C\d/)
-    || (!(-e "$basedir/$lang/$fname") && -e "$basedir/../horas/$lang/$fname");
+    || (!(-e "$basedir/$lang/$fname") && -e "$basedir/../horas/$lang/$fname" && $calledlang !~ /\.\.\/missa/);
 
   return ($lang, $fname, $basedir, "$basedir/$lang/$fname");
 }

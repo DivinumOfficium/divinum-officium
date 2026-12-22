@@ -1,4 +1,21 @@
 @Sancti/04-26
 
-[Rule] (nisi rubrica cisterciensis)
+[Rule] (rubrica 1617)
+vide C3;
+12 lectiones
 
+[Lectio5]
+@Sancti/04-26:Lectio4
+
+[Lectio6]
+Marcellinus Romanus in immani illa Diocletiani Imperatoris persecutione terrore perterritus, deorum simulacris thus adhibuit: cujus peccati mox illum tantopere pœnituit, ut Sinuessam ad Concilium plurimorum Episcoporum venerit cilicio indutus, ubi lacrymis profusis scelus suum palam confessus est.
+
+[Lectio7]
+Quem tamen damnare ausus est nemo, sed omnes una voce clamrunt: Tuo te ore, non nostro judicio judica: nam prima sedes a nemine judicatur. Petrum quoque propter eamdem animi infirmitatem deliquisse, et a Deo similibus lacrymis veniam impetrasse.
+
+[Lectio8_]
+Marcellinus Romam reversus Imperatorem adit, graviter eum accusans, quod se ad rantam impietatem impulisset. Quamobrem ille Marcellinum una cum tribus aliis Christianis, Claudio, Cyrino, et Antonino, capite plecti jubet. 
+
+[Lectio8]
+@:Lectio8_: s/$/~/
+@Sancti/04-26:Lectio5: s/.*(Quorum)/$1/

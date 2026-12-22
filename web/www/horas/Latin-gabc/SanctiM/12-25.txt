@@ -8,18 +8,15 @@ R.br. {gabc:Tempora/Nativitatis/rb--verbum_caro_tonus_solemnis--solesmes_1934}
 R.br. {gabc:Tempora/Nativitatis/rb--hodie_scietis--solesmes_1934_vesp}
 
 [AntMatutinumM]
-|name:Elevámini, portae aeternales;annotation:5.;mode:5;book:In nocte nativitatis Domini, 1936, p. 13;%%(c3)E(h)le(h)vá(h_i)mi(g)ni,(e.) *(,) por(f')tæ(e) æ(f')ter(d)ná(f_h)les,(g.) (;) et(h) in(e')tro(f)í(hih)bit(h_vGE) Rex(f!gwh_f) gló(d')ri(d)æ.(d.) (::)};;23;;5
-In princípio * et ante sǽcula Deus erat Verbum: † ipse natus est nobis Salvátor mundi.;;96
-Nato * Dómino Angelórum chorus canébat, dicens: Salus Deo nostro, allelúja.;;98
+{name:Elevámini, portae aeternales;annotation:5.;mode:5;book:In nocte nativitatis Domini, 1936, p. 13;%%(c3)E(h)le(h)vá(h_i)mi(g)ni,(e.) *(,) por(f')tæ(e) æ(f')ter(d)ná(f_h)les,(g.) (;) et(h) in(e')tro(f)í(hih)bit(h_vGE) Rex(f!gwh_f) gló(d')ri(d)æ.(d.) (::)};;23;;5
+{name: In principio et ante;office-part: Antiphona;mode: 8;mode-differentia: g;annotation: 8 G.;book: Nocturnale Romanum, 2002, p. 210;%%(c4) IN(g) prin(g)cí(gj)pi(h)o(g) *() et(gf) an(g)te(h) sǽ(j)cu(j)la(ig) De(i)us(j) e(h)rat(g) Ver(hg>)bum:(f) (;) ip(f)se(g) na(f)tus(g) est(h) no(j)bis(ig) (,) Sal(ij>)vá(h)tor(h>) mun(g)di.(g) (::)};;96;;8G
+{name: Nato Domino;office-part: Antiphona;mode: 8;mode-differentia: g2;annotation: 8 G2.;transcriber: Joerg Hudelmaier;%%(c4)Na(fg)to(gh) Dó(f)mi(fg)no,(g) *(,) an(f)ge(g)ló(h)rum(h) cho(h)ri(g) ca(f)né(gh)bant(h) di(h)cén(fgwh>)tes:(h) (;) Sa(h)lus(j) De(g)o(g) no(f)stro(f) (,) se(f)dén(g)ti(h) su(j)per(g) thro(hvGF)num(gh) et(h) A(g)gno.(g) (::)};;98;;8G2
 
 [Ant Matutinum 3N]
-Párvulus * fílius hódie natus est nobis: † et vocábitur Deus, Fortis, allelúja, allelúja.
+{name: Parvulus filius;office-part: Antiphona;mode: 8;mode-differentia: g2;annotation: 8 g2.;book: Antiphonale Monasticum, 1934, p. 242;transcriber: Dominique CROCHU;%%(c4) PAr(f)vu(fg)lus(g_h) fí(f)li(fg)us(g'_) *(,) hó(g)di(f)e(d) na(f_g)tus(e') est(f) no(d.)bis :(d.) †(;) et(c) vo(d')cá(f)bi(fg)tur(ggf~) De(h!iwj)us,(j_i) for(ghwig~)tis,(h.) (;) al(g)le(g)lú(f_e)ja,(d_') al(f)le(gh)lú(g.)ja.(g.) (::)};;;;8G2
 
 [Responsory4]
-R. Descéndit de cælis Deus verus a Patre génitus, † introívit in úterum Vírginis, nobis ut apparéret visíbilis, indútus carne humána protoparénte édita:
-* Et exívit per portem clausam † Deus et homo, Lux et vita, cónditor mundi.
-V. Tamquam sponsus † Dóminus procédens de thálamo suo.
-R. Et exívit per portem clausam † Deus et homo, Lux et vita, cónditor mundi.
+{gabc:Tempora/Nativitatis/re--descendit_de_caelis--solesmes_1957}
 
 [Responsory5]
 @Sancti/12-25:Responsory4

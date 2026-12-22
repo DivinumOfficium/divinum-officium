@@ -538,6 +538,7 @@ sub lectioE {
   my %w = columnsel($lang) ? %winner : %winner2;
   my %com = columnsel($lang) ? %commune : %commune2;
   my $win = $winner;
+  my $lg = $lang;
   my $evang = "Evangelium";
 
   if ($rule =~ qr/in 3 Nocturno Lectiones ex Commune in (\d+) loco/i) {
@@ -545,7 +546,8 @@ sub lectioE {
   }
 
   $win =~ s/(?:M|OP|Cist)//g;    # no M or OP folder in missa
-  my %missa = %{setupstring("../missa/$lang", $win)};
+  $lg =~ s/\-.*//;
+  my %missa = %{setupstring("../missa/$lg", $win)};
 
   if (exists($w{Evangelium})) {    #** get evangelium from Winner
     @e = split("\n", $w{Evangelium});
@@ -570,7 +572,7 @@ sub lectioE {
     $s ||= 'Evangelium';
     my %wref = %{setupstring($lang, $wref)};
     $wref =~ s/(?:M|OP)//g;    # there is no corresponding folder in missa for M or OP
-    my %mref = %{setupstring("../missa/$lang", $wref)};
+    my %mref = %{setupstring("../missa/$lg", $wref)};
 
     if (exists($wref{$s})) {    #** get evangelium from Winner
       @e = split("\n", $wref{$s});
