@@ -792,7 +792,10 @@ sub lectio : ScriptFunc {
   my %w = (columnsel($lang)) ? %winner : %winner2;
   my $lect = '';
 
-  if ($w{"Lectio$num"} && $num % ($rule =~ /12 lectiones/i ? 4 : 3) == 1) {
+  if ( $w{"Lectio$num"}
+    && $num % ($rule =~ /12 lectiones/i ? 4 : 3) == 1
+    && !($num == 9 && $rule =~ /12 lectiones/i && !exists($w{"Lectio10"})))
+  {
     my $n =
         $winner =~ /^Sancti/ ? 'Proprio Sanctorum'
       : $winner =~ /^Tempora/ ? 'Proprio de Tempore'
@@ -835,7 +838,7 @@ sub lectio : ScriptFunc {
 
       if ($version =~ /monastic/i && $rule =~ /12 lectiones/i) {
         $w{"Lectio$num"} = lectiones_ex3_fiunt4(\%scrip, $num);
-        setbuild2("Lectiones ex 3 fiunt 4") if $num == 1;
+        setbuild2("Lectiones I nocturno ex 3 fiunt 4") if $num == 1;
       } else {
         $w{"Lectio$num"} = $scrip{"Lectio$num"};
 
@@ -1016,6 +1019,13 @@ sub lectio : ScriptFunc {
 
     # but not in Tridentinum Duplex II. vel I. classis
     && ($version !~ /trident/i || $rank < 5)
+
+    # also not for Monastic in summer when Scripture is not read on weekdays
+    && ( $version !~ /monastic/i
+      || $dayofweek == 0
+      || $month >= 11
+      || $dayname[0] !~ /Pasc|Pent/i
+      || initiarule($month, $day, $year))
   ) {
 
     # Since there is occuring Scripture and no proper Lessons assigned in the Proprium Sanctorum or from the Commune
@@ -1027,10 +1037,10 @@ sub lectio : ScriptFunc {
     }
 
     if ($version =~ /monastic/i && $rule =~ /12 lectiones/i && ($version !~ /1963/ || $rule =~ /Lectio1 tempora/i)) {
-      $lect = lectiones_ex3_fiunt4(\%scrip, $num);
-      setbuild2("Lectiones ex 3 fiunt 4") if $num == 1;
+      setbuild1(",,,Lectiones in I Nocturno", "de Scriptura occurrente (ex 3 fiunt 4)")
+        if ($lect = lectiones_ex3_fiunt4(\%scrip, $num)) && $num == 1;
     } else {
-      setbuild2("Lectiones in I nocturno de Scriptura occurrente") if ($lect = $scrip{"Lectio$num"}) && $num == 1;
+      setbuild1(",,,Lectiones in I Nocturno", "de Scriptura occurrente") if ($lect = $scrip{"Lectio$num"}) && $num == 1;
     }
 
     # More elegent fix #3932 and also #5033/#5027:
