@@ -2009,7 +2009,7 @@ sub getantmatutinum {
   my @wprop = split("\n", $wprop);
 
   if (@wprop < $target) {
-    my ($wps, $cps) = getproprium('Psalmi Matutinum', $lang, $flag);
+    my ($wps, $cps) = getproprium('Psalmi Matutinum', $lang, 1);
 
     if (my (@psalms) = split(" ", $wps =~ s/\s*$//r)) {
       @wprop = map {    # insert psalm numbers if needed
