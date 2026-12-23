@@ -19,15 +19,15 @@ Isti sunt sancti * qui pro testaménto Dei sua córpora tradidérunt, et in sán
 [Ant Matutinum]
 Secus decúrsus aquárum * plantávit víneam justórum, et in lege Dómini fuit volúntas eórum.;;1
 Prædicántes * præcéptum Dómini constitúti sunt in monte sancto ejus.;;2
-@Commune/C2::4:s/sanctum suum/sanctos suos/ s/$/;;4/
+@Commune/C2::4:s/sanctum suum/sanctos suos/ s/;;\d+|$/;;4/
 Læténtur omnes, * qui sperant in te, Dómine, quóniam tu benedixísti justis: scuto bonæ voluntátis tuæ coronásti eos.;;5
-@Commune/C2::6:s/eum/eos/ s/$/;;8/
+@Commune/C2::6:s/eum/eos/ s/;;\d+|$/;;8/
 Sanctis, qui in terra sunt ejus, * mirificávit omnes voluntátes meas inter illos.;;15
 @:Ant Vespera 3:4:s/;;.*/;;23/
 Justi autem * in perpétuum vivent, et apud Dóminum est merces eórum.;;32
 Justórum autem ánimæ * in manu Dei sunt, et non tanget illos torméntum mortis.;;33
 Fulgébunt justi * sicut sol in regno Patris eórum, allelúia.;;45
-@Commune/C3::4:s/$/;;64/
+@Commune/C3::4:s/;;\d+|$/;;64/
 @Commune/C3:Ant Vespera 3:2:s/;;110/;;78/
 @Sancti/06-26:Ant 2:s/$/;;259;254;255/
 
