@@ -1,0 +1,9 @@
+[Lectio9]
+@Tempora/Pasc1-0:Lectio7:s/ En effet, ce corps du Seigne.*//s
+
+[Lectio10]
+@Tempora/Pasc1-0:Lectio7:s/.* (En effet, ce corps du Seigne)/$1/s s/$/~/
+@Tempora/Pasc1-0:Lectio8:s/ En quoi il montrait deux mer.*//s
+
+[Lectio11]
+@Tempora/Pasc1-0:Lectio8:s/.* (En quoi il montrait deux mer)/$1/s

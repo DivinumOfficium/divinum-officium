@@ -1,0 +1,21 @@
+[Lectio3] (rubrica cisterciensis)
+@Tempora/Pent03-0:Lectio2:s/22-25/24-26/ s/22 .*Saül mangea donc/24 Saül mangea donc/s
+@Tempora/Pent03-0:Lectio3:2
+
+[Lectio9]
+@Tempora/Pent03-0:Lectio7:s/ Ce n’est pas que les justes.*//s
+(sed rubrica cisterciensis)
+@Tempora/Pent03-0:Lectio7:s/, mais les actions.*//s s/$/./
+
+[Lectio10]
+@Tempora/Pent03-0:Lectio7:s/.* (Ce n’est pas que les justes)/$1/s s/$/~/
+(sed rubrica cisterciensis)
+@Tempora/Pent03-0:Lectio7:s/.*mais les actions/Mais les actions/s s/$/~/
+@Tempora/Pent03-0:Lectio8:s/ Ils mettent la plupart.*//s
+
+[Lectio11]
+@Tempora/Pent03-0:Lectio8:s/.* (Ils mettent la plupart)/$1/s s/$/~/
+@Tempora/Pent03-0:Lectio9:s/ Les Pharisiens étaient.*//s
+
+[Lectio12]
+@Tempora/Pent03-0:Lectio9:s/.* (Les Pharisiens étaient)/$1/s

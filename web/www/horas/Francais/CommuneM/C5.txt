@@ -1,0 +1,8 @@
+[Lectio9]
+@Commune/C5:Lectio7:s/ Mais parce que c’est peu de.*//s
+
+[Lectio10]
+@Commune/C5:Lectio7:s/.* (Mais parce que c’est peu de)/$1/s
+
+[Lectio4 in 2 loco]
+@Commune/C5:Lectio3 in 2 loco:!2-3 s/4:19-20 ; //

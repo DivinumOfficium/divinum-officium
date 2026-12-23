@@ -1,0 +1,13 @@
+[Lectio9]
+@Tempora/Pent01-0:Lectio7:s/ Car nous n’admettons.*//s
+
+[Lectio10]
+@Tempora/Pent01-0:Lectio7:s/.* (Car nous n’admettons)/$1/s s/$/~/
+@Tempora/Pent01-0:Lectio8a:s/ Nous confessons donc.*//s
+
+[Lectio11]
+@Tempora/Pent01-0:Lectio8a:s/.* (Nous confessons donc)/$1/s s/ C’est là ce que nous ont transmis.*//s
+
+[Lectio12]
+@Tempora/Pent01-0:Lectio8a:s/.* (C’est là ce que nous ont transmis)/$1/s s/$/~/
+De même, l’Apôtre dit : « Il n’y a qu’un seul Dieu, le Père, de qui viennent toutes choses, et nous sommes en Lui. Et il n’y a qu’un seul Seigneur, Jésus-Christ, par qui sont toutes choses, et nous par Lui. Mais tous n’ont pas cette connaissance. »

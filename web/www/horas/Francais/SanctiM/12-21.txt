@@ -1,0 +1,9 @@
+[Lectio9]
+@Sancti/12-21:Lectio7:s/ Car l’incrédulité de Thomas.*//s
+
+[Lectio10]
+@Sancti/12-21:Lectio7:s/.* (Car l’incrédulité de Thomas)/$1/s s/$/~/
+@Sancti/12-21:Lectio8:s/ Mais il palpa et s’écria.*//s
+
+[Lectio11]
+@Sancti/12-21:Lectio8:s/.* (Mais il palpa et s’écria)/$1/s

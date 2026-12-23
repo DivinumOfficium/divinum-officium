@@ -1,0 +1,12 @@
+[Lectio9]
+@Sancti/08-01:Lectio7:s/ Aussi lisons-nous.*//s
+
+[Lectio10]
+@Sancti/08-01:Lectio7:s/.* (Aussi lisons-nous)/$1/s s/ Ne soyons pas étonnés.*//s
+
+[Lectio11]
+@Sancti/08-01:Lectio7:s/.* (Ne soyons pas étonnés)/$1/s s/$/~/
+@Sancti/08-01:Lectio8:s/ Pierre avant son martyre.*//s
+
+[Lectio12]
+@Sancti/08-01:Lectio8:s/.* (Pierre avant son martyre)/$1/s

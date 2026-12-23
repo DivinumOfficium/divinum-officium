@@ -1,0 +1,9 @@
+[Lectio9]
+@Tempora/Pasc7-1:Lectio1:s/ Voici ce qu’il ajoute.*//s
+
+[Lectio10]
+@Tempora/Pasc7-1:Lectio1:s/.* (Voici ce qu’il ajoute)/$1/s s/$/~/
+@Tempora/Pasc7-1:Lectio2:s/ Or, voici la cause de ce jugement.*//s
+
+[Lectio11]
+@Tempora/Pasc7-1:Lectio2:s/.* (Or, voici la cause de ce jugement)/$1/s

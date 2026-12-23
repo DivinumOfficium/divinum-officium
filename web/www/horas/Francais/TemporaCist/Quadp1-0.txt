@@ -1,2 +1,15 @@
 [Invit]
 Car le Seigneur est le grand Dieu : * Et le grand Roi au-dessus de tous les dieux.
+
+[Lectio9]
+@Tempora/Quadp1-0:Lectio7:s/ Il possède une vigne.*//s
+
+[Lectio10]
+@Tempora/Quadp1-0:Lectio7:s/.* (Il possède une vigne)/$1/s s/$/~/
+@Tempora/Quadp1-0:Lectio8:s/ Le matin du monde.*//s
+
+[Lectio11]
+@Tempora/Quadp1-0:Lectio8:s/.* (Le matin du monde)/$1/s
+
+[Lectio12]
+@Tempora/Quadp1-0:Lectio9:s/ Ceux de la première heure.*//s

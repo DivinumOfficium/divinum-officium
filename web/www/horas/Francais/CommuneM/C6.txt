@@ -3,3 +3,23 @@
 _
 V. Vous avez aimé la justice, et haï l’iniquité.
 R. C’est pourquoi, ô Dieu, Votre Dieu Vous a oint d’une huile d’allégresse.
+
+[Lectio9]
+@Commune/C6:Lectio7:s/ Voici, en effet, la voix du.*//s
+
+[Lectio10]
+@Commune/C6:Lectio7:s/.* (Voici, en effet, la voix du)/$1/s s/$/~/
+@Commune/C6:Lectio8:s/ Mais il faut savoir que souv.*//s
+
+[Lectio11]
+@Commune/C6:Lectio8:s/.* (Mais il faut savoir que souv)/$1/s
+
+[Lectio9 in 3 loco]
+@Commune/C6:Lectio7 in 3 loco:s/ Par ces paroles.*//s s/, vers le milieu/, n° 3/
+
+[Lectio10 in 3 loco]
+@Commune/C6:Lectio7 in 3 loco:s/.* (Par ces paroles)/$1/s s/$/~/
+@Commune/C6:Lectio8 in 3 loco:s/ Rends donc grâce.*//s
+
+[Lectio11 in 3 loco]
+@Commune/C6:Lectio8 in 3 loco:s/.* (Rends donc grâce)/$1/s

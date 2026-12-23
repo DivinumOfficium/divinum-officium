@@ -1,0 +1,9 @@
+[Lectio9]
+@Tempora/Pent22-0:Lectio7:s/ Les pharisiens, par conséque.*//s
+
+[Lectio10]
+@Tempora/Pent22-0:Lectio7:s/.* (Les pharisiens, par conséque)/$1/s s/$/~/
+@Tempora/Pent22-0:Lectio8:s/ Les pharisiens répondent.*//s
+
+[Lectio11]
+@Tempora/Pent22-0:Lectio8:s/.* (Les pharisiens répondent)/$1/s

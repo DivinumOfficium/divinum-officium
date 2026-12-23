@@ -1,0 +1,12 @@
+[Lectio9]
+@Sancti/03-12:Lectio7:s/ Vous donc qui êtes pasteurs.*//s
+
+[Lectio10]
+@Sancti/03-12:Lectio7:s/.* (Vous donc qui êtes pasteurs)/$1/s s/ Car il est nécessaire que le prêtre.*//s
+
+[Lectio11]
+@Sancti/03-12:Lectio7:s/.* (Car il est nécessaire que le prêtre)/$1/s s/$/~/
+@Sancti/03-12:Lectio8:s/ Je pense, frères très chers.*//s
+
+[Lectio12]
+@Sancti/03-12:Lectio8:s/.* (Je pense, frères très chers)/$1/s s/ Et parce que, du fait même.*//s

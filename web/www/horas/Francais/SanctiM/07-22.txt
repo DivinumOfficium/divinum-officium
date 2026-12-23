@@ -1,0 +1,9 @@
+[Lectio9]
+@Sancti/07-22:Lectio7:s/ Madeleine connaissait.*//s
+
+[Lectio10]
+@Sancti/07-22:Lectio7:s/.* (Madeleine connaissait)/$1/s s/$/~/
+@Sancti/07-22:Lectio8:s/ La voyant donc.*//s
+
+[Lectio11]
+@Sancti/07-22:Lectio8:s/.* (La voyant donc)/$1/s

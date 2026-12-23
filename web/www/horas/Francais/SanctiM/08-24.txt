@@ -1,0 +1,9 @@
+[Lectio9]
+@Sancti/08-24:Lectio7:s/ Le Seigneur prie donc non po.*//s
+
+[Lectio10]
+@Sancti/08-24:Lectio7:s/.* (Le Seigneur prie donc non po)/$1/s s/$/~/
+@Sancti/08-24:Lectio8:s/ Car, que ne devez-vous pas f.*//s
+
+[Lectio11]
+@Sancti/08-24:Lectio8:s/.* (Car, que ne devez-vous pas f)/$1/s

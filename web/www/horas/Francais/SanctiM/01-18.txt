@@ -7,3 +7,9 @@
 
 [Lectio7]
 @Sancti/01-18:Lectio5:s/.* C’est donc /C’est donc /
+
+[Lectio9]
+@Sancti/01-18:Lectio7:s/ Mais Pierre avait pesé les é.*//s
+
+[Lectio10]
+@Sancti/01-18:Lectio7:s/.* (Mais Pierre avait pesé les é)/$1/s

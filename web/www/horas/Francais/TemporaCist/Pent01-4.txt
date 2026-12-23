@@ -1,2 +1,12 @@
 [Invit]
 Venez à Moi, vous tous qui peinez, * Et Je vous soulagerai.
+
+[Lectio9]
+@Tempora/Pent01-4:Lectio7:s/ Le Seigneur à la fin expose.*//s
+
+[Lectio10]
+@Tempora/Pent01-4:Lectio7:s/.* (Le Seigneur à la fin expose)/$1/s s/$/~/
+@Tempora/Pent01-4:Lectio8:s/ Et par suite, celui qui ne d.*//s
+
+[Lectio11]
+@Tempora/Pent01-4:Lectio8:s/.* (Et par suite, celui qui ne d)/$1/s

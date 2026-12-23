@@ -1,0 +1,22 @@
+[Lectio9]
+@Sancti/06-24:Lectio7:s/ En sorte que nous.*//s
+(sed rubrica cisterciensis)
+@Sancti/06-24:Lectio7:s/ L’Évangéliste a bien raison.*//s
+
+[Lectio10]
+@Sancti/06-24:Lectio7:s/.* (En sorte que nous)/$1/s s/$/~/
+@Sancti/06-24:Lectio8:s/ Muet qu’il était.*//s
+(sed rubrica cisterciensis)
+@Sancti/06-24:Lectio7:s/.* (L’Évangéliste a bien raison)/$1/s
+
+[Lectio11]
+@Sancti/06-24:Lectio8:s/.* (Muet qu’il était)/$1/s s/$/~/
+@Sancti/06-24:Lectio9:s/ Des saints ont.*//s
+(sed rubrica cisterciensis)
+@Sancti/06-24:Lectio8:s/ Muet qu’il était.*//s
+
+[Lectio12]
+@Sancti/06-24:Lectio9:s/.* (Des saints ont)/$1/s
+(sed rubrica cisterciensis)
+@Sancti/06-24:Lectio8:s/.* (Muet qu’il était)/$1/s s/$/~/
+@Sancti/06-24:Lectio9:s/ Des saints ont.*//s

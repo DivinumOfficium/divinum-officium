@@ -1,0 +1,11 @@
+[Lectio9]
+@Sancti/08-29:Lectio7:s/ Jean a été diminué.*//s
+
+[Lectio10]
+@Sancti/08-29:Lectio7:s/.* (Jean a été diminué)/$1/s
+
+[Lectio11]
+@Sancti/08-29:Lectio8:s/ Car la passion dominait.*//s
+
+[Lectio12]
+@Sancti/08-29:Lectio8:s/.* (Car la passion dominait)/$1/s

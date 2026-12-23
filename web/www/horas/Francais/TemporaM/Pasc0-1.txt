@@ -1,0 +1,13 @@
+[Lectio9]
+@Tempora/Pasc0-1:Lectio1:s/ À ces disciples qui parlaient.*//s
+
+[Lectio10]
+@Tempora/Pasc0-1:Lectio1:s/.* (À ces disciples qui parlaient)/$1/s s/$/~/
+@Tempora/Pasc0-1:Lectio2:s/ Il fallait éprouver.*//s
+
+[Lectio11]
+@Tempora/Pasc0-1:Lectio2:s/.* (Il fallait éprouver)/$1/s s/$/~/
+@Tempora/Pasc0-1:Lectio3:s/ Ils dressent donc la table.*//s
+
+[Lectio12]
+@Tempora/Pasc0-1:Lectio3:s/.* (Ils dressent donc la table)/$1/s

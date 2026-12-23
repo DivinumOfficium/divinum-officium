@@ -1,0 +1,9 @@
+[Lectio9]
+@Tempora/Pent03-5:Lectio7:s/ Ce mystère était annoncé.*//s
+
+[Lectio10]
+@Tempora/Pent03-5:Lectio7:s/.* (Ce mystère était annoncé)/$1/s s/$/~/
+@Tempora/Pent03-5:Lectio8:s/ Ô mort par qui.*//s
+
+[Lectio11]
+@Tempora/Pent03-5:Lectio8:s/.* (Ô mort par qui)/$1/s

@@ -1,0 +1,14 @@
+[Lectio9]
+@Sancti/09-30:Lectio7:s/ Du moins, nous lisons.*//s
+
+[Lectio10]
+@Sancti/09-30:Lectio7:s/.* (Du moins, nous lisons)/$1/s s/$/~/
+@Sancti/09-30:Lectio8:s/ C’est la hardiesse.*//s
+
+[Lectio11]
+@Sancti/09-30:Lectio8:s/.* (C’est la hardiesse)/$1/s s/$/~/
+@Sancti/09-30:Lectio9:s/ « Jusqu’à ce que le ciel.*//s
+
+[Lectio12]
+@Sancti/09-30:Lectio9:s/.* (« Jusqu’à ce que le ciel)/$1/s s/$/~/
+Quant à ce qui suit : « Pas un seul iota, pas un seul trait ne passera de la Loi, que tout ne soit accompli », le Seigneur montre, par la figure de cette lettre, que les moindres choses de la Loi sont pleines de mystères spirituels et que tout se résume dans l’Évangile.

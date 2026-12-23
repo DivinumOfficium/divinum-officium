@@ -1,0 +1,13 @@
+[Lectio9]
+@Tempora/Quad1-0:Lectio7:s/ Mais voici qu’en entendant d.*//s
+
+[Lectio10]
+@Tempora/Quad1-0:Lectio7:s/.* (Mais voici qu’en entendant d)/$1/s
+
+[Lectio3]
+@Tempora/Quad1-0:Lectio2:s/ Car vous êtes, vous.*//s
+
+[Lectio4]
+!2 Co 6:16-3:1
+@Tempora/Quad1-0:Lectio2:7 s/16 .*Car vous êtes/16 Car vous êtes/
+@Tempora/Epi2-3:Lectio1:3

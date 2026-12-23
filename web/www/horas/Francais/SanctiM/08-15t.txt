@@ -1,0 +1,9 @@
+[Lectio9]
+@Sancti/08-15t:Lectio7:s/ Marthe, tout empressée à s’o.*//s
+
+[Lectio10]
+@Sancti/08-15t:Lectio7:s/.* (Marthe, tout empressée à s’o)/$1/s s/$/~/
+@Sancti/08-15t:Lectio8:s/ Nous avons entendu la requêt.*//s
+
+[Lectio11]
+@Sancti/08-15t:Lectio8:s/.* (Nous avons entendu la requêt)/$1/s

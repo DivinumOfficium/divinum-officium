@@ -1,0 +1,13 @@
+[Lectio9]
+@Tempora/Pasc3-0:Lectio7:s/ Cela ne veut pas dire cepend.*//s
+
+[Lectio10]
+@Tempora/Pasc3-0:Lectio7:s/.* (Cela ne veut pas dire cepend)/$1/s s/$/~/
+@Tempora/Pasc3-0:Lectio8:s/ Quant à ce qu’il ajouta.*//s
+
+[Lectio11]
+@Tempora/Pasc3-0:Lectio8:s/.* (Quant à ce qu’il ajouta)/$1/s s/$/~/
+@Tempora/Pasc3-0:Lectio9:s/ Que notre joie ne soit donc.*//s
+
+[Lectio12]
+@Tempora/Pasc3-0:Lectio9:s/.* (Que notre joie ne soit donc)/$1/s

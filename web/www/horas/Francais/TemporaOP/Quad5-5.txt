@@ -1,0 +1,6 @@
+[Lectio1]
+@Tempora/Quad5-5Feria:Lectio1:s/ Ils craignirent de perdre.*//s
+
+[Lectio2]
+@Tempora/Quad5-5Feria:Lectio1:s/.* (Ils craignirent de perdre)/$1/s s/$/~/
+@Tempora/Quad5-5Feria:Lectio2

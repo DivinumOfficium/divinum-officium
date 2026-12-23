@@ -1,0 +1,10 @@
+[Lectio1]
+@Tempora/Quad3-3:Lectio1:s/ Quand, dit-il,.*//s
+
+[Lectio2]
+@Tempora/Quad3-3:Lectio1:s/.* (Quand, dit-il,)/$1/s s/$/~/
+@Tempora/Quad3-3:Lectio2:s/ « Honorez, dit l’Apôtre.*//s
+
+[Lectio3]
+@Tempora/Quad3-3:Lectio2:s/.* (« Honorez, dit l’Apôtre)/$1/s s/$/~/
+@Tempora/Quad3-3:Lectio3:s/ Cette loi divine.*//s

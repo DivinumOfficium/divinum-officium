@@ -1,0 +1,11 @@
+[Lectio9]
+@Sancti/10-DU:Lectio7:s/ Mais le Christ n’est-il.*//s
+
+[Lectio10]
+@Sancti/10-DU:Lectio7:s/.* (Mais le Christ n’est-il)/$1/s
+
+[Lectio11]
+@Sancti/10-DU:Lectio8
+
+[Lectio12]
+@Sancti/10-DU:Lectio9

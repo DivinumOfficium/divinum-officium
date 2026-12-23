@@ -1,0 +1,31 @@
+[Lectio9]
+@Tempora/Pent07-0:Lectio7:s/ Car ce n’est pas uniquement.*//s
+
+[Lectio10]
+@Tempora/Pent07-0:Lectio7:s/.* (Car ce n’est pas uniquement)/$1/s s/$/~/
+@Tempora/Pent07-0:Lectio8:s/ « Beaucoup me diront en ce j.*//s
+
+[Lectio11]
+@Tempora/Pent07-0:Lectio8:s/.* (« Beaucoup me diront en ce j)/$1/s s/$/~/
+@Tempora/Pent07-0:Lectio9:s/ L’éternité bienheureuse requ.*//s
+
+[Lectio12]
+@Tempora/Pent07-0:Lectio9:s/.* (L’éternité bienheureuse requ)/$1/s
+
+[Lectio2]
+!1 R 1:4-6
+@Tempora/Pent07-0:Lectio1:6
+@Tempora/Pent07-0:Lectio2:2-3 s/ De plus, il avait.*//s
+
+[Lectio3]
+@Tempora/Pent07-0:Lectio2:s/5-/6-/ s/5 .*De plus, il avait/6 De plus, il avait/s
+
+[Lectio1] (rubrica cisterciensis)
+@Tempora/Pent07-0:Lectio1:1-3 s/1-4/1,5-6/
+@Tempora/Pent07-0:Lectio2:2-3 s/ De plus, il avait.*//s
+
+[Lectio2] (rubrica cisterciensis)
+@Tempora/Pent07-0:Lectio2:s/5-/6-/ s/5 .*De plus, il avait/6 De plus, il avait/s
+
+[Lectio3] (rubrica cisterciensis)
+@Tempora/Pent07-0:Lectio3:1-5 s/11-15/11-14/

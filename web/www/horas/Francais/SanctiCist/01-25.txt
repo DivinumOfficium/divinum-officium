@@ -1,0 +1,13 @@
+[Lectio9]
+@Commune/C1:Lectio7 in 2 loco:s/ En effet, il a appris.*//s
+
+[Lectio10]
+@Commune/C1:Lectio7 in 2 loco:s/.* (En effet, il a appris)/$1/s s/$/~/
+@Commune/C1:Lectio8 in 2 loco:s/ Mais que personne ne pense.*//s
+
+[Lectio11]
+@Commune/C1:Lectio8 in 2 loco:s/.* (Mais que personne ne pense)/$1/s s/$/~/
+@Commune/C1:Lectio9 in 2 loco:s/ Car il faut savoir.*//s
+
+[Lectio12]
+@Commune/C1:Lectio9 in 2 loco:s/.* (Car il faut savoir)/$1/s

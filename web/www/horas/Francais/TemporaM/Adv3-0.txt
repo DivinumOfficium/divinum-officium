@@ -1,0 +1,13 @@
+[Lectio9]
+@Tempora/Adv3-0:Lectio7:s/ Parce qu’il ne veut pas cher.*//s
+
+[Lectio10]
+@Tempora/Adv3-0:Lectio7:s/.* (Parce qu’il ne veut pas cher)/$1/s s/$/~/
+@Tempora/Adv3-0:Lectio8:s/ Jean, cependant, étant inter.*//s
+
+[Lectio11]
+@Tempora/Adv3-0:Lectio8:s/.* (Jean, cependant, étant inter)/$1/s s/$/~/
+@Tempora/Adv3-0:Lectio9:s/ L’ange parla de Jean comme d.*//s
+
+[Lectio12]
+@Tempora/Adv3-0:Lectio9:s/.* (L’ange parla de Jean comme d)/$1/s

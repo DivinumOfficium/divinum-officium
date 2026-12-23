@@ -1,0 +1,9 @@
+[Lectio9]
+@Tempora/Quadp2-0:Lectio7:s/ C’est pourquoi le Seigneur a.*//s
+
+[Lectio10]
+@Tempora/Quadp2-0:Lectio7:s/.* (C’est pourquoi le Seigneur a)/$1/s s/$/~/
+@Tempora/Quadp2-0:Lectio8:s/ Qui, en effet, m’eût jamais.*//s
+
+[Lectio11]
+@Tempora/Quadp2-0:Lectio8:s/.* (Qui, en effet, m’eût jamais)/$1/s

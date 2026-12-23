@@ -1,0 +1,13 @@
+[Lectio9]
+@Tempora/Pent13-0:Lectio7:s/ Il faut donc rechercher la s.*//s
+
+[Lectio10]
+@Tempora/Pent13-0:Lectio7:s/.* (Il faut donc rechercher la s)/$1/s s/$/~/
+@Tempora/Pent13-0:Lectio8:s/ Or, il n’est si fausse doctr.*//s
+
+[Lectio11]
+@Tempora/Pent13-0:Lectio8:s/.* (Or, il n’est si fausse doctr)/$1/s s/$/~/
+@Tempora/Pent13-0:Lectio9:s/ Ils l’appellent.*//s
+
+[Lectio12]
+@Tempora/Pent13-0:Lectio9:s/.* (Ils l’appellent)/$1/s

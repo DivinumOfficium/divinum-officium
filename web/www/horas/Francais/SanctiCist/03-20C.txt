@@ -1,0 +1,12 @@
+[Lectio9]
+@Sancti/08-16:Lectio7:s/, mais il était réglé.*/./s
+
+[Lectio10]
+@Sancti/08-16:Lectio7:s/.* mais il était réglé/Mais il était réglé/s s/$/~/
+@Sancti/08-16:Lectio8:s/ Revenons en arrière.*//s
+
+[Lectio11]
+@Sancti/08-16:Lectio8:s/.* (Revenons en arrière)/$1/s
+
+[Lectio12]
+@Sancti/08-16:Lectio9:s/ Semblable à cette Anne.*//s

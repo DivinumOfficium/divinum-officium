@@ -1,0 +1,9 @@
+[Lectio9]
+@Tempora/Pent18-0:Lectio7:s/ N’est-ce pas lui qui incline.*//s
+
+[Lectio10]
+@Tempora/Pent18-0:Lectio7:s/.* (N’est-ce pas lui qui incline)/$1/s s/$/~/
+@Tempora/Pent18-0:Lectio8:s/ Et quoi d’étonnant, frères.*//s
+
+[Lectio11]
+@Tempora/Pent18-0:Lectio8:s/.* (Et quoi d’étonnant, frères)/$1/s

@@ -1,0 +1,18 @@
+[Lectio2]
+@Tempora/Quadp2-0:Lectio1:2 s/5:31 ; 6:1-4/6:4-6/
+@Tempora/Quadp2-0:Lectio1:7
+@Tempora/Quadp2-0:Lectio2:2-3 s/ Et étant touché.*//s
+
+[Lectio3]
+@Tempora/Quadp2-0:Lectio2:s/5-8/6-10/ s/5 .*Et étant touché/6 Et étant touché/s
+@Tempora/Quadp2-0:Lectio3:s/!.*// s/11 .*//s
+
+[Lectio9]
+@Tempora/Quadp2-0:Lectio7:s/ C’est pourquoi le Seigneur a.*//s
+
+[Lectio10]
+@Tempora/Quadp2-0:Lectio7:s/.* (C’est pourquoi le Seigneur a)/$1/s s/$/~/
+@Tempora/Quadp2-0:Lectio8:s/ Qui, en effet, m’eût jamais.*//s
+
+[Lectio11]
+@Tempora/Quadp2-0:Lectio8:s/.* (Qui, en effet, m’eût jamais)/$1/s

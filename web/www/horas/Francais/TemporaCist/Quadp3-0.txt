@@ -1,2 +1,21 @@
 [Ant Sexta]
 Comme Jésus était en route * à l’approche de Jéricho, un aveugle criait vers lui, pour obtenir de recouvrer la lumière.
+
+[Lectio1]
+@Tempora/Quadp2-0:Lectio1:1
+@Tempora/Quadp2-0:Lectio3:1-6 s/-15/-13/ s/ Ils ont rempli.*//s
+
+[Lectio2]
+@Tempora/Quadp2-0:Lectio3:s/9-/13-/ s/9 .*Ils ont rempli/13 Ils ont rempli/s
+
+[Lectio9]
+@Tempora/Quadp3-0:Lectio7:s/ Mais comme les disciples.*//s
+
+[Lectio10]
+@Tempora/Quadp3-0:Lectio7:s/.* (Mais comme les disciples)/$1/s
+
+[Lectio11]
+@Tempora/Quadp3-0:Lectio8:s/ Cet aveugle, en vérité.*//s
+
+[Lectio12]
+@Tempora/Quadp3-0:Lectio8:s/.* (Cet aveugle, en vérité)/$1/s

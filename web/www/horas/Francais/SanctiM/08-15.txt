@@ -1,0 +1,5 @@
+[Lectio9]
+@Sancti/08-15:Lectio7:s/ Assurément aucun jour n’est.*//s
+
+[Lectio10]
+@Sancti/08-15:Lectio7:s/.* (Assurément aucun jour n’est)/$1/s

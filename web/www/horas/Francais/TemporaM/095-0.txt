@@ -1,0 +1,7 @@
+[Lectio2]
+@Tempora/095-0:Lectio2:s/ Des lits d’or.*//s
+
+[Lectio3]
+!Est 1:6-7
+@Tempora/095-0:Lectio2:3 s/6 .*Des lits d’or/6 Des lits d’or/
+@Tempora/095-0:Lectio3:2

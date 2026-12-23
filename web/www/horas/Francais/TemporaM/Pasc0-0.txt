@@ -1,0 +1,12 @@
+[Lectio1]
+@Tempora/Nat03:Lectio1:1-6 s/1-5/2-4/ s/1 .*Loin de là ! /2 /s
+
+[Lectio9]
+@Tempora/Pasc0-0:Lectio1:s/ Elles voient les anges.*//s
+
+[Lectio10]
+@Tempora/Pasc0-0:Lectio1:s/.* (Elles voient les anges)/$1/s s/$/~/
+@Tempora/Pasc0-0:Lectio2:s/ Puisque notre Rédempteur.*//s
+
+[Lectio11]
+@Tempora/Pasc0-0:Lectio2:s/.* (Puisque notre Rédempteur)/$1/s

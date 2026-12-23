@@ -1,2 +1,16 @@
 [Invit]
 Le nom glorieux de Jésus, * Venez, adorons-Le.
+
+[Lectio9]
+@Tempora/Nat2-0:Lectio7:s/ Il naît d’une femme.*//s
+
+[Lectio10]
+@Tempora/Nat2-0:Lectio7:s/.* (Il naît d’une femme)/$1/s s/ Il est circoncis comme.*//s
+
+[Lectio11]
+@Tempora/Nat2-0:Lectio7:s/.* (Il est circoncis comme)/$1/s s/$/~/
+@Tempora/Nat2-0:Lectio8:s/ Voyez la profondeur.*//s
+
+[Lectio12]
+@Tempora/Nat2-0:Lectio8:s/.* (Voyez la profondeur)/$1/s s/$/~/
+@Tempora/Nat2-0:Lectio9:s/.* (Le mot « nommé »)/$1/s

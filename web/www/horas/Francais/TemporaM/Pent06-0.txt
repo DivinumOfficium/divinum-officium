@@ -1,0 +1,9 @@
+[Lectio9]
+@Tempora/Pent06-0:Lectio7:s/ Ceux qui surmontent toute ré.*//s
+
+[Lectio10]
+@Tempora/Pent06-0:Lectio7:s/.* (Ceux qui surmontent toute ré)/$1/s s/$/~/
+@Tempora/Pent06-0:Lectio8:s/ Personne donc ne reçoit la n.*//s
+
+[Lectio11]
+@Tempora/Pent06-0:Lectio8:s/.* (Personne donc ne reçoit la n)/$1/s
