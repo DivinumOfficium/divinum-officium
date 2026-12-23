@@ -15,7 +15,7 @@ Prefatio=Maria=Festivitate
 [Ant Vespera]
 @Commune/C7::1
 @:Ant VesperaBMV:1
-@Commune/C6:Ant Matutinum:7 s/$/;;121/
+@Commune/C6:Ant Matutinum:7 s/;;\d+|$/;;121/
 @Commune/C7::3 s/121/126/
 @:Ant VesperaBMV:2
 
