@@ -1245,7 +1245,7 @@ sub lectio : ScriptFunc {
 
         for ($ji = 4; $ji < 7; $ji++) {
           my $w1 = $w{"Lectio$ji"};
-          if (!$w1 || ($ji > 4 && $w1 =~ /\!/)) { last; }
+          if (!$w1 || ($ji > 4 && $w1 =~ /(?:^|\n)!/)) { last; }
           if ($lect_commem =~ /(.*?)\_/s) { $lect_commem = $1; }
           $lect_commem .= $w1;
         }
