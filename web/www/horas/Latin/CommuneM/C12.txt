@@ -64,16 +64,22 @@ $Deus in adjutorium
 &Alleluia
 (sed rubrica cisterciensis omittitur)
 
+[Psalmi Matutinum]
+@Commune/C11
+
 [Ant Matutinum]
 @Commune/C11
 
 [Ant Matutinum] (rubrica cisterciensis)
-@Commune/C11:Ant MatutinumBMV:1
-@Commune/C11:Ant MatutinumBMV:2-3 s/.*;;/;;/gm
-@Commune/C11:Ant MatutinumBMV:1
-@Commune/C11:Ant MatutinumBMV:2-3 s/.*;;/;;/gm
-@Commune/C11:Ant MatutinumBMV:1
-@Commune/C11:Ant MatutinumBMV:2-3 s/.*;;/;;/gm
+@Commune/C11:Ant MatutinumBMV:1 s/$/;;8/
+;;18
+;;23
+@Commune/C11:Ant MatutinumBMV:1 s/$/;;8/
+;;18
+;;23
+@Commune/C11:Ant MatutinumBMV:1 s/$/;;8/
+;;18
+;;23
 
 [Lectio1] (rubrica cisterciensis)
 !Lectio brevis

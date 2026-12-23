@@ -7,12 +7,15 @@ Regem Vírginis Fílium, * Veníte adorémus.
 @CommuneOP/C10
 
 [Ant Matutinum]
-@Commune/C11:Ant MatutinumBMV:1
-@Commune/C11:Ant MatutinumBMV:2-3 s/.*;;/;;/g
-@Commune/C11:Ant MatutinumBMV:1
-@Commune/C11:Ant MatutinumBMV:2-3 s/.*;;/;;/g
-@Commune/C11:Ant MatutinumBMV:1
-@Commune/C11:Ant MatutinumBMV:2-3 s/.*;;/;;/g
+@Commune/C11:Ant MatutinumBMV:1 s/$/;;8/
+;;18
+;;23
+@Commune/C11:Ant MatutinumBMV:1 s/$/;;8/
+;;18
+;;23
+@Commune/C11:Ant MatutinumBMV:1 s/$/;;8/
+;;18
+;;23
 
 [Benedictio]
 _
