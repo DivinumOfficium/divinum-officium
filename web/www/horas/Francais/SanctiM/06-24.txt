@@ -20,3 +20,87 @@
 (sed rubrica cisterciensis)
 @Sancti/06-24:Lectio8:s/.* (Muet qu’il était)/$1/s s/$/~/
 @Sancti/06-24:Lectio9:s/ Des saints ont.*//s
+
+[Responsory8_]
+R. Entre les enfants des femmes, il n’en est pas de plus grand que Jean-Baptiste,
+* Qui, dans le désert, prépara la voie du Seigneur.
+V. Il vint pour rendre témoignage, pour rendre témoignage à la lumière.
+R. Qui, dans le désert, prépara la voie du Seigneur.
+
+[Responsory8C]
+R. Lorsque Zacharie entra dans le temple du Seigneur, l’ange Gabriel lui apparut,
+* Debout à droite de l’autel de l’encens.
+V. À sa vue, Zacharie fut troublé et une grande crainte le saisit.
+R. Debout à droite de l’autel de l’encens.
+
+[Responsory11_]
+R. Il marchera devant lui dans l’esprit et la vertu d’Élie,
+* Pour ramener le cœur des pères vers les enfants, et les incrédules à la prudence des justes, † afin de préparer au Seigneur un peuple parfait.
+V. Car il sera grand devant le Seigneur et il sera rempli de l’Esprit Saint.
+R. Pour ramener le cœur des pères vers les enfants, et les incrédules à la prudence des justes, † afin de préparer au Seigneur un peuple parfait.
+
+[Responsory4]
+R. Dès le sein de ma mère, le Seigneur m’a appelé par mon nom et il a fait de ma bouche un glaive aigu ; † il m’a protégé sous le couvert de sa main,
+* Il a fait de moi une flèche choisie.
+V. J’ai été glorifié aux yeux du Seigneur et mon Dieu est devenu ma force.
+R. Il a fait de moi une flèche choisie.
+
+[Responsory12]
+R. Et vous, enfant, vous serez appelé prophète du Très-Haut,
+* Car vous marcherez devant la face du Seigneur pour préparer ses voies.
+V. Pour donner à son peuple la connaissance du salut dans la rémission de ses péchés.
+R. Car vous marcherez devant la face du Seigneur pour préparer ses voies.
+
+[Lectio5]
+Sermon de saint Maxime, Évêque
+La naissance de notre vénérable Jean-Baptiste a consacré la fête de ce jour, frères très chers. Par une disposition d’en haut, il fut envoyé en ce monde afin que non seulement il fût lui-même élevé à la gloire prophétique, mais que par lui fussent aussi confirmés les oracles de tous les prophètes. C’est à juste titre que nous entourons aujourd’hui d’un honneur particulier celui qui, par une grâce spéciale, prophétisa le dernier le Rédempteur du monde pour le montrer le premier.
+
+[Lectio6]
+C’est lui, en effet, qui, parmi les prophètes, mérita de voir de ses propres yeux notre Seigneur Jésus-Christ, dont les autres avaient prévu de loin la venue, et d’annoncer sa présence. C’est lui que, sous l’inspiration divine, Isaïe annonce à l’avance en disant : Voix de celui qui crie dans le désert : Préparez la voie du Seigneur. Avec quelle justesse, frères très chers, le bienheureux Jean fut appelé la voix, lui qui était envoyé comme héraut et témoin du Verbe céleste !
+
+[Lectio7]
+C’est lui dont l’ange Gabriel annonce à l’avance la naissance, le nom et le mérite. C’est lui aussi qui, par une sentence du ciel, est placé au-dessus de tous les mortels, le Seigneur disant : Parmi les enfants des femmes, il n’en a point paru de plus grand que Jean-Baptiste. Qu’il est beau de dire que parmi les enfants des femmes il n’en est pas de plus grand que Jean, puisque celui qui naissait d’une vierge était en tout plus grand que lui !
+
+[Lectio8]
+Considérez donc, bien-aimés, quelle vénération, quelle dévotion nous devons témoigner à celui que, pour le rendre digne d’honneur, l’Esprit Saint a prédit, l’ange promis, le Seigneur loué et qu’une sainte mort a consacré à jamais. Il convenait qu’une vie admirable suivît sa naissance mystérieuse et qu’une mort offerte à Dieu couronnât une vie sainte et parfaite. C’est pourquoi, mes frères, dans le monde entier l’Église du Christ célèbre aujourd’hui dans l’allégresse la naissance de celui qui, témoin très fidèle, révéla au monde étonné que les joies éternelles étaient proches pour les mortels.
+
+[Responsory8]
+@:Responsory8_
+(sed rubrica cisterciensis)
+@:Responsory8C
+
+[AntMatutinumM]
+Cet enfant * sera appelé nazaréen : † dès le sein de sa mère, il ne boira ni vin ni boisson enivrante et ne mangera rien d’impur.
+Car il sera * grand devant le Seigneur, † et la main du Seigneur est avec lui.
+Il marchera * devant lui dans l’esprit et la vertu d’Élie † pour préparer au Seigneur un peuple parfait.
+L’ange du Seigneur * descendit vers Zacharie et lui dit : † Recevez un fils dans votre vieillesse, et il aura nom Jean-Baptiste.
+
+[Responsory4] (rubrica cisterciensis)
+R. Voici que je t’établis aujourd’hui sur les nations et les royaumes, dit le Seigneur, pour arracher et détruire, bâtir et planter,
+* En mon nom.
+V. Tu iras partout où je t’enverrai, et tu diras tout ce que je te commanderai.
+* En mon nom.
+
+[Responsory12] (rubrica cisterciensis)
+@:Responsory8_:1-2
+@Sancti/06-24:Responsory2:3
+@:Responsory8_:4
+
+[Responsory11]
+@:Responsory11_
+(sed rubrica cisterciensis)
+@Sancti/06-24:Responsory7
+
+[Lectio5] (rubrica cisterciensis)
+@Sancti/06-24:Lectio4:s/ Ainsi, pour les autres saints.*//s
+
+[Lectio8] (rubrica cisterciensis)
+@Sancti/06-24:Lectio5:s/.*(Et c’est parce que les Juifs)/$1/s s/$/~/
+@Sancti/06-24:Lectio6:s/ C’est ce que l’écrivain.*//s
+
+[Lectio7] (rubrica cisterciensis)
+@Sancti/06-24:Lectio4:s/.*(Or saint Jean a été)/$1/s s/$/~/
+@Sancti/06-24:Lectio5:s/ Et c’est parce que les Juifs.*//s
+
+[Lectio6] (rubrica cisterciensis)
+@Sancti/06-24:Lectio4:s/.*(Ainsi, pour les autres saints)/$1/s s/ Or saint Jean a été.*//s
