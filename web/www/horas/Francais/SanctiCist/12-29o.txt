@@ -1,0 +1,13 @@
+[Lectio9]
+@Sancti/12-29:Lectio7:s/ Jésus-Christ donc.*//s
+
+[Lectio10]
+@Sancti/12-29:Lectio7:s/.* (Jésus-Christ donc)/$1/s s/$/~/
+@Sancti/12-29:Lectio8:s/ Ainsi, ajoute le prophète.*//s
+
+[Lectio11]
+@Sancti/12-29:Lectio8:s/.* (Ainsi, ajoute le prophète)/$1/s s/$/~/
+@Sancti/12-29:Lectio9:s/ En effet, bien que les Juifs.*//s
+
+[Lectio12]
+@Sancti/12-29:Lectio9:s/.* (En effet, bien que les Juifs)/$1/s

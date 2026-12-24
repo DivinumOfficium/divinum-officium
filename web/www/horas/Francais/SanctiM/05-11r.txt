@@ -1,0 +1,9 @@
+[Lectio9]
+@Sancti/05-01:Lectio7:s/ Vous croyez en Dieu, croyez aussi en moi[.] » Afin.*//s
+
+[Lectio10]
+@Sancti/05-01:Lectio7:s/.* (Vous croyez en Dieu, croyez aussi en moi[.] » Afin)/$1/s s/$/~/
+@Sancti/05-01:Lectio8:s/ Mais pourquoi ce.*//s
+
+[Lectio11]
+@Sancti/05-01:Lectio8:s/.* (Mais pourquoi ce)/$1/s

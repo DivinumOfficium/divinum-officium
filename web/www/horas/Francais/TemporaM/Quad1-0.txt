@@ -1,0 +1,5 @@
+[Lectio9]
+@Tempora/Quad1-0:Lectio7:s/ Mais voici qu’en entendant d.*//s
+
+[Lectio10]
+@Tempora/Quad1-0:Lectio7:s/.* (Mais voici qu’en entendant d)/$1/s

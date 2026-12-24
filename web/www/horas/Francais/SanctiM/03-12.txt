@@ -1,0 +1,13 @@
+[Lectio9] (nisi rubrica tridentina)
+@Sancti/03-12:Lectio7:s/ Eh bien, elle demeure.*//s
+
+[Lectio10] (nisi rubrica tridentina)
+@Sancti/03-12:Lectio7:s/.* (Eh bien, elle demeure)/$1/s s/$/~/
+@Sancti/03-12:Lectio8:s/ C’est ainsi, mes bien-aimés.*//s
+
+[Lectio11] (nisi rubrica tridentina)
+@Sancti/03-12:Lectio8:s/.* (C’est ainsi, mes bien-aimés)/$1/s s/$/~/
+@Sancti/03-12:Lectio9:s/ Vous êtes, comme dit l’Apôtre.*//s
+
+[Lectio12] (nisi rubrica tridentina)
+@Sancti/03-12:Lectio9:s/.* (Vous êtes, comme dit l’Apôtre)/$1/s

@@ -1,0 +1,9 @@
+[Lectio1]
+@Tempora/Quad2-2:Lectio1:s/ Et donc ce qui est dit.*//s
+
+[Lectio2]
+@Tempora/Quad2-2:Lectio1:s/.* (Et donc ce qui est dit)/$1/s s/$/~/
+@Tempora/Quad2-2:Lectio2:s/ Mais il faut noter.*//s
+
+[Lectio3]
+@Tempora/Quad2-2:Lectio3:s/ Ils aiment.*transmis\.//s

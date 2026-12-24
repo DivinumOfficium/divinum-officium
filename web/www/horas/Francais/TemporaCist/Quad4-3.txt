@@ -1,0 +1,8 @@
+[Lectio1]
+@Tempora/Quad4-3:Lectio1:s/ Si la cécité est.*//s
+
+[Lectio2]
+@Tempora/Quad4-3:Lectio1:s/.* (Si la cécité est)/$1/s
+
+[Lectio3]
+@Tempora/Quad4-3:Lectio2:s/ L’aveugle lava donc.*//s

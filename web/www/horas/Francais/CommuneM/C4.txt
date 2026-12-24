@@ -13,3 +13,13 @@ R. Et il fleurira pour l’éternité devant le Seigneur.
 
 [Lectio7 in 2 loco]
 @Commune/C4:Lectio5 in 2 loco: s/.*A combien/A combien/
+
+[Lectio9]
+@Commune/C4:Lectio7:s/ Voilà cet homme qui part en.*//s
+
+[Lectio10]
+@Commune/C4:Lectio7:s/.* (Voilà cet homme qui part en)/$1/s s/$/~/
+@Commune/C4:Lectio8:s/ Mais cet homme, partant pour.*//s
+
+[Lectio11]
+@Commune/C4:Lectio8:s/.* (Mais cet homme, partant pour)/$1/s

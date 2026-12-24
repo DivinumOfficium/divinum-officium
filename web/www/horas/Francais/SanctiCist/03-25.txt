@@ -2,3 +2,19 @@
 Je vous salue, Marie, pleine de grâce, le Seigneur est avec vous : * Vous êtes bénie entre les femmes.
 (sed tempore paschali)
 @CommuneCist/C1p
+
+[Ant Matutinum]
+@Sancti/03-25:Ant Vespera:1-2:s/;;109/;;8/ s/;;112/;;18/
+@Sancti/08-15:Ant Matutinum:3
+@Sancti/03-25:Ant 2:s/$/;;44/
+@TemporaCist/Adv3-3:Ant Prima:s/$/;;45/
+@Tempora/Adv2-0:Ant Laudes:1:s/, alléluia[.]/.;;47/
+@Sancti/03-25:Ant Vespera:3-5:s/;;121/;;84/ s/;;126/;;86/ s/;;147/;;95/
+@Commune/C11:Ant 2:s/, alléluia[.]/.;;96/
+@Psalterium/Psalmi/Psalmi major:Day2 Laudes3:2:s/$/;;97/
+@Commune/C12A:Ant Matutinum 9:s/;;97/;;98/
+;;249;250;251/
+
+[Ant Matutinum] (tempore paschali)
+@CommuneCist/C6
+

@@ -1,0 +1,19 @@
+[Lectio2]
+@Sancti/02-02:Lectio2:s/-5/-4/ s/ Elle ne touchera.*//s
+
+[Lectio3]
+@Sancti/02-02:Lectio2:2-7 s/1-/4-/ s/1 .*Elle ne touchera/4 Elle ne touchera/s
+
+[Lectio9]
+@Sancti/02-02:Lectio7:s/ Une vierge conçoit, une femm.*//s
+
+[Lectio10]
+@Sancti/02-02:Lectio7:s/.* (Une vierge conçoit, une femm)/$1/s s/$/~/
+@Sancti/02-02:Lectio8:s/ Il le reçut donc dans ses br.*//s
+
+[Lectio11]
+@Sancti/02-02:Lectio8:s/.* (Il le reçut donc dans ses br)/$1/s s/$/~/
+@Sancti/02-02:Lectio9:s/ Tu vois qu’elle a été abonda.*//s
+
+[Lectio12]
+@Sancti/02-02:Lectio9:s/.* (Tu vois qu’elle a été abonda)/$1/s

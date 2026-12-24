@@ -1,0 +1,9 @@
+[Lectio9]
+@Sancti/08-22t:Lectio7:s/ Non seulement il la nomme.*//s
+
+[Lectio10]
+@Sancti/08-22t:Lectio7:s/.* (Non seulement il la nomme)/$1/s s/$/~/
+@Sancti/08-22t:Lectio8:s/ Mais la curiosité.*//s
+
+[Lectio11]
+@Sancti/08-22t:Lectio8:s/.* (Mais la curiosité)/$1/s

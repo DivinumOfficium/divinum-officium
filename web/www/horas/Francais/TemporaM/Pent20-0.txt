@@ -1,0 +1,13 @@
+[Lectio9]
+@Tempora/Pent20-0:Lectio7:s/ Pourquoi, donc, est-il dit.*//s
+
+[Lectio10]
+@Tempora/Pent20-0:Lectio7:s/.* (Pourquoi, donc, est-il dit)/$1/s s/$/~/
+@Tempora/Pent20-0:Lectio8:s/ C’est en cela qu’il n’a pas.*//s
+
+[Lectio11]
+@Tempora/Pent20-0:Lectio8:s/.* (C’est en cela qu’il n’a pas)/$1/s s/$/~/
+@Tempora/Pent20-0:Lectio9:s/ Il demanda donc le salut de.*//s
+
+[Lectio12]
+@Tempora/Pent20-0:Lectio9:s/.* (Il demanda donc le salut de)/$1/s

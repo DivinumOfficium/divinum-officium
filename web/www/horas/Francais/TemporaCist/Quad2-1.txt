@@ -1,0 +1,10 @@
+[Lectio1]
+@Tempora/Quad2-1:Lectio1:s/ Dans les Psaumes,.*//s
+
+[Lectio2]
+@Tempora/Quad2-1:Lectio1:s/.* (Dans les Psaumes,)/$1/s s/$/~/
+@Tempora/Quad2-1:Lectio2:s/ Aussi, pour ceux-ci.*//s
+
+[Lectio3]
+@Tempora/Quad2-1:Lectio2:s/.* (Aussi, pour ceux-ci)/$1/s s/$/~/
+@Tempora/Quad2-1:Lectio3:s/ C’est pourquoi le Seigneur leur dit.*//s

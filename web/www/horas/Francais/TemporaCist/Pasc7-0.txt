@@ -1,0 +1,13 @@
+[Lectio9]
+@Tempora/Pasc7-0:Lectio1:s/ Celui donc qui.*//s
+
+[Lectio10]
+@Tempora/Pasc7-0:Lectio1:s/.* (Celui donc qui)/$1/s s/$/~/
+@Tempora/Pasc7-0:Lectio2:s/ Mais nous aimons vraiment.*//s
+
+[Lectio11]
+@Tempora/Pasc7-0:Lectio2:s/.* (Mais nous aimons vraiment)/$1/s s/$/~/
+@Tempora/Pasc7-0:Lectio3:s/ Certes, si quelque.*//s
+
+[Lectio12]
+@Tempora/Pasc7-0:Lectio3:s/.* (Certes, si quelque)/$1/s

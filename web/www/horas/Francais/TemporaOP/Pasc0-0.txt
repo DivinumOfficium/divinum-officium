@@ -1,0 +1,10 @@
+[Lectio1]
+@Tempora/Pasc0-0:Lectio1:s/ Elles voient les anges.*//s
+
+[Lectio2]
+@Tempora/Pasc0-0:Lectio1:s/.* (Elles voient les anges)/$1/s s/$/~/
+@Tempora/Pasc0-0:Lectio2:s/ La blancheur du.*//s
+
+[Lectio3]
+@Tempora/Pasc0-0:Lectio2:s/.* (La blancheur du)/$1/s s/$/~/
+@Tempora/Pasc0-0:Lectio3:s/ Mais écoutons.*//s

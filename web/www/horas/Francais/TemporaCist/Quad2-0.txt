@@ -1,2 +1,16 @@
 [Invit]
 Adorons Dieu : * Car c’est Lui qui nous a faits.
+
+[Lectio9]
+@Tempora/Quad2-0:Lectio7:s/ Quant à la.*//s
+
+[Lectio10]
+@Tempora/Quad2-0:Lectio7:s/.* (Quant à la)/$1/s s/$/~/
+@Tempora/Quad2-0:Lectio8:s/ Celui-ci est mon Fils que la divinité.*//s
+
+[Lectio11]
+@Tempora/Quad2-0:Lectio8:s/.* (Celui-ci est mon Fils que la divinité)/$1/s s/$/~/
+@Tempora/Quad2-0:Lectio9:s/ Celui-ci est mon Fils : il.*//s
+
+[Lectio12]
+@Tempora/Quad2-0:Lectio9:s/.* (Celui-ci est mon Fils : il)/$1/s

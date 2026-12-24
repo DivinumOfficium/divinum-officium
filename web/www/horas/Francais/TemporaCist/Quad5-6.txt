@@ -1,2 +1,12 @@
 [Ant 2]
 Père juste, * le monde ne vous a point connu, mais moi je vous ai connu, car c’est vous qui m’avez envoyé.
+
+[Lectio1]
+@Tempora/Quad5-6:Lectio1:s/ En donnant la mort.*//s
+
+[Lectio2]
+@Tempora/Quad5-6:Lectio1:s/.* (En donnant la mort)/$1/s s/$/~/
+@Tempora/Quad5-6:Lectio2:s/ Les rameaux de.*//s
+
+[Lectio3]
+@Tempora/Quad5-6:Lectio3:s/.* (Quelle torture l’esprit envieux)/$1/s

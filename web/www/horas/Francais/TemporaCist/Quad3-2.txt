@@ -1,0 +1,9 @@
+[Lectio1]
+@Tempora/Quad3-2:Lectio1:s/ Pourquoi donc la.*//s
+
+[Lectio2]
+@Tempora/Quad3-2:Lectio1:s/.* (Pourquoi donc la)/$1/s s/$/~/
+@Tempora/Quad3-2:Lectio2:s/ Car l’Apôtre dit.*//s
+
+[Lectio3]
+@Tempora/Quad3-2:Lectio3:s/.* (Qui d’entre nous, mes frères)/$1/s

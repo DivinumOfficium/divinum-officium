@@ -1,0 +1,13 @@
+[Lectio9]
+@Tempora/Quad5-0:Lectio7:s/ La Vérité ordonne de désirer.*//s
+
+[Lectio10]
+@Tempora/Quad5-0:Lectio7:s/.* (La Vérité ordonne de désirer)/$1/s s/$/~/
+@Tempora/Quad5-0:Lectio8:s/ Tous ceux-là n’écoutent assu.*//s
+
+[Lectio11]
+@Tempora/Quad5-0:Lectio8:s/.* (Tous ceux-là n’écoutent assu)/$1/s s/$/~/
+@Tempora/Quad5-0:Lectio9:s/ Écoutez ce que repartit.*//s
+
+[Lectio12]
+@Tempora/Quad5-0:Lectio9:s/.* (Écoutez ce que repartit)/$1/s

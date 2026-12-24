@@ -6,3 +6,17 @@ Glorifiez-moi, mon Père, * en vous-même, de la gloire que j’ai eue en vous a
 
 [Responsory5]
 @Tempora/Quad6-0:Responsory6:s/ qui cherchent mon âme//g
+
+[Lectio9]
+@Tempora/Quad6-0:Lectio7:s/ Sur cette montagne.*//s
+
+[Lectio10]
+@Tempora/Quad6-0:Lectio7:s/.* (Sur cette montagne)/$1/s s/$/~/
+@Tempora/Quad6-0:Lectio8:s/ L’ânon était donc.*//s
+
+[Lectio11]
+@Tempora/Quad6-0:Lectio8:s/.* (L’ânon était donc)/$1/s s/$/~/
+@Tempora/Quad6-0:Lectio9:s/ Nous lisons dans saint Matthieu.*//s
+
+[Lectio12]
+@Tempora/Quad6-0:Lectio9:s/.* (Nous lisons dans saint Matthieu)/$1/s

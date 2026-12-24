@@ -1,0 +1,14 @@
+[Lectio9]
+@Sancti/07-25:Lectio7:s/ Qu’ils n’aient rien.*//s
+(sed rubrica cisterciensis)
+@Sancti/07-25:Lectio7:s/ « Nous voudrions.*//s
+
+[Lectio10]
+@Sancti/07-25:Lectio7:s/.* (Qu’ils n’aient rien)/$1/s s/$/~/
+@Sancti/07-25:Lectio8:s/ Or, ce qu’ils voulaient.*//s
+(sed rubrica cisterciensis)
+@Sancti/07-25:Lectio7:s/.* (« Nous voudrions)/$1/s s/$/~/
+@Sancti/07-25:Lectio8:s/ Or, ce qu’ils voulaient.*//s
+
+[Lectio11]
+@Sancti/07-25:Lectio8:s/.* (Or, ce qu’ils voulaient)/$1/s

@@ -1,2 +1,16 @@
 [Invit]
 Je vous salue, Marie, pleine de grâce, le Seigneur est avec vous. * Vous êtes bénie entre les femmes.
+
+[Lectio9]
+@Sancti/07-02:Lectio7:s/ Distinguez bien tout.*//s
+
+[Lectio10]
+@Sancti/07-02:Lectio7:s/.* (Distinguez bien tout)/$1/s s/ Jean tressaillit. Élisabeth.*//s
+
+[Lectio11]
+@Sancti/07-02:Lectio7:s/.* (Jean tressaillit. Élisabeth)/$1/s s/$/~/
+@Sancti/07-02:Lectio8:s/ « Or, Marie demeura.*//s
+
+[Lectio12]
+@Sancti/07-02:Lectio8:s/.* (« Or, Marie demeura)/$1/s s/$/~/
+@Sancti/07-02:Lectio9:s/ C’est ainsi que le Précurseur.*//s

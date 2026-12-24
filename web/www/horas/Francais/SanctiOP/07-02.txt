@@ -1,0 +1,10 @@
+[Lectio7]
+@Sancti/07-02:Lectio7:s/ Élisabeth et Marie s’entretiennent.*//s
+
+[Lectio8]
+@Sancti/07-02:Lectio7:s/.* (Élisabeth et Marie s’entretiennent)/$1/s s/$/~/
+@Sancti/07-02:Lectio8:s/ « Or, Marie demeura.*//s
+
+[Lectio9]
+@Sancti/07-02:Lectio8:s/.* (« Or, Marie demeura)/$1/s s/$/~/
+@Sancti/07-02:Lectio9

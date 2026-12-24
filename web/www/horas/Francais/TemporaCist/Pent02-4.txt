@@ -1,0 +1,12 @@
+[Lectio9]
+@Tempora/Pent02-4:Lectio7:s/ On trouve une comparaison.*//s
+
+[Lectio10]
+@Tempora/Pent02-4:Lectio7:s/.* (On trouve une comparaison)/$1/s
+
+[Lectio11]
+@Tempora/Pent02-4:Lectio8:s/ Toi qui parles ainsi.*//s
+
+[Lectio12]
+@Tempora/Pent02-4:Lectio8:s/.* (Toi qui parles ainsi)/$1/s s/$/~/
+@Tempora/Pent02-4:Lectio9:s/ Car le Christ.*//s

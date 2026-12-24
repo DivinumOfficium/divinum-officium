@@ -1,0 +1,9 @@
+[Lectio9]
+@Commune/C1a:Lectio7:s/ Car, à proprement parler.*//s
+
+[Lectio10]
+@Commune/C1a:Lectio7:s/.* (Car, à proprement parler)/$1/s s/$/~/
+@Commune/C1a:Lectio8:s/ C’est avec raison.*//s
+
+[Lectio11]
+@Commune/C1a:Lectio8:s/.* (C’est avec raison)/$1/s

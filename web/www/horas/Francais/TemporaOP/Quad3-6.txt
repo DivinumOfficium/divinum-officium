@@ -1,0 +1,9 @@
+[Lectio1]
+@Tempora/Quad3-6:Lectio1:s/ Remarquez maintenant.*//s
+
+[Lectio2]
+@Tempora/Quad3-6:Lectio1:s/.* (Remarquez maintenant)/$1/s s/$/~/
+@Tempora/Quad3-6:Lectio2
+
+[Lectio3]
+@Tempora/Quad3-6:Lectio3:s/ C’est donc qu’il.*sa mansuétude[.]//s

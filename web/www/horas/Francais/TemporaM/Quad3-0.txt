@@ -1,0 +1,13 @@
+[Lectio9]
+@Tempora/Quad3-0:Lectio7:s/ Mais quelques-uns de ceux qu.*//s
+
+[Lectio10]
+@Tempora/Quad3-0:Lectio7:s/.* (Mais quelques-uns de ceux qu)/$1/s s/$/~/
+@Tempora/Quad3-0:Lectio8:s/ D’autres encore, pour le ten.*//s
+
+[Lectio11]
+@Tempora/Quad3-0:Lectio8:s/.* (D’autres encore, pour le ten)/$1/s s/$/~/
+@Tempora/Quad3-0:Lectio9:s/ Or, si tout royaume divisé c.*//s
+
+[Lectio12]
+@Tempora/Quad3-0:Lectio9:s/.* (Or, si tout royaume divisé c)/$1/s

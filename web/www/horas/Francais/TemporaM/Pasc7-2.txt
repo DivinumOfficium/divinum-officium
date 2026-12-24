@@ -1,0 +1,9 @@
+[Lectio9]
+@Tempora/Pasc7-2:Lectio1:s/ Personne ne peut avoir.*//s
+
+[Lectio10]
+@Tempora/Pasc7-2:Lectio1:s/.* (Personne ne peut avoir)/$1/s s/$/~/
+@Tempora/Pasc7-2:Lectio2:s/ Il s’est trouvé des philosophes.*//s
+
+[Lectio11]
+@Tempora/Pasc7-2:Lectio2:s/.* (Il s’est trouvé des philosophes)/$1/s

@@ -1,0 +1,11 @@
+[Lectio9]
+@Sancti/01-18:Lectio7:s/ Mais Pierre avait.*//s
+
+[Lectio10]
+@Sancti/01-18:Lectio7:s/.* (Mais Pierre avait)/$1/s
+
+[Lectio11]
+@Sancti/01-18:Lectio8:s/ : sous la désignation.*/./s
+
+[Lectio12]
+@Sancti/01-18:Lectio8:s/.* sous la désignation/Sous la désignation/s

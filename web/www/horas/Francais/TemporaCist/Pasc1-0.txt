@@ -1,0 +1,11 @@
+[Lectio9]
+@Tempora/Pasc1-0:Lectio7:s/ Quant à ces œuvres.*//s
+
+[Lectio10]
+@Tempora/Pasc1-0:Lectio7:s/.* (Quant à ces œuvres)/$1/s
+
+[Lectio11]
+@Tempora/Pasc1-0:Lectio8:s/ Cependant, d’une manière.*//s
+
+[Lectio12]
+@Tempora/Pasc1-0:Lectio8:s/.* (Cependant, d’une manière)/$1/s

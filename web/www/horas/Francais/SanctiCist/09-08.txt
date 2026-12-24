@@ -1,0 +1,9 @@
+[Lectio9]
+@Sancti/09-08:Lectio7:s/ « Fils de David.*//s
+
+[Lectio10]
+@Sancti/09-08:Lectio7:s/.* (« Fils de David)/$1/s s/$/~/
+@Sancti/09-08:Lectio8:s/ « De Thamar.*//s
+
+[Lectio11]
+@Sancti/09-08:Lectio8:s/.* (« De Thamar)/$1/s

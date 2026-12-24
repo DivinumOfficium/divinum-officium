@@ -1,0 +1,5 @@
+[Lectio9]
+@Sancti/10-07:Lectio7:s/ Ève a été l’épine, en.*//s
+
+[Lectio10]
+@Sancti/10-07:Lectio7:s/.* (Ève a été l’épine, en)/$1/s

@@ -1,0 +1,12 @@
+[Lectio9]
+@Tempora/Quad5-0:Lectio7:s/ Si donc celui qui.*//s
+
+[Lectio10]
+@Tempora/Quad5-0:Lectio7:s/.* (Si donc celui qui)/$1/s s/$/~/
+@Tempora/Quad5-0:Lectio8:s/ Il y en a quelques-uns.*//s
+
+[Lectio11]
+@Tempora/Quad5-0:Lectio8:s/.* (Il y en a quelques-uns)/$1/s
+
+[Lectio12]
+@Tempora/Quad5-0:Lectio9:s/ Le mot Samaritain.*//s

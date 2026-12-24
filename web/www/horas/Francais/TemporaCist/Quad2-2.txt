@@ -1,0 +1,9 @@
+[Lectio1]
+@Tempora/Quad2-2:Lectio1:s/ Or, quand Jésus.*//s
+
+[Lectio2]
+@Tempora/Quad2-2:Lectio1:s/.* (Or, quand Jésus)/$1/s s/$/~/
+@Tempora/Quad2-2:Lectio2:s/ Mais il faut noter.*//s
+
+[Lectio3]
+@Tempora/Quad2-2:Lectio2:s/.* (Mais il faut noter)/$1/s

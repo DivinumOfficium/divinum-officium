@@ -1,0 +1,10 @@
+[Lectio1]
+@Tempora/Pasc7-4:Lectio1:s/ Aux prédicateurs de l’Évangile.*//s
+
+[Lectio2]
+@Tempora/Pasc7-4:Lectio1:s/.* (Aux prédicateurs de l’Évangile)/$1/s s/$/~/
+@Tempora/Pasc7-4:Lectio2:s/ Ce n’est pas sans raison.*//s
+
+[Lectio3]
+@Tempora/Pasc7-4:Lectio2:s/.* (Ce n’est pas sans raison)/$1/s s/$/~/
+@Tempora/Pasc7-4:Lectio3:s/ En effet, y a-t-il.*//s

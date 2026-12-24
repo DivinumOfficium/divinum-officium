@@ -1,0 +1,12 @@
+[Lectio9]
+@Sancti/05-03:Lectio7:s/ Nicodème avait donc.*//s
+
+[Lectio10]
+@Sancti/05-03:Lectio7:s/.* Nicodème avait donc/Nicodème avait donc/s s/$/~/
+@Sancti/05-03:Lectio8:s/ Jésus lui répondit.*//s
+
+[Lectio11]
+@Sancti/05-03:Lectio8:s/.* Jésus lui répondit/Jésus lui répondit/s
+
+[Lectio12]
+@SanctiM/05-03:Lectio12

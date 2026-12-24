@@ -1,2 +1,23 @@
 [Ant 1]
 Tous apprirent, * de Dan jusqu’à Bersabée, que Samuel était fidèle prophète du Seigneur.
+
+[Lectio2]
+@Tempora/Pent01-1:Lectio2:s/, et Anne se mettait.*/./s
+
+[Lectio9]
+@Tempora/Pent02-0:Lectio7:s/ Dans celles-là, le désir pla.*//s
+
+[Lectio10]
+@Tempora/Pent02-0:Lectio7:s/.* (Dans celles-là, le désir pla)/$1/s s/$/~/
+@Tempora/Pent02-0:Lectio8:s/ Aussi le Psalmiste nous en a.*//s
+
+[Lectio11]
+@Tempora/Pent02-0:Lectio8:s/.* (Aussi le Psalmiste nous en a)/$1/s
+
+[Lectio3]
+!1 S 1:7-9
+@Tempora/Pent01-1:Lectio2:5-6 s/7 .*et Anne se mettait/7 Et Anne se mettait/
+@Tempora/Pent01-1:Lectio3:2 s/, et tandis que.*/./
+
+[Lectio4]
+@Tempora/Pent01-1:Lectio3:2-4 s/9 .*et tandis que/9 Et tandis que/

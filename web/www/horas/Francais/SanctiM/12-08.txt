@@ -1,0 +1,9 @@
+[Lectio9]
+@Sancti/12-08:Lectio7:s/ Salut, édifice.*//s
+
+[Lectio10]
+@Sancti/12-08:Lectio7:s/.* (Salut, édifice)/$1/s s/$/~/
+@Sancti/12-08:Lectio8:s/, ô Vierge très pure.*/./s
+
+[Lectio11]
+@Sancti/12-08:Lectio8:s/.* ô Vierge très pure/Ô Vierge très pure/s
