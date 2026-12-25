@@ -7,3 +7,122 @@
 
 [Lectio11]
 @Sancti/07-22:Lectio8:s/.* (La voyant donc)/$1/s
+
+[Officium]
+Sainte Marie-Madeleine, Pénitente, patronne du monastère
+
+[Ant Vespera]
+Marie * oignit les pieds de Jésus et les essuya avec ses cheveux, et la maison fut remplie de l’odeur du parfum.;;109
+Pourquoi faites-vous de la peine * à cette femme ? C’est une bonne œuvre qu’elle a faite à Mon égard.;;112
+En répandant * ce parfum sur Mon corps, cette femme l’a fait pour Ma sépulture.;;121
+On racontera * ce qu’a fait cette femme, de génération en génération.;;126
+
+[Responsory Vespera]
+@Tempora/Pasc0-4:Responsory1
+&Gloria1
+@Tempora/Pasc0-4:Responsory1:4
+
+[HymnusM Vespera]
+v. Louez, ô notre mère l’Église,
+La clémence du Christ,
+Qui purifie des sept vices
+Par la grâce aux sept dons.
+_
+Marie, sœur de Lazare,
+Qui commit tant de fautes,
+Du gouffre même de l’enfer
+Revient au seuil de la vie.
+_
+Malade, elle court au médecin,
+Portant un vase de parfums,
+Et de ses maux si nombreux
+La parole du médecin la guérit.
+_
+L’onction d’un cœur contrit,
+Avec le torrent de ses larmes
+Et les œuvres de sa piété,
+Délivre la pécheresse de sa faute.
+_
+Elle voit Jésus qui Se lève
+Victorieux du séjour des morts.
+Elle mérite la première cette joie,
+Elle qui brûlait d’amour plus que les autres.
+_
+Gloire au Dieu unique
+Pour les dons multiples de Sa grâce,
+Lui qui remet les fautes des pécheurs
+Et leur accorde des récompenses.
+Ainsi soit-il.
+
+[Versum 1]
+V. Ses nombreux péchés lui sont remis.
+R. Parce qu’elle a beaucoup aimé.
+
+[Ant 1]
+En ces jours-là, * une femme qui était pécheresse dans la ville, ayant appris que Jésus était à table dans la maison de Simon le lépreux, apporta un vase d’albâtre plein de parfum. Se tenant derrière le Seigneur Jésus, à Ses pieds, elle se mit à les arroser de ses larmes et les essuyait avec ses cheveux. Elle baisait Ses pieds et les oignait de parfum.
+
+[Ant4]
+Tandis que je pleurais * auprès du tombeau, j’ai vu mon Seigneur, alléluia.
+
+[Ant Laudes]
+@Tempora/Pasc0-4:Ant 2
+@Tempora/Pasc1-4:Ant 2
+@Tempora/Pasc0-4:Ant 3
+@:Ant4
+@:Ant Nona
+
+[Capitulum Laudes]
+!Ct 3:1-2
+v. Sur ma couche, pendant les nuits, j’ai cherché celui que mon âme aime. Je l’ai cherché et je ne l’ai point trouvé. Je me lèverai et je parcourrai la ville. Par les rues et les places, je chercherai celui que mon âme aime.
+$Deo gratias
+
+[Responsory Laudes]
+R.br. Ils lui sont remis, * ses nombreux péchés.
+R. Ils lui sont remis, * ses nombreux péchés.
+V. Parce qu’elle a beaucoup aimé.
+R. Ses nombreux péchés.
+&Gloria1
+R. Ils lui sont remis, * ses nombreux péchés.
+
+[Versum 2]
+V. Ne pleurez pas, Marie.
+R. Le Seigneur est ressuscité.
+
+[Ant 2]
+@Tempora/Pasc1-1:Ant 2
+
+[Responsory TertiaM]
+V. Ses nombreux péchés lui sont remis.
+R. Parce qu’elle a beaucoup aimé.
+
+[Capitulum Sexta]
+!Ct 3:3-4
+v. Avez-vous vu celui que mon âme aime ? À peine les avais-je dépassés que j’ai trouvé celui que mon âme aime. Je l’ai saisi et je ne le laisserai point aller.
+$Deo gratias
+
+[Responsory SextaM]
+V. Marie a choisi la meilleure part.
+R. Qui ne lui sera jamais ôtée.
+
+[Ant Nona]
+Marie vint * annoncer aux disciples : J’ai vu le Seigneur, alléluia.
+
+[Capitulum Nona]
+!Ct 8:6
+v. Mets-moi comme un sceau sur ton cœur, comme un sceau sur ton bras, car l’amour est fort comme la mort, la jalousie inflexible comme l’enfer. Ses lampes sont des lampes de feu et de flammes.
+$Deo gratias
+
+[Ant Vespera 3]
+@Tempora/Pasc0-4:Ant 2
+@Tempora/Pasc1-4:Ant 2:s/$/;;112/
+@Tempora/Pasc0-4:Ant 3:s/$/;;121/
+@:Ant Nona:s/$/;;126/
+
+[Versum 3]
+@:Versum 2
+
+[Ant 3]
+@Sancti/07-22:Ant 3
+
+[Ant Matutinum 3N]
+@CommuneM/C7:Ant Matutinum 3N
