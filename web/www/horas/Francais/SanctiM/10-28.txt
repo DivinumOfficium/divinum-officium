@@ -1,0 +1,9 @@
+[Lectio9]
+@Sancti/10-28:Lectio7:s/ Et quant à la parole ajoutée.*//s
+
+[Lectio10]
+@Sancti/10-28:Lectio7:s/.* (Et quant à la parole ajoutée)/$1/s s/$/~/
+@Sancti/10-28:Lectio8:s/ Voilà notre fruit.*//s
+
+[Lectio11]
+@Sancti/10-28:Lectio8:s/.* (Voilà notre fruit)/$1/s

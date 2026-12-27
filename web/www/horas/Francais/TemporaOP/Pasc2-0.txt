@@ -1,0 +1,10 @@
+[Lectio1]
+@Tempora/Pasc2-0:Lectio7:s/ Il a fait ce qu’il.*//s
+
+[Lectio2]
+@Tempora/Pasc2-0:Lectio7:s/.* (Il a fait ce qu’il)/$1/s s/$/~/
+@Tempora/Pasc2-0:Lectio8:s/ Mais puisque l’âme.*//s
+
+[Lectio3]
+@Tempora/Pasc2-0:Lectio8:s/.* (Mais puisque l’âme)/$1/s s/$/~/
+@Tempora/Pasc2-0:Lectio9:s/ On n’appelle point.*//s

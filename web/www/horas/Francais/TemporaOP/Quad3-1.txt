@@ -1,0 +1,9 @@
+[Lectio1]
+@Tempora/Quad3-1:Lectio1:s/ En effet, les actes humains.*//s
+
+[Lectio2]
+@Tempora/Quad3-1:Lectio1:s/.* (En effet, les actes humains)/$1/s s/$/~/
+@Tempora/Quad3-1:Lectio2:s/ « Je vous le dis.*//s
+
+[Lectio3]
+@Tempora/Quad3-1:Lectio3:s/ Nous avons dit.*//s

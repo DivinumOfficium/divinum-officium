@@ -1,0 +1,5 @@
+[Lectio9]
+@Tempora/Pent09-0:Lectio7:s/ Et ces paroles aussi.*//s
+
+[Lectio10]
+@Tempora/Pent09-0:Lectio7:s/.* (Et ces paroles aussi)/$1/s

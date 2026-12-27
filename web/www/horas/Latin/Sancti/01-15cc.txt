@@ -32,3 +32,8 @@ Mauri
 
 [Ant 2]
 @Commune/C5:Ant 1
+(sed rubrica praedicatorum)
+@Commune/C5:Ant Vespera:4
+
+[Versum 2] (rubrica praedicatorum)
+@SanctiOP/04-28OP:Versum 2:s/, \S+\././g

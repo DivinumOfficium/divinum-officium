@@ -1,0 +1,9 @@
+[Lectio9]
+@Tempora/Epi6-0:Lectio7:s/ Dans cet homme.*//s
+
+[Lectio10]
+@Tempora/Epi6-0:Lectio7:s/.* (Dans cet homme)/$1/s s/$/~/
+@Tempora/Epi6-0:Lectio8:s/ Parmi tous les enseignements.*//s
+
+[Lectio11]
+@Tempora/Epi6-0:Lectio8:s/.* (Parmi tous les enseignements)/$1/s

@@ -1,0 +1,9 @@
+[Lectio1]
+@Tempora/Quad6-1:Lectio1:s/ « Or Marie ».*//s
+
+[Lectio2]
+@Tempora/Quad6-1:Lectio1:s/.* (« Or Marie »)/$1/s s/$/~/
+@Tempora/Quad6-1:Lectio2:s/ C’était aussi un parfum.*//s
+
+[Lectio3]
+@Tempora/Quad6-1:Lectio2:s/.* (C’était aussi un parfum)/$1/s s/ Peut-être que, sur la terre.*//s

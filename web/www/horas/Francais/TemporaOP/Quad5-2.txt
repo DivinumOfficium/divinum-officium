@@ -1,0 +1,6 @@
+[Lectio1]
+@Tempora/Quad5-2:Lectio1:s/, celui qui a fait l’homme.*/./s
+
+[Lectio2]
+@Tempora/Quad5-2:Lectio1:s/.* celui qui a fait l’homme/Celui qui a fait l’homme/s s/$/~/
+@Tempora/Quad5-2:Lectio2

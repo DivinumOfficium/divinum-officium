@@ -1,0 +1,19 @@
+[Lectio9]
+@Sancti/12-27:Lectio7:s/ ; l’une évite le mal.*/./s
+
+[Lectio10]
+@Sancti/12-27:Lectio7:s/.* l’une évite le mal/L’une évite le mal/s s/$/~/
+@Sancti/12-27:Lectio8:s/ L’une est accablée.*//s
+
+[Lectio11]
+@Sancti/12-27:Lectio8:s/.* (L’une est accablée)/$1/s s/$/~/
+@Sancti/12-27:Lectio9:s/ ; celle-là s’écoule.*/./s
+
+[Lectio12]
+@Sancti/12-27:Lectio9:s/.* celle-là s’écoule/Celle-là s’écoule/s
+
+[Responsory11]
+R. Vierge, il fut choisi par le Seigneur et aimé plus que les autres. † Reposant sur sa poitrine, il puisa les flots de l’Évangile à la source même du Cœur sacré du Seigneur et répandit la grâce de la parole de Dieu
+* Dans le monde entier.
+V. Tel un des fleuves du paradis, l’Évangéliste Jean répandit la grâce de la parole de Dieu
+R. Dans le monde entier.

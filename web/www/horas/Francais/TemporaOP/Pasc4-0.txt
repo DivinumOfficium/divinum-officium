@@ -1,0 +1,10 @@
+[Lectio1]
+@Tempora/Pasc4-0:Lectio7:s/, au terme de laquelle.*/./s
+
+[Lectio2]
+@Tempora/Pasc4-0:Lectio7:s/.* au terme de laquelle/La Cène achevée/s s/$/~/
+@Tempora/Pasc4-0:Lectio8:s/ Mais que penser.*//s
+
+[Lectio3]
+@Tempora/Pasc4-0:Lectio8:s/.* (Mais que penser)/$1/s s/$/~/
+@Tempora/Pasc4-0:Lectio9:s/ Ce consolateur.*//s

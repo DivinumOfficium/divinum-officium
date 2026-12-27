@@ -13,3 +13,69 @@ R. Et il fleurira pour l’éternité devant le Seigneur.
 
 [Lectio7 in 2 loco]
 @Commune/C4:Lectio5 in 2 loco: s/.*A combien/A combien/
+
+[Lectio9]
+@Commune/C4:Lectio7:s/ Voilà cet homme qui part en.*//s
+
+[Lectio10]
+@Commune/C4:Lectio7:s/.* (Voilà cet homme qui part en)/$1/s s/$/~/
+@Commune/C4:Lectio8:s/ Mais cet homme, partant pour.*//s
+
+[Lectio11]
+@Commune/C4:Lectio8:s/.* (Mais cet homme, partant pour)/$1/s
+
+[AntMatutinumM]
+Le Seigneur est juste * et il a aimé la justice : son visage a contemplé l’équité.;;10
+Le Seigneur l’a connu * dans ses bénédictions, et il a trouvé grâce aux yeux du Seigneur.;;95
+Dans sa foi * et sa douceur, le Seigneur l’a sanctifié et lui a montré sa gloire.;;96
+Le juste * germera comme le lis et il fleurira éternellement devant le Seigneur.;;97
+Que vos reins * soient ceints, et les lampes allumées dans vos mains.;;256;257;258
+
+[Responsory4]
+R. Voici un véritable Israélite en qui il ne s’est point trouvé de fraude : † mis à l’épreuve, il a été reconnu grand prêtre
+* Selon l’ordre de Melchisédech.
+V. Le Seigneur a établi avec lui une alliance éternelle, † et lui a donné le souverain sacerdoce.
+R. Selon l’ordre de Melchisédech.
+
+[Responsory8]
+R. Le Seigneur a conduit le juste par les voies droites, † il lui a montré le royaume de Dieu et lui a donné la science des choses saintes ;
+* Il l’a honoré dans ses travaux.
+V. Il l’a protégé contre ses ennemis et l’a défendu contre les séducteurs.
+R. Il l’a honoré dans ses travaux.
+
+[Responsory11]
+R. Il est juste que les hommes gardent la mémoire de ce saint qui est entré dans la joie des anges ; † car, durant ce pèlerinage, il n’était ici-bas que de corps, tandis que par la pensée et le désir
+* Il habitait cette éternelle patrie.
+V. Délivré des liens de la chair, il a rendu à son Seigneur le double du talent qui lui avait été confié.
+R. Il habitait cette éternelle patrie.
+
+[Responsory12]
+R. Le Seigneur vous a choisi pour être son prêtre,
+* Afin de lui offrir une hostie de louange.
+V. Immolez à Dieu un sacrifice de louange, et rendez au Très-Haut vos vœux.
+R. Afin de lui offrir une hostie de louange.
+
+[Lectio2]
+!1 Tm 3:5-9
+@Commune/C4:Lectio1:7-9
+8 Que les diacres de même soient chastes, sans duplicité dans leurs paroles, peu adonnés au vin, ne recherchant pas de gain honteux,
+9 Gardant le mystère de la foi dans une conscience pure.
+
+[Lectio9 in 2 loco]
+Lecture du saint Évangile selon saint Matthieu
+!Mt 24:42-47
+En ce temps-là, Jésus dit à Ses disciples : Veillez, car vous ne savez pas à quelle heure votre Seigneur viendra. Et le reste.
+_
+Homélie de saint Hilaire, Évêque
+!Commentaire sur S. Matthieu, fin du chapitre 26
+Pour nous faire comprendre l’utilité du silence qui tient caché à tous le jour de Son avènement, le Seigneur nous avertit de veiller à cause de la venue du voleur et de nous appliquer, par une prière assidue, à toutes les œuvres qu’Il nous commande. Il montre en effet que le voleur est le diable, toujours en éveil pour nous dépouiller, guettant les demeures de nos corps afin de les percer des traits de ses ruses et de ses séductions lorsque nous nous abandonnons à l’insouciance et au sommeil. Il nous faut donc être prêts, afin que l’incertitude du jour tienne en éveil notre attente vigilante.
+
+[Lectio10 in 2 loco]
+!Chapitre 27
+Quel est donc le serviteur fidèle et prudent que le Seigneur a établi sur sa famille ? Bien qu’en général, il nous exhorte à une vigilance incessante, il confie spécialement aux princes du peuple, c’est-à-dire aux évêques, le souci de son avènement. En effet, il désigne ce serviteur fidèle et prudent comme étant le préposé de la famille, qui veille aux intérêts et aux avantages du peuple qui lui a été confié.
+
+[Lectio11 in 2 loco]
+Si ce serviteur écoute la parole et obéit aux commandements, si, par un enseignement opportun et vrai, il affermit les faibles, réunit ce qui est brisé, redresse ce qui est dévié et distribue à la famille dont il a la charge la parole de vie pour nourriture d’éternité, et si le Seigneur le trouve occupé sans relâche à ces œuvres, il recevra de Lui la gloire comme un dispensateur fidèle et un intendant utile. Il sera établi sur tous Ses biens, c’est-à-dire placé dans la gloire de Dieu, car il n’est rien au-delà qui soit meilleur.
+
+[Lectio12 in 2 loco]
+@Commune/C4:Lectio9 in 2 loco

@@ -1,0 +1,13 @@
+[Lectio9]
+@Tempora/Pent12-0:Lectio7:s/ Isaïe aussi et Michée et bie.*//s
+
+[Lectio10]
+@Tempora/Pent12-0:Lectio7:s/.* (Isaïe aussi et Michée et bie)/$1/s s/$/~/
+@Tempora/Pent12-0:Lectio8:s/ Ceux que Luc désigne lorsqu’.*//s
+
+[Lectio11]
+@Tempora/Pent12-0:Lectio8:s/.* (Ceux que Luc désigne lorsqu’)/$1/s s/$/~/
+@Tempora/Pent12-0:Lectio9:s/ Il me semble que ce docteur.*//s
+
+[Lectio12]
+@Tempora/Pent12-0:Lectio9:s/.* (Il me semble que ce docteur)/$1/s

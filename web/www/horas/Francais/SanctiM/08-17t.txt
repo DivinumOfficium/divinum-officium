@@ -1,0 +1,9 @@
+[Lectio9]
+@Sancti/08-17t:Lectio7:s/ Si donc nous voulons.*//s
+
+[Lectio10]
+@Sancti/08-17t:Lectio7:s/.* (Si donc nous voulons)/$1/s s/$/~/
+@Sancti/08-17t:Lectio8:s/ On dirait que ces paroles.*//s
+
+[Lectio11]
+@Sancti/08-17t:Lectio8:s/.* (On dirait que ces paroles)/$1/s

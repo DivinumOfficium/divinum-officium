@@ -1,0 +1,5 @@
+[Lectio9]
+@Tempora/Pasc2-3:Lectio7:s/ C’était un antique usage.*//s
+
+[Lectio10]
+@Tempora/Pasc2-3:Lectio7:s/.* (C’était un antique usage)/$1/s

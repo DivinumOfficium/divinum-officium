@@ -1,0 +1,10 @@
+[Lectio1]
+@Tempora/Quad2-4:Lectio1:s/, car, par la blessure.*/./s
+
+[Lectio2]
+@Tempora/Quad2-4:Lectio1:s/.* car, par la blessure/Car, par la blessure/s s/$/~/
+@Tempora/Quad2-4:Lectio2:s/ De plus, Lazare.*//s
+
+[Lectio3]
+@Tempora/Quad2-4:Lectio2:s/.* (De plus, Lazare)/$1/s s/$/~/
+@Tempora/Quad2-4:Lectio3:s/ Au contraire, pour le pauvre.*//s

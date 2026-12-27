@@ -1,0 +1,12 @@
+[Lectio1]
+@Tempora/Pent05-3:Lectio1:1
+@Tempora/Pent05-3:Lectio3:1-4 s/ Ils donnèrent l’onction.*//s
+
+[Lectio2]
+!2 S 5:3-6
+@Tempora/Pent05-3:Lectio3:4-7 s/.* Ils donnèrent l’onction/3 Ils donnèrent l’onction/ s/ Ils dirent à David.*//s
+
+[Lectio3]
+!2 S 5:6-8
+@Tempora/Pent05-3:Lectio3:7-8 s/.* Ils dirent à David/6 Ils dirent à David/
+8 Ce jour-là, David avait promis une récompense à celui qui frapperait les Jébuséens, atteindrait les conduits des eaux et écarterait les aveugles et les boiteux qui haïssaient David. De là vient ce proverbe : « L’aveugle et le boiteux n’entreront pas dans le temple. »

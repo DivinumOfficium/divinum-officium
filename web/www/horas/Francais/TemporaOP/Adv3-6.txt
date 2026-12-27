@@ -1,0 +1,10 @@
+[Lectio1]
+@Tempora/Adv3-6:Lectio1:s/ La Gentilité.*//s
+
+[Lectio2]
+@Tempora/Adv3-6:Lectio1:s/.* (La Gentilité)/$1/s s/$/~/
+@Tempora/Adv3-6:Lectio2:s/ C’est aussi avec raison.*//s
+
+[Lectio3]
+@Tempora/Adv3-6:Lectio2:s/.* (C’est aussi avec raison)/$1/s s/$/~/
+@Tempora/Adv3-6:Lectio3:s/ Il est évident.*//s

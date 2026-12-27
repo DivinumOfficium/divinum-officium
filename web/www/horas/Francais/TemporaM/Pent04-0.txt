@@ -1,0 +1,13 @@
+[Lectio9]
+@Tempora/Pent04-0:Lectio7:s/ Dans le premier cas.*//s
+(sed rubrica cisterciensis)
+@Tempora/Pent04-0:Lectio7:s/ Les poissons figurent.*//s
+
+[Lectio10]
+@Tempora/Pent04-0:Lectio7:s/.* (Dans le premier cas)/$1/s s/$/~/
+(sed rubrica cisterciensis)
+@Tempora/Pent04-0:Lectio7:s/.* (Les poissons figurent)/$1/s s/$/~/
+@Tempora/Pent04-0:Lectio8:s/ Et pendant que les autres disciples.*//s
+
+[Lectio11]
+@Tempora/Pent04-0:Lectio8:s/.* (Et pendant que les autres disciples)/$1/s

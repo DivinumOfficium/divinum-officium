@@ -1,0 +1,6 @@
+[Lectio2]
+@Tempora/Quadp3-1:Lectio1:7-8
+@Tempora/Quadp3-1:Lectio2:2 s/ En ce temps-là.*//s
+
+[Lectio3]
+@Tempora/Quadp3-1:Lectio2:2-4 s/7 .* En ce temps-là/7 En ce temps-là/

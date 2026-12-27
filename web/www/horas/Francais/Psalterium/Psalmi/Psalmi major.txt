@@ -378,6 +378,11 @@ Donnez magnificence * à notre Dieu.;;226(1-32)
 ;;226(33-65)
 Avec des cymbales * retentissantes, louez Dieu.;;148;149;150
 
+[Monastic Laudes] (feria 7)
+@:Monastic Laudes 7
+(sed rubrica 1963 nisi rubrica Barroux)
+@:Monastic Laudes 7: s/-32/-7/ s/33/8/ s/65/27/
+
 [Cistercian Laudes]
 @:Monastic Laudes:1
 @:Monastic Laudes:2-5 s/.*;;/;;/gm

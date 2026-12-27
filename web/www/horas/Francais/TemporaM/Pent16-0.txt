@@ -1,0 +1,9 @@
+[Lectio9]
+@Tempora/Pent16-0:Lectio7:s/ Cette leçon d’humilité.*//s
+
+[Lectio10]
+@Tempora/Pent16-0:Lectio7:s/.* (Cette leçon d’humilité)/$1/s s/$/~/
+@Tempora/Pent16-0:Lectio8:s/, ni par celui qui s’est acheté des bœufs.*/./s
+
+[Lectio11]
+@Tempora/Pent16-0:Lectio8:s/.* ni par celui qui s’est acheté des bœufs/Ni par celui qui s’est acheté des bœufs/s

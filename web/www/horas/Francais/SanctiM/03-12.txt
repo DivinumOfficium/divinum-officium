@@ -1,0 +1,106 @@
+[Lectio9] (nisi rubrica tridentina)
+@Sancti/03-12:Lectio7:s/ Eh bien, elle demeure.*//s
+
+[Lectio10] (nisi rubrica tridentina)
+@Sancti/03-12:Lectio7:s/.* (Eh bien, elle demeure)/$1/s s/$/~/
+@Sancti/03-12:Lectio8:s/ C’est ainsi, mes bien-aimés.*//s
+
+[Lectio11] (nisi rubrica tridentina)
+@Sancti/03-12:Lectio8:s/.* (C’est ainsi, mes bien-aimés)/$1/s s/$/~/
+@Sancti/03-12:Lectio9:s/ Vous êtes, comme dit l’Apôtre.*//s
+
+[Lectio12] (nisi rubrica tridentina)
+@Sancti/03-12:Lectio9:s/.* (Vous êtes, comme dit l’Apôtre)/$1/s
+
+[Hymnus Vespera]
+v. Jadis apôtre des Anglais,
+aujourd’hui associé aux anges,
+Grégoire, comme autrefois les païens,
+secourez maintenant les fidèles.
+_
+Vous dédaignez les grandes richesses
+et toute la gloire du monde,
+pour suivre, pauvre vous-même,
+Jésus, votre chef, qui s’est fait pauvre.
+_
+Sous les traits d’un naufragé indigent,
+un ange vous demande l’aumône.
+Après lui avoir donné deux fois,
+vous lui offrez encore un vase d’argent.
+_
+Dès lors, le Christ vous met
+à la tête de son Église.
+Ainsi vous accédez au siège de Pierre,
+dont vous suivez aussi l’exemple.
+_
+Ô pontife insigne,
+lumière et honneur de l’Église,
+n’abandonnez pas dans les périls
+ceux que vous instruisez par tant de préceptes.
+_
+Louange au Père qui n’est pas engendré,
+honneur au Fils unique,
+souveraine majesté à l’Esprit
+qui leur est égal à tous deux.
+Amen.
+
+[Hymnus Laudes]
+v. De vos lèvres découle un miel
+qui adoucit les cœurs ;
+votre parole surpasse
+la vertu des aromates les plus suaves.
+_
+Vous expliquez admirablement
+les énigmes mystiques de l’Écriture sainte ;
+la Vérité elle-même vous enseigne
+les mystères de la contemplation.
+_
+Vous qui avez reçu à la fois
+la charge et la gloire des Apôtres,
+délivrez-nous des liens du péché,
+rendez-nous les demeures célestes.
+_
+Ô pontife insigne,
+lumière et honneur de l’Église,
+n’abandonnez pas dans les périls
+ceux que vous instruisez par tant de préceptes.
+_
+Louange au Père qui n’est pas engendré,
+honneur au Fils unique,
+souveraine majesté à l’Esprit
+qui leur est égal à tous deux.
+Amen.
+
+[Capitulum Laudes]
+!Si 50:1
+v. Voici le grand prêtre qui, de son vivant, soutint la maison du Seigneur et, en ses jours, fortifia le temple.
+$Deo gratias
+
+[Capitulum Sexta]
+!Si 47:11-12
+v. Il plaça les chantres devant l’autel et fit entendre par leurs voix de suaves mélodies. Il donna de l’éclat aux solennités et embellit les fêtes jusqu’à la fin de sa vie.
+$Deo gratias
+
+[Capitulum Nona]
+!Si 50:4-5
+v. Il prit soin de son peuple et le préserva de la ruine. Il réussit à agrandir la ville et s’acquit de la gloire en vivant au milieu de son peuple.
+$Deo gratias
+
+[Ant Matutinum 3N]
+Ayant invité à sa table * douze pauvres, † il mérita d’avoir pour treizième convive un ange du Seigneur.
+
+[Ant 2]
+Grégoire, * regardant de jeunes Anglais, dit : Ils ont un visage d’anges et il convient que de tels enfants soient les compagnons des anges dans les cieux.
+
+[Ant Laudes]
+Le bienheureux Grégoire, * élevé sur la chaire de Pierre, justifia par ses actes son nom de Vigilant.
+Pasteur éminent, * il donna le modèle et la règle de la vie pastorale.
+Tandis qu’il dévoilait * les mystères de la sainte Écriture, une colombe plus blanche que la neige apparut.
+Serviteurs du Seigneur, * bénissez le Seigneur, votre serviteur Grégoire est monté aux cieux.
+Grégoire, * miroir des moines, père de Rome, délices du monde.
+
+[Ant Vespera 3]
+Le bienheureux Grégoire, * élevé sur la chaire de Pierre, justifia par ses actes son nom de Vigilant.
+Pasteur éminent, * il donna le modèle et la règle de la vie pastorale.;;111
+Tandis qu’il dévoilait * les mystères de la sainte Écriture, une colombe plus blanche que la neige apparut.;;112
+Grégoire, * miroir des moines, père de Rome, délices du monde.;;131

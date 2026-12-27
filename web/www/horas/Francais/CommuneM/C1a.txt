@@ -13,11 +13,11 @@
 @Commune/C1a:Lectio6:s/.*(Les faces des)/$1/s
 
 [Lectio9]
-@Commune/C1a:Lectio7:s/Car.*//s
+@Commune/C1a:Lectio7:s/ Car, à proprement parler.*//s
 
 [Lectio10]
-@Commune/C1a:Lectio7:s/.* Car/Car/s s/$/~/
-@Commune/C1a:Lectio8:s/C.*//s
+@Commune/C1a:Lectio7:s/.* (Car, à proprement parler)/$1/s s/$/~/
+@Commune/C1a:Lectio8:s/ C’est avec raison.*//s
 
 [Lectio11]
-@Commune/C1a:Lectio8:s/.* C/C/s
+@Commune/C1a:Lectio8:s/.* (C’est avec raison)/$1/s

@@ -1,0 +1,10 @@
+[Lectio1]
+@Tempora/Quad1-5:Lectio1:s/ Le nombre quarante.*//s
+
+[Lectio2]
+@Tempora/Quad1-5:Lectio1:s/.* Le nombre quarante/Le nombre quarante/s s/ Car Moïse.*//s s/$/~/
+@Tempora/Quad1-5:Lectio2:s/ et des plaisirs illicites.*/./s s/$/~/
+@Tempora/Quad1-5:Lectio3:s/.* la charité accomplit/La charité accomplit/s s/ Or, à l’égard.*//s
+
+[Lectio3]
+@Tempora/Quad1-5:Lectio3:s/.* Or, à l’égard/Or, à l’égard/s s/ C’est à juste titre.* Mais si le nombre/ Mais si le nombre/s

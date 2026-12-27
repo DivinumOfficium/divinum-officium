@@ -1,0 +1,10 @@
+[Lectio7]
+@Sancti/06-24:Lectio7:s/ En sorte que nous.*//s
+
+[Lectio8]
+@Sancti/06-24:Lectio7:s/.* (En sorte que nous)/$1/s s/$/~/
+@Sancti/06-24:Lectio8:s/ Muet qu’il était.*//s
+
+[Lectio9]
+@Sancti/06-24:Lectio8:s/.* (Muet qu’il était)/$1/s s/$/~/
+@Sancti/06-24:Lectio9:s/ Ainsi Jacob.*//s

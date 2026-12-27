@@ -1,0 +1,13 @@
+[Lectio9]
+@Tempora/Pent05-0:Lectio7:s/ C’est pourquoi le législateu.*//s
+
+[Lectio10]
+@Tempora/Pent05-0:Lectio7:s/.* (C’est pourquoi le législateu)/$1/s s/$/~/
+@Tempora/Pent05-0:Lectio8:s/ Si le trouble ressenti arrac.*//s
+
+[Lectio11]
+@Tempora/Pent05-0:Lectio8:s/.* (Si le trouble ressenti arrac)/$1/s s/$/~/
+@Tempora/Pent05-0:Lectio9:s/ En la séance de jugement, il.*//s
+
+[Lectio12]
+@Tempora/Pent05-0:Lectio9:s/.* (En la séance de jugement, il)/$1/s

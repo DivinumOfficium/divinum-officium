@@ -1245,7 +1245,7 @@ sub lectio : ScriptFunc {
 
         for ($ji = 4; $ji < 7; $ji++) {
           my $w1 = $w{"Lectio$ji"};
-          if (!$w1 || ($ji > 4 && $w1 =~ /\!/)) { last; }
+          if (!$w1 || ($ji > 4 && $w1 =~ /(?:^|\n)!/)) { last; }
           if ($lect_commem =~ /(.*?)\_/s) { $lect_commem = $1; }
           $lect_commem .= $w1;
         }
@@ -2009,7 +2009,7 @@ sub getantmatutinum {
   my @wprop = split("\n", $wprop);
 
   if (@wprop < $target) {
-    my ($wps, $cps) = getproprium('Psalmi Matutinum', $lang, $flag);
+    my ($wps, $cps) = getproprium('Psalmi Matutinum', $lang, 1);
 
     if (my (@psalms) = split(" ", $wps =~ s/\s*$//r)) {
       @wprop = map {    # insert psalm numbers if needed

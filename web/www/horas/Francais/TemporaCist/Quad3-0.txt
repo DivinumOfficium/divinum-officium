@@ -1,2 +1,27 @@
 [Invit]
 Venez, adorons le Seigneur notre Dieu : * Qui nous a faits.
+
+[Lectio9]
+@Tempora/Quad3-0:Lectio7:s/ Mais quelques-uns de ceux.*//s
+
+[Lectio10]
+@Tempora/Quad3-0:Lectio7:s/.* (Mais quelques-uns de ceux)/$1/s s/$/~/
+@Tempora/Quad3-0:Lectio8:s/ D’autres encore, pour.*//s
+
+[Lectio11]
+@Tempora/Quad3-0:Lectio8:s/.* (D’autres encore, pour)/$1/s
+
+[Lectio12]
+@Tempora/Quad3-0:Lectio9:s/ « Mais si Satan.*//s
+
+[Responsory4]
+R. Joseph fut donc emmené en Égypte et le Seigneur était avec lui.
+* Grâce à Lui, tout ce qu’il entreprenait réussissait.
+V. Car Dieu eut pitié de lui et dirigeait toutes ses œuvres.
+R. Grâce à Lui, tout ce qu’il entreprenait réussissait.
+
+[Responsory12]
+R. Notre salut est entre vos mains, Seigneur. Que votre miséricorde abaisse ses regards sur nous,
+* Afin que nous servions le roi en toute sécurité.
+V. Les Égyptiens vinrent aussi trouver Joseph, disant : Donnez-nous des vivres afin que nous puissions vivre.
+R. Afin que nous servions le roi en toute sécurité.

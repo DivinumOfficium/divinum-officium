@@ -322,12 +322,14 @@ sub specials {
 
         if ($version =~ /cist/i) {
           push(@s, '$ant Salve Regina');
-        } elsif ($dayname[0] =~ /Adv|Nat/i
+        } elsif ($dayname[0] =~ /Adv/i) {
+          push(@s, '$ant Alma Redemptoris Mater in Adventu');
+        } elsif ($dayname[0] =~ /Nat/i
           || $month == 1
           || ($month == 2 && $day < 2)
           || ($month == 2 && $day == 2 && $hora !~ /Completorium/i))
         {
-          push(@s, '$ant Alma Redemptoris Mater');
+          push(@s, '$ant Alma Redemptoris Mater post Partum');
         } elsif (($month == 2 || $month == 3 || $dayname[0] =~ /Quad/i) && $dayname[0] !~ /Pasc/i) {
           push(@s, '$ant Ave Regina caelorum');
         } elsif ($dayname[0] =~ /Pasc/) {

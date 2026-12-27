@@ -1,0 +1,8 @@
+[Lectio1]
+@Tempora/Quad1-1:Lectio1:s/ Car précisément,.*//s
+
+[Lectio2]
+@Tempora/Quad1-1:Lectio1:s/.* (Car précisément,)/$1/s
+
+[Lectio3]
+@Tempora/Quad1-1:Lectio2

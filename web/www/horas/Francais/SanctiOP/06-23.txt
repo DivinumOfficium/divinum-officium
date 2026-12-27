@@ -1,0 +1,9 @@
+[Lectio1]
+@Sancti/06-23:Lectio1:s/ C’est ainsi que la mère.*//s
+
+[Lectio2]
+@Sancti/06-23:Lectio1:s/.* (C’est ainsi que la mère)/$1/s s/$/~/
+@Sancti/06-23:Lectio2:s/ De tels ancêtres.*//s
+
+[Lectio3]
+@Sancti/06-23:Lectio2:s/.* (De tels ancêtres)/$1/s

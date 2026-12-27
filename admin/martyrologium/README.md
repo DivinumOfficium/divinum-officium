@@ -86,7 +86,9 @@ In any language file:
 
 ```
 [Key]                     the entry's text, in every version
-[Key] (rubrica 1960)      this text instead, in versions whose name has 1960
+[Key] (rubrica 196)       this text instead, in versions whose name has 196:
+                          all those under the 1960 rubrics (Rubrics 1960,
+                          Monastic 1963, Ordo Praedicatorum 1962)
                           ("aut" is "or": rubrica 1888 aut rubrica 1906)
 [Key] (rubrica 1906)      left empty: those versions print nothing here
 [Key]                     left empty next to an older version's text: later
@@ -109,8 +111,8 @@ In the Latin `[Martyrologium]` list only:
 
 ```
 @:Key                     the day has this entry, in this place
-(rubrica 1960 omittitur)  on the line under it: but not in these versions
-(rubrica 1960 dicitur)    on the line above it: only in these versions
+(rubrica 196 omittitur)   on the line under it: but not in these versions
+(rubrica 196 dicitur)     on the line above it: only in these versions
 ```
 
 ## The five things you can write

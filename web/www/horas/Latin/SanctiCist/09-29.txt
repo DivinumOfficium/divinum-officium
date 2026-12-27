@@ -32,7 +32,7 @@ Benedícite Dóminum, omnes Angeli ejus: * benedícite, minístri ejus, qui fác
 Archángeli Michaélis * interventióne suffúlti, te Dómine deprecámur, ut, quos honóre proséquimur, contingámus et mente, allelúia.
 
 [Ant Matutinum]
-@CommuneM/C8:AntMatutinumM:1 s/$/;;5/
+@CommuneM/C8:AntMatutinumM:1 s/;;\d+|$/;;5/
 @SanctiM/09-29:AntMatutinumM:2:s/98/8/
 @Sancti/09-29::3-4:s/14/10/ s/18/14/
 Míchaël * Præpósite paradísi, quem honoríficant Angelórum cives, intercéde pro nobis ad Dóminum.;;18

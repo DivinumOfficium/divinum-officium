@@ -1,0 +1,9 @@
+[Lectio9]
+@Tempora/Pasc2-0:Lectio7:s/ Le Bon Pasteur a donné sa vi.*//s
+
+[Lectio10]
+@Tempora/Pasc2-0:Lectio7:s/.* (Le Bon Pasteur a donné sa vi)/$1/s s/$/~/
+@Tempora/Pasc2-0:Lectio8:s/ Notre premier devoir est d’e.*//s
+
+[Lectio11]
+@Tempora/Pasc2-0:Lectio8:s/.* (Notre premier devoir est d’e)/$1/s

@@ -1,2 +1,12 @@
 [Invit]
 Alléluia, le Seigneur est vraiment ressuscité : * Venez, adorons-Le, alléluia.
+
+[Lectio1]
+@Tempora/Pasc1-0:Lectio7:s/ En effet, ce corps.*//s
+
+[Lectio2]
+@Tempora/Pasc1-0:Lectio7:s/.* (En effet, ce corps)/$1/s s/$/~/
+@Tempora/Pasc1-0:Lectio8:s/ En quoi il montrait.*//s
+
+[Lectio3]
+@Tempora/Pasc1-0:Lectio8:s/.* (En quoi il montrait)/$1/s s/ Si donc il se montra.*//s
