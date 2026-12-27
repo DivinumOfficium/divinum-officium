@@ -340,7 +340,9 @@ sub psalmi_matutinum_monastic {
     my %w = (columnsel($lang)) ? %winner : %winner2;
 
     if (exists($w{'Ant Matutinum 3N'}) || exists($commune{'Ant Matutinum 3N'})) {
-      my @t = split("\n", $w{'Ant Matutinum 3N'} || $commune{'Ant Matutinum 3N'});
+      my $common_ant = $commune{'Ant Matutinum 3N'};
+      $common_ant = $commune2{'Ant Matutinum 3N'} || $common_ant unless columnsel($lang);
+      my @t = split("\n", $w{'Ant Matutinum 3N'} || $common_ant);
       for (my $i = 0; $i <= $#t; $i++) { $psalmi[16 + $i] = $t[$i]; }
       my ($p1);
       ($ant, $p1) = split(/;;/, $psalmi[16]);
