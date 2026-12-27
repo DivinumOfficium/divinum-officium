@@ -10,7 +10,7 @@
 [Responsory1]
 @Tempora/Adv1-0::1 s/ \*// s/ \*// s/ \*/\n*/
 @Tempora/Adv3-0:Responsory7:3
-@Tempora/Adv1-0::1 s/.* \*/\nR./
+@Tempora/Adv1-0::1 s/.* \*/R./
 
 [Lectio2]
 @Tempora/Adv1-2
