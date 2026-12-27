@@ -688,7 +688,7 @@ sub getcommemoratio {
       $rank[1] =~ /Feria/
 
       #no commemoration of octava common in 2nd class unless in concurrence => to be checked
-      || ( $rank[0] =~ /Infra Octav/i
+      || ( $latw{Rank} =~ /Infra Octav/i
         && $rank >= 5
         && $winner =~ /Sancti/i
         && $winner{Rank} !~ /in.*Octava.*Epiphaniæ/i
@@ -1007,7 +1007,7 @@ sub getrefs {
       if (!$a) { $a = "$file $item $ind missing\n"; }
       $flag = 1;
 
-      if ($a =~ /\!.*?(octava|commemoratio)(.*?)\n/i) {
+      if ($a =~ /\!.*?(octava|commemoratio|Commémoraison)(.*?)\n/i) {
         my $oct = $2;
 
         if ($octavam =~ /$oct/) {
