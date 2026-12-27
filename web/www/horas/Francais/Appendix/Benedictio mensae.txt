@@ -1,142 +1,142 @@
 [Incipit]
-/: Sacerdos :/~
+/: Le prêtre :/~
 (sed rubrica Monastica)
-/: Superior vel Sacerdos hebdomadarius :/~
-/: benedicturus mensam, incipit :/
-Benedicite. /:et alii repetunt:/ Benedicite.
-/: Deinde incipit Versum. :/
+/: Le supérieur ou le prêtre de semaine :/~
+/: qui va bénir la table commence ainsi : :/
+Bénissez. /:Les autres répètent : :/ Bénissez.
+/: Il commence ensuite le verset. :/
 
 [Versus Ante]
 $REGULAR_VERSUS
 (sed tempore Nativitatis)
-V. Verbum caro factum est, alleluja.
+V. Le Verbe s’est fait chair, alléluia.
 (sed die Sabbato Sancto)
-V. Vespere autem sabbati, quae lucescit in prima sabbati, alleluia.
+V. Le soir du sabbat, à l’aube du premier jour de la semaine, alléluia.
 (sed tempore Octava Paschæ)
-V. Haec dies quam fecit Dominus, alleluia.
+V. Voici le jour que le Seigneur a fait, alléluia.
 (sed tempore Octava Ascensionis)
-V. Ascendit Deus in jubilatione, alleluia.
+V. Dieu est monté au milieu des cris de joie, alléluia.
 (sed tempore Octava Pentecostes)
-V. Spiritus Domini replevit orbem terrarum, alleluia.
+V. L’Esprit du Seigneur a rempli l’univers, alléluia.
 _
 (sed tempore Nativitatis)
-V. Et habitavit in nobis, alleluja
+R. Et Il a habité parmi nous, alléluia.
 (sed die Sabbato Sancto)
-R. Venit Maria Magdalene, et altera Maria, videre sepulcrum, alleluia.
+R. Marie-Madeleine et l’autre Marie vinrent voir le sépulcre, alléluia.
 (sed tempore Octava Paschæ)
-R. Exsultemus et laetemur in ea, alleluia.
+R. Tressaillons d’allégresse et réjouissons-nous en ce jour, alléluia.
 (sed tempore Octava Ascensionis)
-R. Et Dominus in voce tubae, alleluia.
+R. Et le Seigneur au son de la trompette, alléluia.
 (sed tempore Octava Pentecostes)
-R. Et hoc quod continet omnia, scientiam habet vocis, alleluia.
+R. Et Celui qui contient toutes choses connaît toute parole, alléluia.
 
 [Versus Ante Prandium]
-@:Versus Ante:s/\$REGULAR_VERSUS/V. Oculi omnium, * in te sperant, Domine, et tu das escam illorum in tempore opportuno. Aperis tu manum tuam, et imples omne animal benedictione./
+@:Versus Ante:s/\$REGULAR_VERSUS/V. Les yeux de tous * espèrent en Vous, Seigneur, et Vous leur donnez la nourriture au temps opportun. Vous ouvrez Votre main et Vous comblez de bénédictions tout être vivant./
 
 [Versus Ante Coenam]
-@:Versus Ante:s/\$REGULAR_VERSUS/V. Edent pauperes, et saturabuntur, et laudabunt Dominum, qui requirunt eum : vivent corda eorum in saeculum saeculi./
+@:Versus Ante:s/\$REGULAR_VERSUS/V. Les pauvres mangeront et seront rassasiés, et ceux qui cherchent le Seigneur Le loueront. Leurs cœurs vivront dans les siècles des siècles./
 
 [Oratio Ante]
-/: Postea :/~
-/: Sacerdos :/~
+/: Ensuite, :/~
+/: le prêtre :/~
 (sed rubrica Monastica)
-/: Superior vel Sacerdos hebdomadarius :/~
-/: dicit: :/
+/: le supérieur ou le prêtre de semaine :/~
+/: dit : :/
 $Oremus
 Bénissez-nous, Seigneur, ainsi que ces dons que nous allons recevoir de Votre libéralité. Par le Christ notre Seigneur.
-R. Amen.
+R. Ainsi soit-il.
 
 [Benedictio Ante Prandium]
-/: Deinde Lector :/
-Jube, domne, benedicere.
-Benedictio. Mensae coelestis participes faciat nos Rex aeternae gloriae,
-R. Amen.
+/: Puis le lecteur dit : :/
+Veuillez, père, bénir.
+/: Bénédiction. :/ Que le Roi de la gloire éternelle nous fasse prendre part à la table céleste.
+R. Ainsi soit-il.
 
 [Benedictio Ante coenam]
-/: Deinde Lector :/
-Jube, domne, benedicere.
-Benedictio. Ad coenam vitae aeternae perducat nos Rex aeternae gloriae.
-R. Amen.
+/: Puis le lecteur dit : :/
+Veuillez, père, bénir.
+/: Bénédiction. :/ Que le Roi de la gloire éternelle nous conduise au festin de la vie éternelle.
+R. Ainsi soit-il.
 
 [Incipit Post]
-/: Aguntur gratiae hoc modo. :/
-/: Dicto a Lectore :/
-Tu autem, Domine, miserere nobis,
-R. Deo gratias.
-/: Omnes surgunt et :/~
-/: Sacerdos :/~
+/: On rend grâces de la manière suivante. :/
+/: Le lecteur ayant dit : :/
+Et Vous, Seigneur, ayez pitié de nous.
+R. Rendons grâces à Dieu.
+/: Tous se lèvent et :/~
+/: le prêtre :/~
 (sed rubrica Monastica)
-/: Superior vel Sacerdos hebdomadarius :/~
-/: incipit : :/
+/: le supérieur ou le prêtre de semaine :/~
+/: commence : :/
 
 [Versus Post]
 $REGULAR_VERSUS1
 (sed tempore Nativitatis)
-V. Notum fecit Dominus, alleluja. 
+V. Le Seigneur a fait connaître, alléluia.
 (sed die Sabbato Sancto)
-V. Vespere autem sabbati, quae lucescit in prima sabbati, alleluia.
+V. Le soir du sabbat, à l’aube du premier jour de la semaine, alléluia.
 (sed tempore Octava Paschæ)
-V. Haec dies quam fecit Dominus, alleluia.
+V. Voici le jour que le Seigneur a fait, alléluia.
 (sed tempore Octava Ascensionis)
-V. Ascendens Christus in altum, alleluia.
+V. Le Christ, montant au plus haut des cieux, alléluia.
 (sed tempore Octava Pentecostes)
-V. Repleti sunt omnes Spiritu sancto, alleluia.
+V. Tous furent remplis de l’Esprit Saint, alléluia.
 $REGULAR_VERSUS2
 (sed tempore Nativitatis)
-R. Salutare suum, alleluja.
+R. Son salut, alléluia.
 (sed die Sabbato Sancto)
-R. Venit Maria Magdalene, et altera Maria, videre sepulcrum, alleluia.
+R. Marie-Madeleine et l’autre Marie vinrent voir le sépulcre, alléluia.
 (sed tempore Octava Paschæ)
-R. Exsultemus et laetemur in ea, alleluia.
+R. Tressaillons d’allégresse et réjouissons-nous en ce jour, alléluia.
 (sed tempore Octava Ascensionis)
-R. Captivam duxit captivitatem, alleluia.
+R. A emmené une multitude de captifs, alléluia.
 (sed tempore Octava Pentecostes)
-R. Et coeperunt loqui, alleluia.
+R. Et ils commencèrent à parler, alléluia.
 
 [Versus Post Prandium]
-@:Versus Post:s/\$REGULAR_VERSUS1/V. Confiteantur tibi, Domine, omnia opera tua./ s/\$REGULAR_VERSUS2/R. Et Sancti tui benedicant tibi./
+@:Versus Post:s/\$REGULAR_VERSUS1/V. Que toutes Vos œuvres Vous rendent grâces, Seigneur./ s/\$REGULAR_VERSUS2/R. Et que Vos saints Vous bénissent./
 
 [Versus Post Coenam]
-@:Versus Post:s/\$REGULAR_VERSUS1/V. Memoriam fecit mirabilium suorum misericors et miserator Dominus,/ s/\$REGULAR_VERSUS2/R. Escam dedit timentibus se./
+@:Versus Post:s/\$REGULAR_VERSUS1/V. Le Seigneur, clément et miséricordieux, a perpétué le souvenir de Ses merveilles./ s/\$REGULAR_VERSUS2/R. Il a donné la nourriture à ceux qui Le craignent./
 
 [Oratio Post]
-V. Dispersit, dedit pauperibus.
-R. Justitia ejus manet in saeculum saeculi.
-V. Benedicam Dominum in omni tempore.
-R. Semper laus ejus in ore meo.
-V. In Domino laudabitur anima mea.
-R. Audiant mansueti, et laetentur,
-V. Magnificate Dominum mecum.
-R. Et exaltemus nomen ejus in idipsum.
-V. Sit nomen Domini benedictum.
-R. Ex hoc nunc et usque in saeculum.
-/: Deinde sine Oremus. :/
-V. Retribuere dignare, Domine, omnibus nobis bona facientibus propter nomen tuum vitam aeternam,
-R. Amen.
-V. Benedicamus Domino.
-R. Deo gratias.
-V. Fidelium animae per misericordiam Dei requiescant in pace.
-R. Amen.
+V. Il a répandu Ses dons, Il a donné aux pauvres.
+R. Sa justice demeure dans les siècles des siècles.
+V. Je bénirai le Seigneur en tout temps.
+R. Sa louange sera toujours dans ma bouche.
+V. Mon âme se glorifiera dans le Seigneur.
+R. Que les doux l’entendent et se réjouissent.
+V. Magnifiez avec moi le Seigneur.
+R. Et exaltons ensemble Son nom.
+V. Que le nom du Seigneur soit béni.
+R. Dès maintenant et à jamais.
+/: On poursuit sans dire « Prions » : :/
+V. Daignez, Seigneur, accorder la vie éternelle à tous ceux qui nous font du bien à cause de Votre nom.
+R. Ainsi soit-il.
+V. Bénissons le Seigneur.
+R. Rendons grâces à Dieu.
+V. Que les âmes des fidèles défunts reposent en paix par la miséricorde de Dieu.
+R. Ainsi soit-il.
 $Pater totum secreto
-/: Quo finito, dicit Sacerdos : :/
-V. Deus det nobis suam pacem,
-R. Amen.
+/: Le Notre Père achevé, le prêtre dit : :/
+V. Que Dieu nous donne Sa paix.
+R. Ainsi soit-il.
 
 [Gratiarum Prandium]
-/: Postea :/~
-/: Sacerdos :/~
+/: Ensuite, :/~
+/: le prêtre :/~
 (sed rubrica Monastica)
-/: Superior vel Sacerdos hebdomadarius :/~
-/: absolute dicat : :/
-v. Agimus tibi gratias omnipotens Deus, pro universis beneficiis tuis : Qui vivis et regnas in saecula saeculorum.
-R. Amen.
-/: Deinde alternatim dicitur :/
+/: le supérieur ou le prêtre de semaine :/~
+/: dit sans préambule : :/
+v. Nous Vous rendons grâces, Dieu tout-puissant, pour tous Vos bienfaits, Vous qui vivez et régnez dans les siècles des siècles.
+R. Ainsi soit-il.
+/: On dit ensuite en alternant : :/
 
 [Gratiarum Coenam]
-/: Sacerdos dicat : :/
-v. Benedictus Deus in donis suis, et sanctus in omnibus operibus suis : Qui vivit et regnat in saecula saeculorum.
-R. Amen.
-/: Deinde alternatim dicitur :/
+/: Le prêtre dit : :/
+v. Béni soit Dieu dans Ses dons et saint dans toutes Ses œuvres, Lui qui vit et règne dans les siècles des siècles.
+R. Ainsi soit-il.
+/: On dit ensuite en alternant : :/
 
 [Benedictio mensae]
 @:ANTE PRANDIUM
@@ -152,80 +152,80 @@ _
 @:ANTE COENAM
 
 _
-@:IN FINE COENE
+@:IN FINE COENAE
 
 
 [Benedictio mensae in CD et P]
-#ANTE COENAM
-/: Dicitur absolute et sine nota. :/
-V. Christus factus est pro nobis obediens usque ad mortem.
-/: Deinde totum secreto. :/
+#Avant le repas du soir
+/: On dit sans préambule et sans chanter : :/
+V. Le Christ s’est fait pour nous obéissant jusqu’à la mort.
+/: Puis on dit le Notre Père tout entier en silence : :/
 $Pater noster
-/: Quo dicto, sine pronuntiatione aliqua, Sacerdos signo Crucis benedicit mensam, nec dicitur Jube, domne nec Tu autem. :/
+/: Ensuite, sans prononcer une parole, le prêtre bénit la table d’un signe de croix. On ne dit ni « Veuillez, père, bénir », ni « Et Vous, Seigneur ». :/
 
 _
-#IN FINE COENE
-V. Christus factus est pro nobis obediens usque ad mortem.
+#Après le repas du soir
+V. Le Christ s’est fait pour nous obéissant jusqu’à la mort.
 &psalm(50,1)
-/: secreto dicitur  :/
-$Pater noster.
-/: Deinde Sacerdos dicit absolute Orationem. :/
-/: Oratio. :/
-v. Respice, quaesumus Domine, super hanc familiam tuam, pro qua Dominus noster Jesus Christus non dubitavit manibus tradi nocentium, et crucis subire tormentum.
-/: Et non pronuntiatur Qui tecum. nec Fidelium animae, sed secreto dicitur  :/
+/: On dit en silence : :/
 $Pater noster
-/: nec additur Deus det nobis suam pacem. :/
+/: Puis le prêtre dit l’oraison sans préambule. :/
+/: Oraison. :/
+v. Jetez les yeux, Seigneur, nous Vous en supplions, sur Votre famille, pour laquelle notre Seigneur Jésus-Christ n’a pas hésité à Se livrer aux mains des méchants et à subir le supplice de la croix.
+/: On ne prononce ni « Qui vit et règne avec Vous », ni « Que les âmes des fidèles défunts », mais on dit en silence : :/
+$Pater noster
+/: On n’ajoute pas « Que Dieu nous donne Sa paix ». :/
 
 [Benedictio mensae] (sed die in Cœna Domini dicitur)
 @:Benedictio mensae in CD et P
 
 [Benedictio mensae] (sed die in Parasceve dicitur)
-@:Benedictio mensae in CD et P:s/mortem./mortem, mortem autem crucis./g
+@:Benedictio mensae in CD et P:s/mort\./mort, et à la mort de la croix./g
 
 [Do not include below in vernacular]
 
 [ANTE PRANDIUM]
-#ANTE PRANDIUM
+#Avant le repas de midi
 @:Incipit
 @:Versus Ante Prandium
 &Gloria
-$MLitany
+$mLitany2
 @:Oratio Ante
 @:Benedictio Ante Prandium
 
 [POST PRANDIUM]
-#POST PRANDIUM
+#Après le repas de midi
 @:Incipit Post
 @:Versus Post Prandium
 &Gloria
 @:Gratiarum Prandium
 &psalm(50)
 (sed tempore Nativitatis)
-&psalm(97) 
+&psalm(97)
 (sed tempore Octava Paschæ aut tempore post Octavam Paschæ)
 &psalm(117)
 (sed tempore Octava Ascensionis)
 &psalm(46)
 (sed tempore Octava Pentecostes)
 &psalm(47)
-$MLitany
+$mLitany2
 @:Oratio Post
 
 [ANTE COENAM]
-#ANTE COENAM
+#Avant le repas du soir
 @:Incipit
 @:Versus Ante Coenam
 &Gloria
-$MLitany
+$mLitany2
 @:Oratio Ante
 @:Benedictio Ante coenam
 
-[IN FINE COENE]
-#IN FINE COENE
+[IN FINE COENAE]
+#Après le repas du soir
 @:Incipit Post
 @:Versus Post Coenam
 &Gloria
 @:Gratiarum Coenam
 &psalm(116)
-$MLitany
+$mLitany2
 @:Oratio Post
