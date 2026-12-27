@@ -510,6 +510,12 @@ sub oratio {
         }
 
         # add commemorated from commemo
+        if ($lang eq 'Francais' && (exists $c{"Commemoratio $cv"} || exists $c{Commemoratio})) {
+          my $localized = officestring($lang, $commemo, 0);
+          for my $k ("Commemoratio $cv", "Commemoratio") {
+            $c{$k} = $localized->{$k} if exists $c{$k} && $localized->{$k};
+          }
+        }
         unless (($rank >= ($version !~ /cist/i ? 6 : 7) && $dayname[0] !~ /Pasc[07]/)
           || $rule =~ /no commemoratio/i
           || ($version =~ /196/ && $c{Rule} =~ /nocomm1960/i))
