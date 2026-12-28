@@ -746,6 +746,9 @@ sub tempora_lesson_last {
 # print the appropriate lectio collected from the winner or commune
 # handles the commemoratio as last
 sub lectio : ScriptFunc {
+  # A commemorated homily may supply a temporary responsory. Keep it local to this column.
+  local %winner = %winner if $_[0] == 9 && $version =~ /Monastic/i && !exists $winner{Responsory9};
+  local %winner2 = %winner2 if $_[0] == 9 && $version =~ /Monastic/i && !exists $winner{Responsory9};
   my $num = shift;
   my $lang = shift;
   my $buildflag = shift;    # supress building script when called from get_absolutio_benedictio
