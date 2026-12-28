@@ -58,15 +58,19 @@ $datafolder = "$FindBin::Bin/../../web/www/horas";
 $langfb = 'English';
 
 my ($old, $verbose);
-GetOptions('old=s' => \$old, 'verbose' => \$verbose)
-  or die "usage: differential.pl --old <tree> [--verbose]\n";
+GetOptions(
+  'old=s' => \$old,
+  'verbose' => \$verbose
+) or die "usage: differential.pl --old <tree> [--verbose]\n";
 die "usage: differential.pl --old <tree>\n" unless $old && -d $old;
 
 do "$FindBin::Bin/../../web/cgi-bin/DivinumOfficium/SetupString.pl"
   or die "failed to load SetupString.pl: " . ($@ || $!);
 do "$FindBin::Bin/../../web/cgi-bin/horas/specials/specprima.pl"
   or die "failed to load specprima.pl: " . ($@ || $!);
-*main::checklatinfile = sub { } unless defined &main::checklatinfile;
+*main::checklatinfile = sub { }
+
+  unless defined &main::checklatinfile;
 
 our @days = all_days();
 my @langs = qw(Latin English Espanol Francais Italiano Polski Bohemice Portugues);
@@ -74,9 +78,9 @@ my @langs = qw(Latin English Espanol Francais Italiano Polski Bohemice Portugues
 # name, the string the renderer tests, the suffix the old tree kept the
 # Latin recension in
 my @versions = (
-  ['Divino Afflatu',    'Divino Afflatu',    ''],
-  ['Reduced 1955',      'Reduced 1955',      '1955R'],
-  ['Rubrics 1960',      'Rubrics 1960',      '1960'],
+  ['Divino Afflatu', 'Divino Afflatu', ''],
+  ['Reduced 1955', 'Reduced 1955', '1955R'],
+  ['Rubrics 1960', 'Rubrics 1960', '1960'],
   ['Tridentine - 1570', 'Tridentine - 1570', '1570'],
 );
 
@@ -130,7 +134,9 @@ sub new_body {
 sub own_keys {
   my ($lang, $day) = @_;
   my $own = main::_elogia_own($lang, $day) || {};
-  return map { ("$day:$_" => 1) } grep { grep { defined $_->[1] } @{$own->{$_}} } keys %$own;
+  return map { ("$day:$_" => 1) } grep {
+    grep { defined $_->[1] } @{$own->{$_}}
+  } keys %$own;
 }
 
 #*** named_in($lang, $day)
@@ -240,25 +246,27 @@ sub holder {
 # and is written down here rather than classified away, so that it stays
 # visible and everything else can stay at nought.
 my @INTENDED = (
-  { lang => 'Espanol',
+  {
+    lang => 'Espanol',
     day => '04-18',
     line => 'beato andres hibernon fraile',
-    why => 'the Spanish list prints him twice; one saint is one entry' },
-  { lang => 'Francais',
+    why => 'the Spanish list prints him twice; one saint is one entry',
+  }, {
+    lang => 'Francais',
     day => '12-03',
     line => 'le 3 decembre est commemoree la naissance dans la vie eternelle',
-    why => 'master\'s 12-03 is a copy of 12-02 under a new date line; the day keeps its own text' },
-  { lang => 'Francais',
+    why => 'master\'s 12-03 is a copy of 12-02 under a new date line; the day keeps its own text',
+  }, {
+    lang => 'Francais',
     day => '12-03',
     line => 'le 3 des nones de decembre',
-    why => 'the date line of that copy, which goes with it' },
+    why => 'the date line of that copy, which goes with it',
+  },
 );
 
 sub intended {
   my ($lang, $day, $line) = @_;
-  return grep {
-    $_->{lang} eq $lang && $_->{day} eq $day && index($line, $_->{line}) >= 0
-  } @INTENDED;
+  return grep { $_->{lang} eq $lang && $_->{day} eq $day && index($line, $_->{line}) >= 0 } @INTENDED;
 }
 
 my (%tally, $fail, $checked);
@@ -328,6 +336,7 @@ foreach my $lang (@langs) {
 
       # the index for this version, to say whether a loss was meant
       my $s = setupstring($lang, "Martyrologium/$day.txt", 'resolve@' => &RESOLVE_NONE);
+
       # Named where from: a key can be this day's and another day's at
       # once, and mean two different saints.  Under 1960 the two feasts of
       # Saint Peter's Chair become one, so 22 February drops its own
@@ -366,9 +375,11 @@ foreach my $lang (@langs) {
           my ($where) = split /:/, $key;
 
           if ($where eq $day) {
-            account($named{$key} ? 'UNEXPLAINED' : 'rubric', "$lang $day $v->[0]",
-              $named{$key} ? "gone from the page: " . substr($line, 0, 70) : "dropped [$key]",
-              $line);
+            account(
+              $named{$key} ? 'UNEXPLAINED' : 'rubric',
+              "$lang $day $v->[0]",
+              $named{$key} ? "gone from the page: " . substr($line, 0, 70) : "dropped [$key]", $line,
+            );
             next;
           }
 
@@ -376,8 +387,11 @@ foreach my $lang (@langs) {
           # version is the difference between a feast that moved and one
           # the version does not keep at all.
           my %there = named_in($lang, $where);
-          account($there{$key} ? 'moved' : 'rubric', "$lang $day $v->[0]",
-            $there{$key} ? "[$key] is on another day" : "dropped [$key]");
+          account(
+            $there{$key} ? 'moved' : 'rubric',
+            "$lang $day $v->[0]",
+            $there{$key} ? "[$key] is on another day" : "dropped [$key]",
+          );
           next;
         }
 
@@ -388,9 +402,7 @@ foreach my $lang (@langs) {
           account('book', "$lang $day $v->[0]", 'recension wording');
           next;
         }
-        account("UNEXPLAINED", "$lang $day $v->[0]",
-          "gone from the page: " . substr($line, 0, 70),
-          $line);
+        account("UNEXPLAINED", "$lang $day $v->[0]", "gone from the page: " . substr($line, 0, 70), $line,);
       }
 
       foreach my $line (@nn) {
@@ -430,9 +442,7 @@ foreach my $lang (@langs) {
           account('rubric', "$lang $day $v->[0]", "[$key] now shown");
           next;
         }
-        account("UNEXPLAINED", "$lang $day $v->[0]",
-          "new on the page: " . substr($line, 0, 70),
-          $line);
+        account("UNEXPLAINED", "$lang $day $v->[0]", "new on the page: " . substr($line, 0, 70), $line,);
       }
 
       # How many times, and not only whether.  A line the book prints
@@ -446,10 +456,12 @@ foreach my $lang (@langs) {
       foreach my $line (sort keys %oc) {
         next unless $nc{$line};
         next if $nc{$line} == $oc{$line};
-        account('UNEXPLAINED', "$lang $day $v->[0]",
-          sprintf('gone from the page: printed %d times, now %d: %s',
-            $oc{$line}, $nc{$line}, substr($line, 0, 46)),
-          $line);
+        account(
+          'UNEXPLAINED',
+          "$lang $day $v->[0]",
+          sprintf('gone from the page: printed %d times, now %d: %s', $oc{$line}, $nc{$line}, substr($line, 0, 46),),
+          $line,
+        );
       }
     }
   }

@@ -47,7 +47,9 @@ do "$FindBin::Bin/../../web/cgi-bin/DivinumOfficium/SetupString.pl"
   or die "failed to load SetupString.pl: " . ($@ || $!);
 do "$FindBin::Bin/../../web/cgi-bin/horas/specials/specprima.pl"
   or die "failed to load specprima.pl: " . ($@ || $!);
-*main::checklatinfile = sub { } unless defined &main::checklatinfile;
+*main::checklatinfile = sub { }
+
+  unless defined &main::checklatinfile;
 
 my @days = all_days();
 
@@ -60,11 +62,11 @@ my @days = all_days();
 # grid without that rubric never resolves a single Czech section and
 # reports the whole language as though it did not exist.
 my @versions = (
-  ['Divino Afflatu',    '',      'Divino Afflatu'],
-  ['Reduced 1955',      '1955R', 'Reduced 1955'],
-  ['Rubrics 1960',      '1960',  'Rubrics 1960'],
-  ['Tridentine - 1570', '1570',  'Tridentine - 1570'],
-  ['Cisterciensis',     undef,   'Monastic Tridentinum Cisterciensis Altovadensis'],
+  ['Divino Afflatu', '', 'Divino Afflatu'],
+  ['Reduced 1955', '1955R', 'Reduced 1955'],
+  ['Rubrics 1960', '1960', 'Rubrics 1960'],
+  ['Tridentine - 1570', '1570', 'Tridentine - 1570'],
+  ['Cisterciensis', undef, 'Monastic Tridentinum Cisterciensis Altovadensis'],
 );
 
 my @langs = qw(English Espanol Francais Italiano Polski Bohemice Portugues);
@@ -119,6 +121,7 @@ sub deaccent {
 # filled in from the fallback.
 sub sections {
   my ($lang, $day) = @_;
+
   # the constant comes from SetupString.pl, which is loaded at run time
   return setupstring($lang, "Martyrologium/$day.txt", 'resolve@' => &RESOLVE_NONE);
 }
@@ -187,7 +190,7 @@ sub book_lines {
   my $f = "$legacy/Latin/Martyrologium$dir/$day.txt";
   return () unless -e $f;
   my @l = grep { /\S/ && !/^\s*_\s*$/ } do_read($f);
-  shift @l if @l;    # the heading
+  shift @l if @l;                   # the heading
   return @l;
 }
 
@@ -234,7 +237,7 @@ foreach my $day (@days) {
 
     foreach my $key (sort keys %in_version) {
       my $t = $text{$key}{$v->[0]} || $text{$key}{'Divino Afflatu'} || '';
-      next unless $t =~ /\S/;    # the Latin does not carry it yet
+      next unless $t =~ /\S/;           # the Latin does not carry it yet
       my $want = norm($t);
       next unless length $want > 12;    # too short to place safely
       my $in_book = index($blob, $want) >= 0;
@@ -263,7 +266,7 @@ foreach my $day (@days) {
   foreach my $v (@versions) {
     $version = $v->[2];
     my $lat = sections('Latin', $day) or next;
-    my $want = join('|', map { "$_->[0]:$_->[1]" } index_keys($lat));
+    my $want = join('|', map {"$_->[0]:$_->[1]"} index_keys($lat));
 
     foreach my $lang ('Latin', @langs) {
       my $s = sections($lang, $day);
@@ -274,7 +277,7 @@ foreach my $day (@days) {
       }
       my @keys = index_keys($s);
       problem('columns', "$day $v->[0] $lang", 'reads a different index than the Latin')
-        if join('|', map { "$_->[0]:$_->[1]" } @keys) ne $want;
+        if join('|', map {"$_->[0]:$_->[1]"} @keys) ne $want;
 
       # what the index asks for and this language can answer
       my (@want_text, %wanted);
@@ -289,6 +292,7 @@ foreach my $day (@days) {
 
         foreach my $line (split /\n/, $t) {
           next unless $line =~ /\S/;
+
           # the renderer rewords a heading line that has nothing above it to
           # be the same as (see _unsame in specprima.pl)
           my $alt = norm(main::_unsame($line, $lang));
@@ -301,7 +305,7 @@ foreach my $day (@days) {
       # day's own furniture and belong to no entry
       my %got;
       my $head = $s->{Titulus} // '';
-      my %furniture = map { (norm($_) => 1, norm(main::_unsame($_, $lang)) => 1) } grep { /\S/ } split(/\n/, $head);
+      my %furniture = map { (norm($_) => 1, norm(main::_unsame($_, $lang)) => 1) } grep {/\S/} split(/\n/, $head);
       $furniture{norm($s->{Separatio})} = 1 if defined $s->{Separatio};
       $furniture{'_'} = 1;
 
@@ -329,23 +333,27 @@ foreach my $day (@days) {
         next if $twice{$n} < 2;
         my $in_book = grep { index(norm($_), $n) >= 0 } book_of($lang, $day, $v->[1]);
         next if $twice{$n} <= $in_book;
-        problem('columns', "$day $v->[0] $lang",
-          "on the page $twice{$n} times, in the book $in_book: " . substr($n, 0, 40));
+        problem(
+          'columns',
+          "$day $v->[0] $lang",
+          "on the page $twice{$n} times, in the book $in_book: " . substr($n, 0, 40),
+        );
       }
 
       foreach my $w (@want_text) {
         my ($key, $text, $alt) = @$w;
         next if $text eq '';
         $pairs++;
-        problem('columns', "$day $v->[0] $lang [$key]",
-          'the index names it and the language has it, but it is not on the page')
-          unless $got{$text} || $got{$alt};
+        problem(
+          'columns',
+          "$day $v->[0] $lang [$key]",
+          'the index names it and the language has it, but it is not on the page',
+        ) unless $got{$text} || $got{$alt};
       }
 
       foreach my $n (sort keys %got) {
         next if $wanted{$n};
-        problem('columns', "$day $v->[0] $lang",
-          "on the page but the index does not name it: $n");
+        problem('columns', "$day $v->[0] $lang", "on the page but the index does not name it: $n",);
       }
     }
   }
@@ -388,8 +396,11 @@ foreach my $day (@days) {
       next unless defined $t && $t =~ /\S/;
 
       # a note of where the entry is already said settles the two of them
-      if ($t =~ m{^\s*\@(?:Martyrologium/\d\d-\d\d)?:(.+?)\s*$}) { $note{$k}{$1} = 1 }
-      else { $text{$k}{$lang} = $t }
+      if ($t =~ m{^\s*\@(?:Martyrologium/\d\d-\d\d)?:(.+?)\s*$}) {
+        $note{$k}{$1} = 1;
+      } else {
+        $text{$k}{$lang} = $t;
+      }
     }
   }
   my @k = sort grep { $text{$_} } keys %keys;
@@ -398,7 +409,7 @@ foreach my $day (@days) {
     foreach my $j ($i + 1 .. $#k) {
       my ($a, $b) = ($k[$i], $k[$j]);
       next if grep { $text{$b}{$_} } keys %{$text{$a}};    # a book has both
-      next if $note{$a}{$b} || $note{$b}{$a};             # a book says so
+      next if $note{$a}{$b} || $note{$b}{$a};              # a book says so
       (my $na = $a) =~ s/-.*$//;
       (my $nb = $b) =~ s/-.*$//;
       next unless Cognates::cognate($na, $nb);
@@ -436,6 +447,7 @@ foreach my $day (@days) {
     my $s = sections('Latin', $day) or next;
     $keys{$_->[1]} = 1 foreach index_keys($s);
   }
+
   # Which keys stand together under one and the same version.  An entry a
   # version words its own way sits beside the plain one in the file but
   # never on the page with it, and two entries that never meet cannot
@@ -507,8 +519,9 @@ foreach my $day (@days) {
         # is no repeat of the other.
         next if grep {
           my $p = $_;
-          !grep { Cognates::cognate($p, $_) && !grep { Cognates::cognate($_, $p) } @his }
-            @names;
+          !grep {
+            Cognates::cognate($p, $_) && !grep { Cognates::cognate($_, $p) } @his
+          } @names;
         } @part;
 
         # A name on its own can be another man of that name -- Maximus
@@ -516,7 +529,10 @@ foreach my $day (@days) {
         # key is one name, or the day names that name twice over, the
         # entry must agree in a second name besides.
         my $shared =
-          grep { my $r = $_; grep { Cognates::cognate($r, $_) } @names } @refnames;
+          grep {
+            my $r = $_;
+            grep { Cognates::cognate($r, $_) } @names
+          } @refnames;
         next if (@part == 1 || $ambiguous) && $shared < 2;
 
         # and it must have swallowed the entry, not merely named the
@@ -524,8 +540,7 @@ foreach my $day (@days) {
         # than the Latin does under the same key
         my $lat = $by{Latin}{$other};
         next if defined $lat && length($t) < 1.4 * length($lat);
-        problem('repeats', "$day $lang [$key]",
-          "filled from the fallback, but [$other] already says him");
+        problem('repeats', "$day $lang [$key]", "filled from the fallback, but [$other] already says him",);
         last;
       }
     }
@@ -578,10 +593,8 @@ foreach my $day (@days) {
   }
 }
 my @dead = sort grep { !$alive{$_} } keys %where;
-problem('holes', join(' ', split(/\0/, $_)), 'no language has any text for it')
-  foreach @dead;
-printf "  %d index entries, %d nothing can render, %d blank lines\n",
-  scalar(keys %where), scalar(@dead), $blank;
+problem('holes', join(' ', split(/\0/, $_)), 'no language has any text for it') foreach @dead;
+printf "  %d index entries, %d nothing can render, %d blank lines\n", scalar(keys %where), scalar(@dead), $blank;
 
 # --------------------------------------------------------------- 5a. the shape
 #
