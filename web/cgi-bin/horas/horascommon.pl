@@ -1011,7 +1011,7 @@ sub concurrence {
     $octvespera = 1;
   }
 
-  if ($ctrank[0] =~ /(?<!De )Dominica|Trinitatis/i
+  if (($ctrank[0] =~ /(?<!De )Dominica|Trinitatis/i || $ctrank[0] =~ /De Dominica .* Nativitatis/i)
     && !($version =~ /19(?:55|6)|altovadensis/i && $ctrank[0] =~ /Dominica Resurrectionis/i))
   {
 
