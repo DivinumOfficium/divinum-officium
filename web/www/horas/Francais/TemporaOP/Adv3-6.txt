@@ -8,3 +8,11 @@
 [Lectio3]
 @Tempora/Adv3-6:Lectio2:s/.* (C’est aussi avec raison)/$1/s s/$/~/
 @Tempora/Adv3-6:Lectio3:s/ Il est évident.*//s
+
+[Ant 2]
+Toute vallée sera comblée, toute montagne et toute colline seront abaissées, et toute chair verra le salut de Dieu.
+
+[Responsory2]
+@Tempora/Adv3-5:Responsory3:1-2
+V. Voici que le Seigneur souverain viendra avec puissance.
+@Tempora/Adv3-5:Responsory3:2 s/\*/R./
