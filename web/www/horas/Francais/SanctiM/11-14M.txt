@@ -1,0 +1,33 @@
+[Officium]
+Commémoraison de tous les défunts de notre Ordre
+
+[Oratio Matutinum]
+&Dominus_vobiscum
+@Commune/C9:Oratio_Fid:s/vos servantes/vos servantes de notre Ordre/
+
+[Oratio mortuorum]
+@:Oratio 2
+
+[Oratio mortuorum1]
+@Sancti/11-02:Oratio mortuorum1:s/vos servantes/vos servantes de notre Ordre/ s/ Par Notre-Seigneur\.//
+
+[Oratio 2]
+@Commune/C9:Oratio_a_porta:s/&psalm.*\)//s
+@Commune/C9:Oratio_Fid:s/vos servantes/vos servantes de notre Ordre/
+
+[Special Prima]
+#Psalmi
+@SanctiM/11-02:Psalmi Prima_
+
+@Sancti/11-02:Oratio mortuorum2:s/et servantes/et servantes de notre Ordre/
+
+&special('#Martyrologium', 'Francais')
+_
+V. La mémoire des justes sera éternelle.
+R. Ils ne craindront pas d’entendre une mauvaise nouvelle.
+_
+$Oremus
+v. Ô Dieu, dispensateur du pardon, qui poursuivez avec amour le salut des hommes, nous implorons Votre clémence : par l’intercession de la bienheureuse Marie toujours Vierge et de tous Vos saints, accordez aux frères de notre communauté qui ont quitté ce monde de parvenir à la béatitude éternelle. Par le Christ notre Seigneur.
+R. Ainsi soit-il.
+
+&special('Conclusio', 'Francais')
