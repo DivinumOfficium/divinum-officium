@@ -39,3 +39,33 @@ Tandis que le dragon * livrait bataille à l’archange Michel, on entendit la v
 Michel, Gabriel, * Chérubins et Séraphins ne cessent chaque jour de s’écrier : Vous êtes digne, Seigneur, de recevoir la gloire, alléluia.
 Anges du Seigneur, * bénissez le Seigneur à jamais.
 Anges, Archanges, * Trônes et Dominations, Principautés et Puissances, Vertus des cieux, louez le Seigneur du haut des cieux, alléluia.
+
+[Ant Matutinum]
+@CommuneM/C8:AntMatutinumM:1 s/;;\d+|$/;;5/
+@SanctiM/09-29:AntMatutinumM:2:s/98/8/
+@Sancti/09-29::3-4:s/14/10/ s/18/14/
+Michel, * gardien du paradis, que les milices angéliques honorent, intercédez pour nous auprès du Seigneur.;;18
+@Sancti/09-29::6:s/33/90/
+@Sancti/09-29::1:s/8/95/
+@SanctiCist/01-06::5:s/97/96/
+@Sancti/09-29::2:s/10/97/
+Michel * et ses anges combattaient contre le diable, et cet antique ennemi fut vaincu par eux.;;98
+@Sancti/09-29::8:s/96/102/
+@SanctiM/09-29:AntMatutinumM:1:s/89/103/
+;;266;267;268
+
+[Responsory12]
+R. Cette parole est digne de foi et mérite d’être reçue de tous : † Michel archange,
+* Qui a combattu contre le diable, a remporté la victoire par la grâce de Dieu, et cet antique ennemi a fait une grande chute.
+@Sancti/05-08:Responsory1:1:s/R\. /V. /
+R. Qui a combattu contre le diable, a remporté la victoire par la grâce de Dieu, et cet antique ennemi a fait une grande chute.
+
+[Responsory4]
+@Sancti/05-08:Responsory2:1-2
+V. On lui donna beaucoup d’encens pour qu’il le brûlât devant l’autel.
+@Sancti/05-08:Responsory2:4
+
+[Responsory2]
+@Sancti/05-08:Responsory7:1-2
+V. Ne craignez pas les outrages des hommes et ne redoutez pas leurs blasphèmes.
+@Sancti/05-08:Responsory7:4

@@ -1,2 +1,79 @@
 [Invit]
 Le Seigneur Roi, qui a racheté le monde par le mystère de la Croix, * Venez, adorons-Le.
+
+[Ant Vespera]
+Ô Croix admirable, qui effacez la blessure et rendez la santé !;;112;116;145;146;147
+
+[AntMatutinumOP]
+Nous adorons Votre Croix, Seigneur, nous louons et glorifions Votre sainte Résurrection, car voici que par la Croix la joie est venue dans le monde entier.;;95
+Elle resplendit, la Croix bienfaisante par laquelle le salut a été rendu au monde. La Croix est victorieuse, la Croix règne, la Croix repousse tout péché, alléluia.;;96
+
+[AntLaudes5]
+Elle resplendit, la Croix bénie où le Seigneur fut suspendu dans Sa chair et lava nos blessures de Son sang.
+
+[Ant Matutinum]
+@Sancti/05-03:Ant Matutinum:7 s/;;.*/;;8/
+@Sancti/05-03:Responsory6:1 s/R. // s/$/;;20/
+@Psalterium/Special/Major Special:Suffragium Feriale:3 s/Ant. // s/$/;;23/
+@Sancti/Brasilia/05-03:Ant Vespera:2 s/$/;;29/
+@Sancti/09-14:Ant Matutinum:9 s/;;.*/;;46/
+@SanctiCist/05-03:Responsory10:3 s/V. // s/[.:]$/;;65/
+@SanctiM/09-14:Responsory11:1-2 s/R. // s/\n\* (.)/ \l$1/ s/$/;;75/
+@:AntMatutinumOP:1
+@:AntMatutinumOP:2
+
+[Hymnus Matutinum]
+Salut, ô sainte Croix, salut, gloire du monde,
+Notre véritable espérance, source des vraies joies,
+Signe du salut, sauvegarde dans les périls,
+Bois vivifiant qui portes la vie de tous.
+_
+Ô Croix digne d’adoration, ô Croix qui donnes la vie,
+Nous que tu as rachetés, doux ornement du monde,
+Nous te louons sans cesse, sans cesse nous te chantons :
+Esclaves par le bois, par toi nous sommes libres.
+_
+Louange à Dieu le Père dans la Croix du Fils,
+Louange égale à l’Esprit Saint !
+Que l’Exaltation de la Croix soit la joie des anges,
+Citoyens du ciel, et l’honneur du monde.
+Amen.
+
+[Hymnus Laudes]
+Ô Christ, qui sur la Croix avez fait mourir le péché originel,
+Purifiez-nous de nos fautes personnelles.
+Prenez en pitié la fragilité humaine,
+Et par la sainte Croix pardonnez à ceux qui sont tombés.
+_
+Protégez, sauvez, bénissez, sanctifiez
+Tout le peuple par le signe de la Croix.
+Écartez les maladies du corps et de l’âme,
+Que nul péril ne résiste à ce signe.
+_
+Louange à Dieu le Père dans la Croix du Fils,
+Louange égale à l’Esprit Saint !
+Que l’Exaltation de la Croix soit la joie des anges,
+Citoyens du ciel, et l’honneur du monde.
+Amen.
+
+[Versum 2]
+V. Nous adorons Votre Croix, Seigneur.
+R. Nous faisons mémoire de Votre glorieuse Passion.
+
+[Capitulum Sexta]
+!1 Co 1:18
+La parole de la croix est une folie pour ceux qui périssent, mais pour ceux qui sont sauvés, c’est-à-dire pour nous, elle est la puissance de Dieu.
+
+[Lectio2]
+De l’Épître du bienheureux Apôtre Paul aux Galates
+@Tempora/Epi3-1:Lectio2:!2 s/7-10/8-12/
+@Tempora/Epi3-1:Lectio3:!1
+
+[Lectio7]
+Lecture du saint Évangile selon saint Jean
+!Jn 12:31-36
+En ce temps-là : Jésus dit à la foule des Juifs : C’est maintenant le jugement du monde, maintenant le prince de ce monde sera jeté dehors. Et le reste.
+_
+Homélie de saint Augustin, Évêque
+!Traité 52 sur S. Jean
+Le diable possédait le genre humain et, par la cédule des péchés, le tenait passible des supplices. Il dominait dans le cœur des infidèles. Les ayant trompés et réduits en captivité, il les entraînait à délaisser le Créateur pour adorer la créature. Mais par la foi au Christ, affermie par Sa mort et Sa Résurrection, par Son sang versé pour la rémission des péchés, des milliers de croyants sont délivrés de la domination du diable et unis au Corps du Christ. Sous un tel Chef, les membres fidèles sont animés par Son unique Esprit. C’est cette séparation, cette expulsion du diable du milieu de ceux qu’Il a rachetés, qu’Il appelle le jugement.
