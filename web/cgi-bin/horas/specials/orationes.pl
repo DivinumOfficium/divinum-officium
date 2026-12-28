@@ -1013,7 +1013,7 @@ sub getrefs {
       if (!$a) { $a = "$file $item $ind missing\n"; }
       $flag = 1;
 
-      if ($a =~ /\!.*?(octava|commemoratio|Commémoraison)(.*?)\n/i) {
+      if ($a =~ /\!.*?(octava|commemoratio)(.*?)\n/i) {
         my $oct = $2;
 
         if ($octavam =~ /$oct/) {
