@@ -1,15 +1,15 @@
 [Lectio9]
-@Sancti/03-12:Lectio7:s/ Vous donc qui êtes pasteurs.*//s
+@Sancti/03-12:Lectio7_:s/ Vous donc qui êtes pasteurs.*//s
 
 [Lectio10]
-@Sancti/03-12:Lectio7:s/.* (Vous donc qui êtes pasteurs)/$1/s s/ Car il est nécessaire que le prêtre.*//s
+@Sancti/03-12:Lectio7_:s/.* (Vous donc qui êtes pasteurs)/$1/s s/ Car il est nécessaire que le prêtre.*//s
 
 [Lectio11]
-@Sancti/03-12:Lectio7:s/.* (Car il est nécessaire que le prêtre)/$1/s s/$/~/
-@Sancti/03-12:Lectio8:s/ Je pense, frères très chers.*//s
+@Sancti/03-12:Lectio7_:s/.* (Car il est nécessaire que le prêtre)/$1/s s/$/~/
+@Sancti/03-12:Lectio8_:s/ Je pense, frères très chers.*//s
 
 [Lectio12]
-@Sancti/03-12:Lectio8:s/.* (Je pense, frères très chers)/$1/s s/ Et parce que, du fait même.*//s
+@Sancti/03-12:Lectio8_:s/.* (Je pense, frères très chers)/$1/s s/ Et parce que, du fait même.*//s
 
 [Lectio5]
 Grégoire le Grand, Romain, fils du sénateur Gordien, étudia la philosophie dans sa jeunesse et exerça la charge de préteur. Après la mort de son père, il bâtit six monastères en Sicile et, à Rome, dans sa propre maison, un septième sous le vocable de saint André. Il y fit profession monastique et en devint ensuite abbé. Créé peu après cardinal-diacre, il fut envoyé à Constantinople par le pape Pélage comme légat auprès de l’empereur Tibère Constantin.
