@@ -1189,7 +1189,7 @@ sub lectio : ScriptFunc {
 
         # In M1930, the assigned responsory when a Homily is commemorated only is sometimes different
         $winner{"Responsory$num"} = $w{"Responsory12C"} || $w{"Responsory$j0"};
-        $winner2{"Responsory$num"} = $w{"Responsory12C"} || $w{"Responsory$j0"};
+        $winner2{"Responsory$num"} = $commemoratio2{"Responsory12C"} || $commemoratio2{"Responsory$j0"};
       } elsif (!$lect_commem) {
         $j0 = 1;
         $lect_commem = $w{"Lectio1"};
@@ -1198,7 +1198,7 @@ sub lectio : ScriptFunc {
 
           # In M1930, the assigned responsory when a Homily is commemorated only is sometimes different
           $winner{"Responsory$num"} = $w{"Responsory12C"} || $w{"Responsory1"};
-          $winner2{"Responsory$num"} = $w{"Responsory12C"} || $w{"Responsory1"};
+          $winner2{"Responsory$num"} = $commemoratio2{"Responsory12C"} || $commemoratio2{"Responsory1"};
         }
       }
 
