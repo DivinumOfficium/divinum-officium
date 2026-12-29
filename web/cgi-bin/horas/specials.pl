@@ -144,7 +144,9 @@ sub specials {
 
     if ($item =~ /Commemoratio officii parvi/) {
       my %mariae = %{setupstring($lang, 'CommuneM/C12.txt')};
-      push(@s, $item, $mariae{"COP $hora"});
+      my $key = $item =~ s/\.//gr;
+      my $title = translate($key, $lang);
+      push(@s, $title eq $key ? $item : $title, $mariae{"COP $hora"});
       next;
     }
 

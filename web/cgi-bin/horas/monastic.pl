@@ -574,12 +574,23 @@ sub lectioE {
   }
 
   my $begin = shift @e;          # take first line
+  # The French missal sometimes retains the Latin heading.
+  if ($lang eq 'Francais' && $begin =~ /(?:sec[uú]ndum|selon(?: saint)?)\s+(Matth[æǽ]um|Matthaeum|Matthieu|[IJ]o[aá]nnem|Jean|Lucam|Luc|Marcum|Marc)\.?\s*P?\s*$/i) {
+    my $name = $1;
+    my $author = $name =~ /^Matt/i ? 'Matthieu' : $name =~ /^[IJ]/i ? 'Jean' : $name =~ /^Luc/i ? 'Luc' : 'Marc';
+    if ($version =~ /Praedicatorum/) {
+      $begin = "Selon saint $author";
+    } elsif ($begin =~ /^(?:Sequ[eé]ntia|In[ií]tium)\s*\+*\s*sancti Evang[eé]lii/i) {
+      my $kind = $begin =~ /^In/i ? 'Commencement' : 'Suite';
+      $begin = "$kind ++ du saint Évangile selon saint $author";
+    }
+  }
   $begin .= "\n" . shift(@e);    # add sigil
 
   if ($version =~ /^Monastic/) {
     $begin =~ s/\++/++/;         # correct crosses
     $begin .= "\nR. " . translate("Gloria tibi Domine", $lang);
-  } else {    # Ordo Praedicatorum: take to last words ex. 'Secundum Joannem'
+  } elsif ($begin !~ /^Selon saint /) {    # Ordo Praedicatorum: take to last words ex. 'Secundum Joannem'
     $begin =~ s/.*\s+(\p{Letter}+.?)\s+(\p{Letter}+)\.?\s*$/\1 \2/m;
   }
 
