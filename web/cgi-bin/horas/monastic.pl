@@ -568,18 +568,51 @@ sub lectioE {
       @e = split("\n", $mref{$s});
     } else {
 
+      # Try the proper of the feast or its common only after normal lookup failed.
+      my %sources = (
+        'SanctiM/08-22t.txt' => ['Sancti/07-29', 1],
+        'SanctiM/12-15.txt' => ['Sancti/12-08', 1],
+        'SanctiM/07-01t.txt' => ['Sancti/06-24', 1],
+        'SanctiM/09-15t.txt' => ['Sancti/09-08', 1],
+        'SanctiCist/06-29.txt' => ['Commune/Coronatio', 1],
+        'SanctiCist/08-27Coct.txt' => ['Commune/C4a'],
+        'SanctiOP/04-24OP.txt' => [$lang eq 'Latin' ? 'Sancti/aliquibus locis/Quadp3-5-SpinisDNJC' : 'SanctiCist/08-11C'],
+        'SanctiOP/11-12OP.txt' => ['CommuneM/C5b', 0, 'Evangelium in 3 loco'],
+        'SanctiOP/12-25.txt' => ['Sancti/12-25m3', 1],
+      );
+      if ($version =~ /Monastic Tridentinum 1617/) {
+        $sources{$_} = ['Commune/C2p'] for qw(SanctiM/04-23.txt SanctiM/04-29.txt Sancti/05-07.txt);
+      }
+      if (my $source = $sources{$winner}) {
+        my ($path, $mass, $section) = @$source;
+        my $book = setupstring($mass ? "../missa/$lg" : $lang, "$path.txt");
+        my $text = $book->{$section || 'Evangelium'};
+        @e = split("\n", $text) if $text && $text !~ /^@/;
+      }
+
       # Add empty Gospel to avoid formatting issues
-      @e = ('Sequéntia ++ sancti Evangélii secúndum /:...:/', '!...', 'In illo témpore: /:...:/');
+      @e = ('Sequéntia ++ sancti Evangélii secúndum /:...:/', '!...', 'In illo témpore: /:...:/') unless @e > 2 && $e[0] !~ /^@/;
     }
   }
 
   my $begin = shift @e;          # take first line
+  # The French missal sometimes retains the Latin heading.
+  if ($lang eq 'Francais' && $begin =~ /(?:sec[uú]ndum|selon(?: saint)?)\s+(Matth[æǽ]um|Matthaeum|Matthieu|[IJ]o[aá]nnem|Jean|Lucam|Luc|Marcum|Marc)\.?\s*P?\s*$/i) {
+    my $name = $1;
+    my $author = $name =~ /^Matt/i ? 'Matthieu' : $name =~ /^[IJ]/i ? 'Jean' : $name =~ /^Luc/i ? 'Luc' : 'Marc';
+    if ($version =~ /Praedicatorum/) {
+      $begin = "Selon saint $author";
+    } elsif ($begin =~ /^(?:Sequ[eé]ntia|In[ií]tium)\s*\+*\s*sancti Evang[eé]lii/i) {
+      my $kind = $begin =~ /^In/i ? 'Commencement' : 'Suite';
+      $begin = "$kind ++ du saint Évangile selon saint $author";
+    }
+  }
   $begin .= "\n" . shift(@e);    # add sigil
 
   if ($version =~ /^Monastic/) {
     $begin =~ s/\++/++/;         # correct crosses
     $begin .= "\nR. " . translate("Gloria tibi Domine", $lang);
-  } else {    # Ordo Praedicatorum: take to last words ex. 'Secundum Joannem'
+  } elsif ($begin !~ /^Selon saint /) {    # Ordo Praedicatorum: take to last words ex. 'Secundum Joannem'
     $begin =~ s/.*\s+(\p{Letter}+.?)\s+(\p{Letter}+)\.?\s*$/\1 \2/m;
   }
 

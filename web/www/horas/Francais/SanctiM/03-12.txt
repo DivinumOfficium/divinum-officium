@@ -1,16 +1,25 @@
-[Lectio9] (nisi rubrica tridentina)
-@Sancti/03-12:Lectio7:s/ Eh bien, elle demeure.*//s
+[Lectio9]
+@Sancti/03-12:Lectio7_:s/ Vous donc qui êtes pasteurs.*//s
 
-[Lectio10] (nisi rubrica tridentina)
-@Sancti/03-12:Lectio7:s/.* (Eh bien, elle demeure)/$1/s s/$/~/
-@Sancti/03-12:Lectio8:s/ C’est ainsi, mes bien-aimés.*//s
+[Lectio10]
+@Sancti/03-12:Lectio7_:s/.* (Vous donc qui êtes pasteurs)/$1/s
 
-[Lectio11] (nisi rubrica tridentina)
-@Sancti/03-12:Lectio8:s/.* (C’est ainsi, mes bien-aimés)/$1/s s/$/~/
-@Sancti/03-12:Lectio9:s/ Vous êtes, comme dit l’Apôtre.*//s
+[Lectio11]
+@Sancti/03-12:Lectio8_
 
-[Lectio12] (nisi rubrica tridentina)
-@Sancti/03-12:Lectio9:s/.* (Vous êtes, comme dit l’Apôtre)/$1/s
+[Lectio9] (rubrica 196)
+@Sancti/04-11:Lectio7:s/ Ce que la Vérité a établi demeure.*//s
+
+[Lectio10] (rubrica 196)
+@Sancti/04-11:Lectio7:s/.* (Ce que la Vérité a établi demeure)/$1/s s/$/~/
+@Sancti/04-11:Lectio8:s/ C’est donc aussi, mes bien-aimés.*//s
+
+[Lectio11] (rubrica 196)
+@Sancti/04-11:Lectio8:s/.* (C’est donc aussi, mes bien-aimés)/$1/s s/$/~/
+@Sancti/04-11:Lectio9:s/ Vous êtes, comme le dit l’Apôtre.*//s
+
+[Lectio12] (rubrica 196)
+@Sancti/04-11:Lectio9:s/.* (Vous êtes, comme le dit l’Apôtre)/$1/s
 
 [Hymnus Vespera]
 v. Jadis apôtre des Anglais,
@@ -104,3 +113,8 @@ Le bienheureux Grégoire, * élevé sur la chaire de Pierre, justifia par ses ac
 Pasteur éminent, * il donna le modèle et la règle de la vie pastorale.;;111
 Tandis qu’il dévoilait * les mystères de la sainte Écriture, une colombe plus blanche que la neige apparut.;;112
 Grégoire, * miroir des moines, père de Rome, délices du monde.;;131
+
+[Evangelium]
+Suite ++ du saint Évangile selon saint Matthieu
+!Mt 16:13-19
+En ce temps-là : Jésus vint aux environs de Césarée de Philippe, et il interrogeait ses disciples, en disant : Que disent les hommes touchant le Fils de l’homme ? Ils lui répondirent : Les uns, qu’il est Jean-Baptiste ; les autres, Élie ; les autres, Jérémie, ou quelqu’un des prophètes. Jésus leur dit : Et vous, qui dites-vous que je suis ? Simon-Pierre, prenant la parole, dit : Vous êtes le Christ, le Fils du Dieu vivant. Jésus lui répondit : Tu es bienheureux, Simon, fils de Jonas, parce que ce n’est pas la chair et le sang qui t’ont révélé cela, mais mon Père qui est dans les cieux. Et moi, je te dis que tu es Pierre, et que sur cette pierre je bâtirai mon Église, et les portes de l’enfer ne prévaudront point contre elle. Et je te donnerai les clefs du royaume des cieux ; et tout ce que tu lieras sur la terre sera lié aussi dans les cieux, et tout ce que tu délieras sur la terre sera délié dans les cieux.
