@@ -1,0 +1,5 @@
+[Lectio9]
+@Sancti/09-15t:Lectio7:s/ À ces paroles.*//s
+
+[Lectio10]
+@Sancti/09-15t:Lectio7:s/.* (?=À ces paroles)//s
