@@ -481,8 +481,10 @@ $Dulce nomen
 $ant Salve Regina
 (sed tempore post Epiphaniam aut Septuagesimæ aut Quadragesimæ aut Passionis dicitur)
 $ant Ave Regina caelorum
-(sed Adventus aut Nativitatis aut Epiphaniæ aut post partum dicitur)
-$ant Alma Redemptoris Mater
+(sed Adventus dicitur) 
+$ant Alma Redemptoris Mater in Adventu
+(sed Nativitatis aut Epiphaniæ aut post partum dicitur)
+$ant Alma Redemptoris Mater post Partum
 (sed Paschali)
 $ant Regina caeli
 (sed rubrica cisterciensis)
