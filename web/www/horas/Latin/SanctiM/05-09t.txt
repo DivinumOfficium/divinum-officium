@@ -1,0 +1,17 @@
+@SanctiM/05-09
+
+[Rule]
+vide C4a;
+12 lectiones
+
+[Lectio5]
+@Sancti/05-09:Lectio4
+
+[Lectio6]
+@Sancti/05-09:Lectio5:s/Itaque.*//
+
+[Lectio7]
+@Sancti/05-09:Lectio5:s/.*(Itaque)/$1/
+
+[Lectio8]
+@Sancti/05-09:Lectio6

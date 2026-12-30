@@ -1,1 +1,31 @@
 @Sancti/05-12
+
+[Rule] (rubrica 1617)
+vide C3a-1
+12 lectiones
+
+[Lectio5]
+@Sancti/05-12:Lectio4
+
+[Lectio6]
+@Sancti/05-12:Lectio5:s/Demum.*//
+
+[Lectio7]
+@Sancti/05-12:Lectio5:s/.*(Demum)/$1/
+
+[Lectio8]
+@Sancti/05-12:Lectio6
+
+[Lectio9]
+@Sancti/05-12:Lectio7:s/Redemptor.*//s
+
+[Lectio10]
+@Sancti/05-12:Lectio7:7 s/.*(Redemptor)/$1/s s/$/~/
+@Sancti/05-12:Lectio8:s/Ecce.*//
+
+[Lectio11]
+@Sancti/05-12:Lectio8:s/.*?(Ecce)/$1/
+
+[Lectio12]
+@Sancti/05-12:Lectio9
+

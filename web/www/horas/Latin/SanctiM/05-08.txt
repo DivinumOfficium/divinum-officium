@@ -1,0 +1,39 @@
+@SanctiM/09-29
+
+[Officium]
+@Sancti/05-08
+
+[Rank]
+;;Duplex majus;;4;;
+
+[Rule] (rubrica 1617)
+proprium
+12 lectiones
+Quorum Festum
+
+[Lectio5]
+@Sancti/05-08:Lectio4:s/Gelásio.*//
+
+[Lectio6]
+@Sancti/05-08:Lectio4:s/.*(Gelásio)/$1/s s/$/~/
+@Sancti/05-08:Lectio5:s/Cum.*//s
+
+[Lectio7]
+@Sancti/05-08:Lectio5:s/.*(Cum)/$1/s
+
+[Lectio8]
+@Sancti/05-08:Lectio6
+
+[Lectio9]
+@Sancti/05-08:Lectio7:s/Reverténdum.*//
+
+[Lectio10]
+@Sancti/05-08:Lectio7:s/.*(Reverténdum)/$1/s s/$/~/
+@Sancti/05-08:Lectio8:s/Ideo.*//
+
+[Lectio11]
+@Sancti/05-08:Lectio8:s/.*(Ideo)/$1/s s/$/~/
+@Sancti/05-08:Lectio9:s/Ergo.*//
+
+[Lectio12]
+@Sancti/05-08:Lectio9:s/.*?(Ergo)/$1/s

@@ -1206,7 +1206,14 @@ sub lectio : ScriptFunc {
         setbuild2("Lectio ultima: Commemoratio ex Proprio de Tempore (#$j0)");
         my %comm = %{setupstring($lang, 'Psalterium/Comment.txt')};
         my @comm = split("\n", $comm{'Lectio'});
-        $comment = ($commemoratio{Rank} =~ /Feria/) ? $comm[0] : ($commemoratio =~ /01\-05\./) ? $comm[3] : $comm[1];
+
+        if ($commemoratio{Rank} =~ /in.*octava/i && $version =~ /monastic/i) {
+          my @wrank = split(";;", $w{Rank});
+          $comment = translate("Commemoratio", $lang) . " $wrank[0]";
+        } else {
+          $comment =
+            ($commemoratio{Rank} =~ /Feria|Sabbato/) ? $comm[0] : ($commemoratio =~ /01\-05\./) ? $comm[3] : $comm[1];
+        }
         $lect = setfont($redfont, $comment) . "\n$lect_commem";
         $L9winnerflag = 1;
       }

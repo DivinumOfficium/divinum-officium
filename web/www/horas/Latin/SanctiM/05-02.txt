@@ -1,7 +1,35 @@
 @Sancti/05-02
 
-[Responsory1]
+[Rule] (rubrica 1617)
+vide C4a;
+12 lectiones
+
+[Responsory1] (nisi rubrica 1617)
 @Commune/C4a:Responsory8
 
-[Ant 3] (nisi rubrica cisterciensis)
+[Lectio5]
+@Sancti/05-02:Lectio4
+
+[Lectio6]
+@Sancti/05-02:Lectio5: s/Quam ob rem.*//
+
+[Lectio7]
+@Sancti/05-02:Lectio5: s/.*Quam ob rem/Quamobrem/
+
+[Lectio8]
+@Sancti/05-02:Lectio6
+
+[Lectio9]
+@Sancti/05-02:Lectio7
+
+[Lectio10]
+@Sancti/05-02:Lectio8: s/Ideoque.*//
+
+[Lectio11]
+@Sancti/05-02:Lectio8: s/.*(Ideoque)/$1/
+
+[Lectio12]
+@Sancti/05-02:Lectio9
+
+[Ant 3] (nisi rubrica tridentina)
 @Commune/C4a:Ant 1:s/N\./Athanási/

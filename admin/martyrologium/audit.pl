@@ -353,7 +353,7 @@ foreach my $day (@days) {
 
       foreach my $n (sort keys %got) {
         next if $wanted{$n};
-        problem('columns', "$day $v->[0] $lang", "on the page but the index does not name it: $n",);
+        problem('columns', "$day $v->[0] $lang", "on the page but the index does not name it: $n");
       }
     }
   }
@@ -520,7 +520,8 @@ foreach my $day (@days) {
         next if grep {
           my $p = $_;
           !grep {
-            Cognates::cognate($p, $_) && !grep { Cognates::cognate($_, $p) } @his
+            Cognates::cognate($p, $_) && !grep { Cognates::cognate($_, $p) }
+              @his
           } @names;
         } @part;
 
@@ -540,7 +541,7 @@ foreach my $day (@days) {
         # than the Latin does under the same key
         my $lat = $by{Latin}{$other};
         next if defined $lat && length($t) < 1.4 * length($lat);
-        problem('repeats', "$day $lang [$key]", "filled from the fallback, but [$other] already says him",);
+        problem('repeats', "$day $lang [$key]", "filled from the fallback, but [$other] already says him");
         last;
       }
     }
