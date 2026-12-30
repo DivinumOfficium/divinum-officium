@@ -60,7 +60,7 @@ $langfb = 'English';
 my ($old, $verbose);
 GetOptions(
   'old=s' => \$old,
-  'verbose' => \$verbose
+  'verbose' => \$verbose,
 ) or die "usage: differential.pl --old <tree> [--verbose]\n";
 die "usage: differential.pl --old <tree>\n" unless $old && -d $old;
 
@@ -135,7 +135,8 @@ sub own_keys {
   my ($lang, $day) = @_;
   my $own = main::_elogia_own($lang, $day) || {};
   return map { ("$day:$_" => 1) } grep {
-    grep { defined $_->[1] } @{$own->{$_}}
+    grep { defined $_->[1] }
+      @{$own->{$_}}
   } keys %$own;
 }
 
@@ -402,7 +403,7 @@ foreach my $lang (@langs) {
           account('book', "$lang $day $v->[0]", 'recension wording');
           next;
         }
-        account("UNEXPLAINED", "$lang $day $v->[0]", "gone from the page: " . substr($line, 0, 70), $line,);
+        account("UNEXPLAINED", "$lang $day $v->[0]", "gone from the page: " . substr($line, 0, 70), $line);
       }
 
       foreach my $line (@nn) {
@@ -442,7 +443,7 @@ foreach my $lang (@langs) {
           account('rubric', "$lang $day $v->[0]", "[$key] now shown");
           next;
         }
-        account("UNEXPLAINED", "$lang $day $v->[0]", "new on the page: " . substr($line, 0, 70), $line,);
+        account("UNEXPLAINED", "$lang $day $v->[0]", "new on the page: " . substr($line, 0, 70), $line);
       }
 
       # How many times, and not only whether.  A line the book prints
@@ -459,7 +460,7 @@ foreach my $lang (@langs) {
         account(
           'UNEXPLAINED',
           "$lang $day $v->[0]",
-          sprintf('gone from the page: printed %d times, now %d: %s', $oc{$line}, $nc{$line}, substr($line, 0, 46),),
+          sprintf('gone from the page: printed %d times, now %d: %s', $oc{$line}, $nc{$line}, substr($line, 0, 46)),
           $line,
         );
       }

@@ -576,13 +576,16 @@ sub lectioE {
         'SanctiM/09-15t.txt' => ['Sancti/09-08', 1],
         'SanctiCist/06-29.txt' => ['Commune/Coronatio', 1],
         'SanctiCist/08-27Coct.txt' => ['Commune/C4a'],
-        'SanctiOP/04-24OP.txt' => [$lang eq 'Latin' ? 'Sancti/aliquibus locis/Quadp3-5-SpinisDNJC' : 'SanctiCist/08-11C'],
+        'SanctiOP/04-24OP.txt' =>
+          [$lang eq 'Latin' ? 'Sancti/aliquibus locis/Quadp3-5-SpinisDNJC' : 'SanctiCist/08-11C'],
         'SanctiOP/11-12OP.txt' => ['CommuneM/C5b', 0, 'Evangelium in 3 loco'],
         'SanctiOP/12-25.txt' => ['Sancti/12-25m3', 1],
       );
+
       if ($version =~ /Monastic Tridentinum 1617/) {
         $sources{$_} = ['Commune/C2p'] for qw(SanctiM/04-23.txt SanctiM/04-29.txt Sancti/05-07.txt);
       }
+
       if (my $source = $sources{$winner}) {
         my ($path, $mass, $section) = @$source;
         my $book = setupstring($mass ? "../missa/$lg" : $lang, "$path.txt");
@@ -591,15 +594,21 @@ sub lectioE {
       }
 
       # Add empty Gospel to avoid formatting issues
-      @e = ('Sequéntia ++ sancti Evangélii secúndum /:...:/', '!...', 'In illo témpore: /:...:/') unless @e > 2 && $e[0] !~ /^@/;
+      @e = ('Sequéntia ++ sancti Evangélii secúndum /:...:/', '!...', 'In illo témpore: /:...:/')
+        unless @e > 2 && $e[0] !~ /^@/;
     }
   }
 
-  my $begin = shift @e;          # take first line
-  # The French missal sometimes retains the Latin heading.
-  if ($lang eq 'Francais' && $begin =~ /(?:sec[uú]ndum|selon(?: saint)?)\s+(Matth[æǽ]um|Matthaeum|Matthieu|[IJ]o[aá]nnem|Jean|Lucam|Luc|Marcum|Marc)\.?\s*P?\s*$/i) {
+  my $begin = shift @e;    # take first line
+                           # The French missal sometimes retains the Latin heading.
+
+  if ( $lang eq 'Francais'
+    && $begin =~
+    /(?:sec[uú]ndum|selon(?: saint)?)\s+(Matth[æǽ]um|Matthaeum|Matthieu|[IJ]o[aá]nnem|Jean|Lucam|Luc|Marcum|Marc)\.?\s*P?\s*$/i
+  ) {
     my $name = $1;
     my $author = $name =~ /^Matt/i ? 'Matthieu' : $name =~ /^[IJ]/i ? 'Jean' : $name =~ /^Luc/i ? 'Luc' : 'Marc';
+
     if ($version =~ /Praedicatorum/) {
       $begin = "Selon saint $author";
     } elsif ($begin =~ /^(?:Sequ[eé]ntia|In[ií]tium)\s*\+*\s*sancti Evang[eé]lii/i) {
@@ -616,12 +625,12 @@ sub lectioE {
     $begin =~ s/.*\s+(\p{Letter}+.?)\s+(\p{Letter}+)\.?\s*$/\1 \2/m;
   }
 
-  @e = grep { !/^!/ } @e;     # remove rubrics
-  $e[0] =~ s/^(v. )?/v. /;    # add initial to text
+  @e = grep { !/^!/ } @e;                  # remove rubrics
+  $e[0] =~ s/^(v. )?/v. /;                 # add initial to text
 
-  if ($version =~ /Praedicatorum/) {    # cut on ¶ mark
+  if ($version =~ /Praedicatorum/) {       # cut on ¶ mark
     $e[0] =~ s/\s*¶.*//s;
-  } else {                              # remove ¶ mark
+  } else {                                 # remove ¶ mark
     $e[0] =~ s/\s*¶//s;
   }
 

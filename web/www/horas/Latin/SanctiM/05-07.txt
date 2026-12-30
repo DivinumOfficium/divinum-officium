@@ -1,0 +1,17 @@
+@Sancti/05-07
+
+[Rule] (rubrica 1617)
+vide C2-1;
+12 lectiones
+
+[Lectio5]
+@Sancti/05-07:Lectio4
+
+[Lectio6]
+@Sancti/05-07:Lectio5: s/Conditióne.*//
+
+[Lectio7]
+@Sancti/05-07:Lectio5: s/.*(Conditióne)/$1/
+
+[Lectio8]
+@Sancti/05-07:Lectio6

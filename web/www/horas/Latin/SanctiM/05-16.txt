@@ -1,0 +1,8 @@
+@Sancti/05-16
+
+[Lectio94_]
+Quam cum multis annis summa cum laude gubernásset, sanctis opéribus et miráculis clarus, quiévit in pace: cujus virtus præcipue in effugandis spirítibus immundis elucet. Eum vero Cælestinus Papa Tertius in Sanctorum numerum retulit.
+
+[Lectio94] (rubrica 1617)
+@Sancti/05-16:Lectio4: s/(præfícitur).*/$1./ s/$/~/
+@:Lectio94_
