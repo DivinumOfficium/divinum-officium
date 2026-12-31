@@ -67,7 +67,7 @@ sub ordo_entry {
 
   if (@commemoentries > ($winner =~ /Tempora/i && $commemoentries[0] !~ /Tempora/ ? 0 : 1)) {
     for my $ind (($winner =~ /Tempora/i && $commemoentries[0] !~ /Tempora/ ? 0 : 1) .. @commemoentries - 1) {
-      my %com = %{setupstring('Latin', "$commemoentries[$ind].txt")};
+      my %com = %{setupstring($lang1 || 'Latin', "$commemoentries[$ind].txt")};
       my @comRank = split(';;', $com{Rank});
 
       # 1960: No Commemoration of Festum Domini on Festum Domini and Vigil of Peter and Paul on Sunday
