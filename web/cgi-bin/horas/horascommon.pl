@@ -1011,11 +1011,21 @@ sub concurrence {
     $octvespera = 1;
   }
 
-  if (($ctrank[0] =~ /(?<!De )Dominica|Trinitatis/i || $ctrank[0] =~ /De Dominica .* Nativitatis/i)
-    && !($version =~ /19(?:55|6)|altovadensis/i && $ctrank[0] =~ /Dominica Resurrectionis/i))
-  {
+  if (
+    (
+      # If tomorrow is a Sunday, get rid of today's tempora completely;
+      # necessary Commemorations are handled in the Sunday's database file
+      $ctrank[0] =~ /(?<!De )Dominica|Trinitatis/i
 
-    # if tomorrow is a Sunday, get rid of today's tempora completely; necessary Commemorations are handled in the Sunday database file
+      # Tridentine pre-1900: If tomorrow is Saturday, December 30, remove today's tempora
+      #                      to avoid double commemoration of the Octave of the Nativity
+      || ($ctrank[0] =~ /(?:De Dominica|Diei VI) .* Nativitatis/i && $dayofweek > 0)
+    )
+
+    # After 1955: No more first Vespers for Easter Sunday
+    && !($version =~ /19(?:55|6)|altovadensis/i && $ctrank[0] =~ /Dominica Resurrectionis/i)
+  ) {
+
     if ($sanctoraloffice && $srank[0] !~ /infra octavam Nativitatis$/i) {
       if ($commemoentries[0] =~ /tempora/i) {
         shift @commemoentries;
@@ -1059,11 +1069,16 @@ sub concurrence {
     || ( $cwinner{Rank} =~ /Feria|Sabbato|Vigilia|Quat[t]*uor/i
       && $cwinner{Rank} !~ /in Vigilia Epi|in octava|infra octavam|Dominica|C10/i)
 
-    # before DA infra octavam always gets commemorated as at 2nd Vespers; after DA also when the office is of the octave
-    || ( $cwinner{Rank} =~ /infra octavam|Vigilia Pent/i
+    # before DA:  infra octavam always gets commemorated as at 2nd Vespers;
+    # Trid 1906:  if S. Thomæ Cantuariensis is on Sunday, prevent duplicate commemorations
+    # after DA:   infra 8vam at 2nd vespers also when the office is of the octave
+    || (
+         $cwinner{Rank} =~ /infra octavam|Vigilia Pent/i
       && $cwinner{Rank} !~ /Dominica/i
       && ($version =~ /trident/i || $sanctoraloffice == $csanctoraloffice)
-      && $winner{Rank} =~ /infra octavam|post Octavam Asc|Quat.*Pent|Dominica (Resurrectionis|Pentecostes)/i)
+      && ( $winner{Rank} =~ /infra octavam|post Octavam Asc|Quat.*Pent|Dominica (Resurrectionis|Pentecostes)/i
+        || $trank[0] =~ /Dominica infra octavam Nat/i)
+    )
 
     # infra 8vam Pasch & Pent
     || ($weekname =~ /Pasc[07]/i && $cwinner{Rank} !~ /Dominica/i)

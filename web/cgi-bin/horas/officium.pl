@@ -249,6 +249,7 @@ if ($command =~ /setup(.*)/i) {
             print par_c("<BR/><BR/>" . html_dayhead($vesperahead));
           }
         }
+        our $precesferiales = 0;    # Do not inherit the preceding Hour's preces. (see #6067)
         horas($hora);
       }
 
