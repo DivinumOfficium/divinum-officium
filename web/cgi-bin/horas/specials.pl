@@ -22,7 +22,8 @@ sub specials {
   my $s = shift;
   my $lang = shift;
   my $special = shift;
-  $octavam = '';    #check duplicate commemorations
+  local $precesferiales = 0;    # Do not inherit the preceding Hour's preces in the first column.
+  $octavam = '';                #check duplicate commemorations
   my %w = columnsel($lang) ? %winner : %winner2;
 
   if ($column == 1) {
