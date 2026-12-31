@@ -782,8 +782,13 @@ sub lectio : ScriptFunc {
   my $nocturn = int(($num - 1) / ($rule =~ /12 lectiones/i ? 4 : 3)) + 1;
 
   # Prepares for case of commemorated homily instead of scripture
+  local %winner = %winner if $num == 9 && $version =~ /1617/;
+  local %winner2 = %winner2 if $num == 9 && $version =~ /1617/;
   my $homilyflag = (exists($commemoratio{Lectio1})
       && $commemoratio{Lectio1} =~ /\!(Matt|Mark|Marc|Luke|Luc|Joannes|John)\s+[0-9]+\:[0-9]+\-[0-9]+/i) ? 1 : 0;
+
+  $homilyflag = 1
+    if $version =~ /1617/ && $commemoratio{Lectio1} && $commemoratio{Lectio1} =~ /!(?:Lc|Mc)\s+\d+:\d+-\d+/i;
 
   if ($homilyflag && $commemoratio{Rank} =~ /vigilia/i) {
     $homilyflag = 9;
@@ -1207,7 +1212,13 @@ sub lectio : ScriptFunc {
         my %comm = %{setupstring($lang, 'Psalterium/Comment.txt')};
         my @comm = split("\n", $comm{'Lectio'});
 
-        if ($commemoratio{Rank} =~ /in.*octava/i && $version =~ /monastic/i) {
+        my $commem_rank = $commemoratio{Rank};
+
+        if ($version =~ /1617/ && $lang1 ne 'Latin' && $lang2 eq 'Latin') {
+          $commem_rank = $commemoratio2{Rank};
+        }
+
+        if ($commem_rank =~ /in.*octava/i && $version =~ /monastic/i) {
           my @wrank = split(";;", $w{Rank});
           $comment = translate("Commemoratio", $lang) . " $wrank[0]";
         } else {

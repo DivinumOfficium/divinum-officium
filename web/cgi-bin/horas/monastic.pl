@@ -250,6 +250,12 @@ sub psalmi_matutinum_monastic {
   }
   nocturn(1, $lang, \@psalmi, (0 .. 7));
 
+  my $seasonal_rank = $winner{Rank};
+
+  if ($lang1 ne 'Latin' && $version =~ /1617/ && $dayname[0] =~ /Pasc[1-6]/i && $winner =~ /Tempora/i) {
+    $seasonal_rank = setupstring("Latin", $winner)->{Rank};
+  }
+
   if (
     (
       $rule =~ /12 lectiones/ || ((($rank >= 4 && $version =~ /divino/i) || ($rank >= 2 && $version =~ /trident/i))
@@ -261,7 +267,7 @@ sub psalmi_matutinum_monastic {
     lectiones(1, $lang);    # first Nocturn of 4 lessons (
   } elsif ($dayname[0] =~ /(Pasc[1-6]|Pent)/i
     && monthday($day, $month, $year, ($version =~ /196/) + 0, 0) !~ /^11[1-5]\-/
-    && $winner{Rank} !~ /vigil|quat(t?)uor|infra octavam|post octavam asc|Dominica/i
+    && $seasonal_rank !~ /vigil|quat(t?)uor|infra octavam|post octavam asc|Dominica/i
     && ($winner{Rank} !~ /secunda.*roga/i || $version =~ /196/)
     && $rule !~ /3 lectiones/)
   {
