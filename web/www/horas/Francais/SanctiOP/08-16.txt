@@ -1,0 +1,9 @@
+[Lectio7]
+@Sancti/09-15t::s/ À ces paroles.*//s
+
+[Lectio8]
+@Sancti/09-15t:Lectio7:s/.* (?=À ces paroles)//s s/$/~/
+@Sancti/09-15t:Lectio8:s/ Autant que la raison.*//s
+
+[Lectio9]
+@Sancti/09-15t:Lectio8:s/.* (?=Autant que la raison)//s

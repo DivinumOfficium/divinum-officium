@@ -1,2 +1,12 @@
 [Ant 3]
 Jésus sortit * de la ville et se rendit à Béthanie. Là, Il les instruisait du royaume de Dieu.
+
+[Lectio1]
+@Tempora/Quad1-2::s/ Par sa malédiction.*//s
+
+[Lectio2]
+@Tempora/Quad1-2:Lectio1:s/.* (?=Par sa malédiction)//s s/$/~/
+@Tempora/Quad1-2:Lectio2:s/ Et cependant on peut croire.*//s
+
+[Lectio3]
+@Tempora/Quad1-2:Lectio3:s/ Car si le Seigneur ne souffre.*//s

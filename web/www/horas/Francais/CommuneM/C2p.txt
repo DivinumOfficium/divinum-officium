@@ -25,10 +25,10 @@
 @Commune/C2p:Lectio6 in 2 loco:s/.*? (. Que)/$1/s
 
 [Lectio9 in 2 loco]
-@Commune/C2p:Lectio7 in 2 loco:s/Jésus.*//s
+@Commune/C2p:Lectio7 in 2 loco:s/ Jésus-Christ.*//s
 
 [Lectio10 in 2 loco]
-@Commune/C2p:Lectio7 in 2 loco:s/.* (Jésus)/$1/s s/$/~/
+@Commune/C2p:Lectio7 in 2 loco:s/.* (Jésus-Christ)/$1/s s/$/~/
 @Commune/C2p:Lectio8 in 2 loco:s/Les branches.*//s
 
 [Lectio11 in 2 loco]

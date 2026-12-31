@@ -1,0 +1,9 @@
+[Lectio1]
+@Sancti/08-09t::s/ De même que l’art.*//s
+
+[Lectio2]
+@Sancti/08-09t:Lectio1:s/.* (?=De même que l’art)//s s/$/~/
+@Sancti/08-09t:Lectio2:s/ Mais écoutons.*//s
+
+[Lectio3]
+@Sancti/08-09t:Lectio2:s/.* (?=Mais écoutons)//s

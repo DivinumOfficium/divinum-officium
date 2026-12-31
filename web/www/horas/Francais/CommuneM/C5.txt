@@ -30,3 +30,13 @@ R. Ô saintes louanges du bienheureux N. ! Ô amour inestimable de la charité !
 * Il a été uni à la vie éternelle.
 V. Pour lui, vivre, c’était le Christ, et mourir, un gain.
 R. Il a été uni à la vie éternelle.
+
+[Lectio9 in 2 loco]
+@Commune/C5:Lectio7 in 2 loco:s/ C’est pourquoi, en.*//s
+
+[Lectio10 in 2 loco]
+@Commune/C5:Lectio7 in 2 loco:s/.* (?=C’est pourquoi, en)//s s/$/~/
+@Commune/C5:Lectio8 in 2 loco:s/ C’est de quoi l’Ap.*//s
+
+[Lectio11 in 2 loco]
+@Commune/C5:Lectio8 in 2 loco:s/.* (?=C’est de quoi l’Ap)//s
