@@ -525,7 +525,7 @@ sub oratio {
             $c = '';
           }
 
-          if ($c && $octvespera && $c =~ /$octavestring/) {
+          if ($c && $octvespera && $c =~ /$octavestring/i) {
             setbuild2("Substitute Commemoratio of Octave to $octvespera");
 
             if (exists($c{"Commemoratio $octvespera"})) {
@@ -1008,7 +1008,7 @@ sub getrefs {
       if (!$a) { $a = "$file $item $ind missing\n"; }
       $flag = 1;
 
-      if ($a =~ /\!.*?(octava|commemoratio)(.*?)\n/i) {
+      if ($a =~ /\!.*?(octava|commemoratio|commémoraison)(.*?)\n/i) {
         my $oct = $2;
 
         if ($octavam =~ /$oct/) {
