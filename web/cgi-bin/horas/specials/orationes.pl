@@ -371,6 +371,7 @@ sub oratio {
 
         if ($c && $octvespera && $octvespera != $cvespera && $c =~ /$octavestring/i) {
           setbuild2("Substitute Commemoratio of Octave to Vesp-$octvespera");
+          our $octavam = '';
           $c = getcommemoratio($cwinner, $octvespera, $lang);
           %c = %{officestring($lang, $cwinner, $octvespera == 1 && $cwinner =~ /tempora/i)};
         }
@@ -527,6 +528,7 @@ sub oratio {
 
           if ($c && $octvespera && $c =~ /$octavestring/i) {
             setbuild2("Substitute Commemoratio of Octave to $octvespera");
+            our $octavam = '';
 
             if (exists($c{"Commemoratio $octvespera"})) {
               $c = getrefs($c{"Commemoratio $octvespera"}, $lang, $octvespera, $latc{Rule});
@@ -969,6 +971,8 @@ sub getrefs {
   my %s = {};
   my %c = {};
 
+  our $octavam;
+
   while (
     $w =~ /
     (.*?)               # Prelude
@@ -1008,13 +1012,13 @@ sub getrefs {
       if (!$a) { $a = "$file $item $ind missing\n"; }
       $flag = 1;
 
-      if ($a =~ /\!.*?(octava|commemoratio|commémoraison)(.*?)\n/i) {
-        my $oct = $2;
+      if ($a =~ /^\!(.*?)\n/i) {
+        my $oct = $1;
 
         if ($octavam =~ /$oct/) {
           $flag = 0;
         } else {
-          $octavam .= $oct;
+          $octavam .= "$oct :: ";
         }
       }
 
