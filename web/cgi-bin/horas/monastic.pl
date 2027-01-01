@@ -31,6 +31,8 @@ sub psalmi_matutinum_monastic {
   my $lang = shift;
   our $psalmnum1 = our $psalmnum2 = -1;    # Psalm 3 as 0
 
+  our %winnerL;
+
   #** reads the set of antiphons-psalms from the psalterium
   my %psalmi = %{setupstring($lang, 'Psalterium/Psalmi/Psalmi matutinum.txt')};
   my @psalmi = split("\n", $psalmi{"Daym$dayofweek"});
@@ -256,13 +258,13 @@ sub psalmi_matutinum_monastic {
         && $dayname[1] !~ /feria|sabbato|infra octavam/i
         && $rule !~ /3 lectiones/i)
     )
-    && !($dayofweek > 0 && $winner{Rank} =~ /Dominica (?!infra.*(?:Nat|Epi))/i)
+    && !($dayofweek > 0 && $winnerL{Rank} =~ /Dominica (?!infra.*(?:Nat|Epi))/i)
   ) {
     lectiones(1, $lang);    # first Nocturn of 4 lessons (
   } elsif ($dayname[0] =~ /(Pasc[1-6]|Pent)/i
     && monthday($day, $month, $year, ($version =~ /196/) + 0, 0) !~ /^11[1-5]\-/
-    && $winner{Rank} !~ /vigil|quat(t?)uor|infra octavam|post octavam asc|Dominica/i
-    && ($winner{Rank} !~ /secunda.*roga/i || $version =~ /196/)
+    && $winnerL{Rank} !~ /vigil|quat(t?)uor|infra octavam|post octavam asc|Dominica/i
+    && ($winnerL{Rank} !~ /secunda.*roga/i || $version =~ /196/)
     && $rule !~ /3 lectiones/)
   {
     # from Low Sunday till the first Sunday of November, unless there is a Homily,
@@ -287,10 +289,10 @@ sub psalmi_matutinum_monastic {
     }
     push(@s, "\n");
   } elsif ($dayname[0] =~ /(Pasc[0-7]|Pent)/i
-    && $winner{Rank} !~ /quat(t?)uor.*(Adv|Quad)|Dominica/i
+    && $winnerL{Rank} !~ /quat(t?)uor.*(Adv|Quad)|Dominica/i
     && $rule !~ /(3|12) lectiones/
     && $version =~ /Cist/i
-    && ($winner =~ /Tempora/i || $winner{Rank} =~ /Vigil|infra Oct/i))
+    && ($winner =~ /Tempora/i || $winnerL{Rank} =~ /Vigil|infra Oct/i))
   {
     # CIST: days within Octaves and Vigils need Lectio brevis + R.br. as well
     brevis_monastic($lang);
@@ -310,7 +312,7 @@ sub psalmi_matutinum_monastic {
           && $rule !~ /3 lectiones/i
         )
       )
-      || ($dayofweek > 0 && $winner{Rank} =~ /Dominica (?!infra.*(?:Nat|Epi))/i)
+      || ($dayofweek > 0 && $winnerL{Rank} =~ /Dominica (?!infra.*(?:Nat|Epi))/i)
     );
   nocturn(2, $lang, \@psalmi, (8 .. 15));
 
@@ -321,7 +323,7 @@ sub psalmi_matutinum_monastic {
         && $dayname[1] !~ /feria|sabbato|infra octavam/i
         && $rule !~ /3 lectiones/i)
     )
-    && !($dayofweek > 0 && $winner{Rank} =~ /Dominica (?!infra.*(?:Nat|Epi))/i)
+    && !($dayofweek > 0 && $winnerL{Rank} =~ /Dominica (?!infra.*(?:Nat|Epi))/i)
   ) {
     lectiones(2, $lang);    # lessons 5 – 8
 

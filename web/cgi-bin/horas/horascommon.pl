@@ -18,8 +18,9 @@ sub error {
 }
 
 sub occurrence {
-  my ($day, $month, $year, $version, $dioecesis, $tomorrow) =
-    @_;    # sort out occurence for the day or the next day in case of $tomorrow
+
+  # sort out occurence for the day or the next day in case of $tomorrow
+  my ($day, $month, $year, $version, $dioecesis, $tomorrow) = @_;
 
   # globals readonly
   our ($testmode, $hora, $missa, $caller, $datafolder, $lang2);
@@ -917,7 +918,9 @@ sub occurrence {
 }
 
 sub concurrence {
-  my ($day, $month, $year, $version, $dioecesis) = @_;    # sort out concurrence for the day and the next day
+
+  # sort out concurrence for the day and the next day
+  my ($day, $month, $year, $version, $dioecesis) = @_;
 
   # globals readonly
   our ($hora, $missa, $caller, $datafolder, $lang2);
@@ -1681,16 +1684,41 @@ sub gettoday {
 }
 
 sub setsecondcol {
-  our ($winner, $commemoratio, $commune, $scriptura);
-  our ($lang2, $vespera, $cvespera);
 
+  # globals readonly
+  our ($winner, $commemoratio, $commune, $scriptura);
+  our ($lang1, $lang2, $vespera, $cvespera);
+  our (%winner, %commemoratio, %commune, %scriptura);
+
+  # globals set/mod here
+  our (%winnerL, %commemoratioL, %communeL, %scripturaL) = () x 4;
   our (%winner2, %commemoratio2, %commune2, %scriptura2) = () x 4;
 
+  # Set hashes for second column
   %winner2 = %{officestring($lang2, $winner, $winner =~ /tempora/i && $vespera == 1)} if $winner;
   %commemoratio2 = %{officestring($lang2, $commemoratio, $commemoratio =~ /tempora/i && $cvespera == 1)}
     if $commemoratio;
   %commune2 = %{officestring($lang2, $commune)} if $commune;
   %scriptura2 = %{officestring($lang2, $scriptura)} if $scriptura;
+
+  # Set Latin hashes
+  if ($lang1 eq 'Latin') {
+    %winnerL = %winner;
+    %commemoratioL = %commemoratio;
+    %communeL = %commune;
+    %scripturaL = %scriptura;
+  } elsif ($lang2 eq 'Latin') {
+    %winnerL = %winner2;
+    %commemoratioL = %commemoratio2;
+    %communeL = %commune2;
+    %scripturaL = %scriptura2;
+  } else {
+    %winnerL = %{officestring('Latin', $winner, $winner =~ /tempora/i && $vespera == 1)} if $winner;
+    %commemoratioL = %{officestring('Latin', $commemoratio, $commemoratio =~ /tempora/i && $cvespera == 1)}
+      if $commemoratio;
+    %communeL = %{officestring('Latin', $commune)} if $commune;
+    %scripturaL = %{officestring('Latin', $scriptura)} if $scriptura;
+  }
 }
 
 #*** precedence()
@@ -2061,7 +2089,7 @@ sub rankname {
   # read only globals
   our ($rank, $winner, $commune, $version, $day, $month, $year, $dayofweek, $hora);
 
-  my %latwinner = %{setupstring('Latin', $winner)};
+  my %latwinner = our %winnerL || %{setupstring('Latin', $winner)};
   my $latname = $latwinner{Rank} =~ s/\;\;.*//r;
   my %t = %{setupstring($lang, 'Psalterium/Comment.txt')};
   my @ranktable = split("\n", $t{Festa});
@@ -2165,10 +2193,10 @@ sub rankname {
 # the function is modeled from setheadline(), hence its clumsy look and feel
 sub setChantTone {
 
-  my %latwinner = %{setupstring('Latin', $winner)};
-  my @latrank = split(';;', $latwinner{Rank});
-  my $name = $latrank[0];
-  my $rank = $latrank[2];
+  my %latwinner = our %winnerL || %{setupstring('Latin', $winner)};
+  my @rankLat = split(';;', $latwinner{Rank});
+  my $name = $rankLat[0];
+  my $rank = $rankLat[2];
 
   # read only globals
   our (%winner, $winner, @dayname, $version, $day, $month, $year, $dayofweek, $hora, $rule, $commune, @commemoentries);

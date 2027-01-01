@@ -57,16 +57,16 @@ sub capitulum_prima {
   my $lang = shift;
   my $withresponsory = shift;
 
-  our ($dayofweek, $version, %winner, $commune, $rank, @dayname, $label, %winner2);
+  our ($dayofweek, $version, %winner, $commune, $rank, @dayname, $label, %winner2, %winnerL);
 
   my %brevis = %{setupstring($lang, 'Psalterium/Special/Prima Special.txt')};
 
   my $key =
     (    $dayofweek > 0
       && $version !~ /196[03]/
-      && $winner{Rank} =~ /Feria|Vigilia/i
-      && $winner{Rank} !~ /Vigilia Epi/i
-      && !($winner{Rank} =~ /in.*Oct/i && $version =~ /Cist/i)
+      && $winnerL{Rank} =~ /Feria|Vigilia/i
+      && $winnerL{Rank} !~ /Vigilia Epi/i
+      && !($winnerL{Rank} =~ /in.*Oct/i && $version =~ /Cist/i)
       && (!$commune || $commune !~ /C10/)
       && ($rank < 3 || $dayname[0] =~ /Quad6/ || $winner =~ /Quadp3-3/)
       && $dayname[0] !~ /Pasc/i) ? 'Feria' : 'Dominica';
@@ -144,12 +144,12 @@ sub martyrologium {
 
   my $lang = shift;
 
-  our ($version, $year, $month, $day, $dayofweek);
+  our ($version, $year, $month, $day, $dayofweek, %winnerL);
 
   my $mobile = do {
     my $a = getweek($day, $month, $year, 1) . "-" . (($dayofweek + 1) % 7);
     $a = '10-DU' if ($version !~ /1570|1617|1888|1906/ && $month == 10 && $dayofweek == 6 && $day > 23 && $day < 31);
-    $a = 'Defuncti' if $winner{Rank} =~ /ex C9/i;
+    $a = 'Defuncti' if $winnerL{Rank} =~ /ex C9/i;
     $a = 'DefunctiM' if ($month == 11 && $day == 14 && $version =~ /Monastic/);
     my %a = %{setupstring($lang, "Martyrologium/Mobile.txt")};
     $a{$a};

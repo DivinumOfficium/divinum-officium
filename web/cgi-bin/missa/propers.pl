@@ -286,7 +286,7 @@ sub oratio {
   #* add commemorated office
   if ($commemoratio1 && $rank < 6) {
     $w = getcommemoratio($commemoratio1, $type, $lang);
-    setcc($w, 1, setupstring($lang, $commemoratio1)) if $w;
+    setcc($w, 1, setupstring('Latin', $commemoratio1)) if $w;
     setbuild2("Commemoratio: $commemoratio1") if $type =~ /Oratio/i;
   }
 
@@ -405,8 +405,8 @@ sub setcc {
   my $key = 90;
 
   our @dayname;
-  our %winner;
-  my @rank = split(';;', $winner{Rank});
+  our %winnerL;
+  my @rank = split(';;', $winnerL{Rank});
 
   # Under the 1960 rubrics, on II. cl and higher days,
   # allow at most one commemoration. We use @rank rather

@@ -31,9 +31,8 @@ sub Deus_in_adjutorium : ScriptFunc {
 
   my $lang = shift;
 
-  our ($winner, @dayname);
-  my %latwinner = %{setupstring('Latin', $winner)};
-  my @latrank = split(';;', $latwinner{Rank});
+  our ($winner, @dayname, %winnerL);
+  my @latrank = split(';;', $winnerL{Rank});
   my $latname = $latrank[0];
   my $latrank = $latrank[2];
 

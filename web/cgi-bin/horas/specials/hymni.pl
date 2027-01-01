@@ -65,7 +65,7 @@ sub gethymn {
 }
 
 sub hymnusmajor {
-  our ($hora, $version, $vespera, @dayname, %winner, $day, $month, $year, $dioecesis);
+  our ($hora, $version, $vespera, @dayname, %winner, %winnerL, $day, $month, $year, $dioecesis);
   my $lang = shift;
   my $hymn = '';
   my $name = 'Hymnus';
@@ -113,9 +113,9 @@ sub hymnusmajor {
         && ( $dayname[0] =~ /Epi[2-6]/
           || $dayname[0] =~ /Epi1/i && $version =~ /cist/i
           || $dayname[0] =~ /Quadp/i
-          || $winner{Rank} =~ /Novembris/i
+          || $winnerL{Rank} =~ /Novembris/i
           || ($month < 5 && $version =~ /cist/i)
-          || ($winner{Rank} =~ /Octobris/i && $version !~ /cist/i))
+          || ($winnerL{Rank} =~ /Octobris/i && $version !~ /cist/i))
       );
     setbuild1('Hymnus', $name);
   }
@@ -123,7 +123,10 @@ sub hymnusmajor {
 }
 
 sub doxology {
-  our ($version, $rule, @dayname, %winner, %winner2, %commemoratio, $day, $month, $year, $dayofweek, $oldhymns);
+  our (
+    $version, $rule, @dayname, %winner, %winner2, %winnerL,
+    %commemoratio, $day, $month, $year, $dayofweek, $oldhymns,
+  );
   my $lang = shift;
   my $dox = '';
   my $dname = '';
@@ -136,7 +139,7 @@ sub doxology {
   } else {
     if ($rule && $rule =~ /Doxology=([a-z]+)/i) {
       $dname = $1;
-    } elsif (($version =~ /Trident/i || $winner{Rank} !~ /Adventus/)
+    } elsif (($version =~ /Trident/i || $winnerL{Rank} !~ /Adventus/)
       && $commemoratio{Rule}
       && $commemoratio{Rule} =~ /Doxology=([a-z]+)/i)
     {

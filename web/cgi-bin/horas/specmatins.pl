@@ -240,7 +240,6 @@ sub psalmi_matutinum {
   my $d = ($version =~ /trident/i) ? 'Daya' : 'Day';
   my $dw = $dayofweek;
 
-  #if ($winner{Rank} =~ /Dominica/i) {$dw = 0;}
   my @psalmi = split("\n", $psalmi{"$d$dw"});
   setbuild("Psalterium/Psalmi/Psalmi matutinum", "$d$dw", 'Psalmi ord');
   $comment = 1;
@@ -334,7 +333,7 @@ sub psalmi_matutinum {
   if ( $rule =~ /9 lectio/i
     && !gettype1960()
     && $rank >= 2
-    && !($dayofweek > 0 && $version =~ /trident/i && $winner{Rank} =~ /Dominica (?!infra.*(?:Nat|Epi))/i))
+    && !($dayofweek > 0 && $version =~ /trident/i && $winnerL{Rank} =~ /Dominica (?!infra.*(?:Nat|Epi))/i))
   {
     setbuild2("9 lectiones");
 
@@ -345,7 +344,7 @@ sub psalmi_matutinum {
         && $rank < 5
         && $winner{'Rank'} !~ /(?:in|post).*octava.*Ascensio/i
       ) {
-        my $dname = ($winner{Rank} =~ /Dominica/i) ? 'Dominica' : 'Feria';
+        my $dname = ($winnerL{Rank} =~ /Dominica/i) ? 'Dominica' : 'Feria';
         my @spec = split("\n", $psalmi{"Pasch Ant $dname"});
         foreach my $i (3, 4, 8, 9, 13, 14) { $psalmi[$i] = $spec[$i]; }
         setbuild2("Pasch Ant $dname special versums for nocturns");
@@ -498,7 +497,7 @@ sub get_absolutio_et_benedictiones {
 
   my $num = shift;
   my $lang = shift;
-  our ($rule, $version, $commune, $winner);
+  our ($rule, $version, $commune, $winner, %winnerL);
 
   my %ben = %{setupstring($lang, 'Psalterium/Benedictions.txt')};
   my @abs = split(/\n/, $ben{Absolutiones});
@@ -519,13 +518,13 @@ sub get_absolutio_et_benedictiones {
 
         # Replace Benediction 8 (or 11 for Monastic)
       } elsif (
-        $winner{Rank} =~ /(?:\bss?\.|\bbb?\.|sanctorum)/i    # sancti
+        $winnerL{Rank} =~ /(?:\bss?\.|\bbb?\.|sanctorum)/i    # sancti
         || (
-          $commune =~ /C11|08-15|09-08|12-08/                # + fest. BMV + 8es
+          $commune =~ /C11|08-15|09-08|12-08/                 # + fest. BMV + 8es
           && $version !~ /Cist/i
         )
       ) {
-        $ben[1] = $ben[3 + cujus_q($winner{Rank})];
+        $ben[1] = $ben[3 + cujus_q($winnerL{Rank})];
         setbuild2("3rd Noct. B${rpn}. : " . beginwith($ben[1]));
       }
     }
@@ -551,9 +550,9 @@ sub get_absolutio_et_benedictiones {
 
     # alternative with one Benediction for 12-Lesson Office
     if ($version =~ /Cist/i) {
-      if ($num == 2 && $winner =~ /Sancti/ && $winner{Rank} =~ /\bss?\.|b\./i) {
+      if ($num == 2 && $winner =~ /Sancti/ && $winnerL{Rank} =~ /\bss?\.|b\./i) {
         my @ben3 = split(/\n/, $ben{"Nocturn 3"});
-        $ben[4] = "$ben{'Rubrica brevis'} Benedictio. $ben3[3 + cujus_q($winner{Rank})]";
+        $ben[4] = "$ben{'Rubrica brevis'} Benedictio. $ben3[3 + cujus_q($winnerL{Rank})]";
       } elsif ($num == 3) {
         $ben[4] = "$ben{'Rubrica brevis E'}";
       } else {
@@ -574,7 +573,7 @@ sub get_absolutio_et_benedictiones {
     setbuild2('Special benedictio');
 
     ## Cistercian Ferias with 3 Lessons NOT from Gospel+Homilies
-  } elsif ($winner{Rank} =~ /Feria|infra Oct/i
+  } elsif ($winnerL{Rank} =~ /Feria|infra Oct/i
     && $winner{Lectio1} !~ /!(?:Matt|Marc|Luc|Joannes)/
     && $winner{Lectio3}
     && !$winner{Lectio12}
@@ -616,7 +615,7 @@ sub get_absolutio_et_benedictiones {
     @ben = split(/\n/, $ben{'Nocturn 3'});    #  will modify for tempora
 
     # first with homily from evang.
-    if ( $winner{Rank} =~ /vigil|quatt|ciner/i
+    if ( $winnerL{Rank} =~ /vigil|quatt|ciner/i
       || $winner =~ /Quad[1-5]-[^0]|Quad6-1|Pasc5-1|Pasc[07]/
       || ($winner =~ /Nat(?:29|3[01])/ && $version !~ /196[02]/))
     {
@@ -631,15 +630,15 @@ sub get_absolutio_et_benedictiones {
       setbuild2('Special benedictio: Homily from Evang.');
 
       # then Sunday in 1960 with 3 readings
-    } elsif ($winner{Rank} =~ /dominica/i) {
+    } elsif ($winnerL{Rank} =~ /dominica/i) {
       my @ev9 = split(/\n/, $ben{Evangelica9});
       $ben[2] = $ev9[0];
 
       # then Sancti & BMV
-    } elsif (($winner =~ /Sancti/ && $winner{Rank} =~ /\bss?\.|b\./i)
+    } elsif (($winner =~ /Sancti/ && $winnerL{Rank} =~ /\bss?\.|b\./i)
       || $commune =~ /C11/)
     {
-      $ben[1] = $ben[3 + cujus_q($winner{Rank})];
+      $ben[1] = $ben[3 + cujus_q($winnerL{Rank})];
 
       if ($version =~ /Cist/i) {
 
@@ -750,6 +749,8 @@ sub lectio : ScriptFunc {
   my $lang = shift;
   my $buildflag = shift;    # supress building script when called from get_absolutio_benedictio
 
+  our (%winnerL, %commemoratioL);
+
   $ltype1960 = gettype1960();
   if ($winner =~ /C12/i) { $ltype1960 = LT1960_DEFAULT; }    # Officium parvum B.M.V.
 
@@ -769,7 +770,7 @@ sub lectio : ScriptFunc {
         && $rule !~ /1 et 2 lectiones/i
         && $winner =~ /Sancti/i
         && $rank < 2
-        && $winner{Rank} !~ /vigil|(vide|ex) C10/i    #&& $winner  !~ /09-sab-oct/
+        && $winnerL{Rank} !~ /vigil|(vide|ex) C10/i    #&& $winner  !~ /09-sab-oct/
         && !($version =~ /1963/i && $dayname[0] != /Nat|Epi1/i)
       )
     )
@@ -782,10 +783,10 @@ sub lectio : ScriptFunc {
   my $nocturn = int(($num - 1) / ($rule =~ /12 lectiones/i ? 4 : 3)) + 1;
 
   # Prepares for case of commemorated homily instead of scripture
-  my $homilyflag = (exists($commemoratio{Lectio1})
-      && $commemoratio{Lectio1} =~ /\!(Matt|Mark|Marc|Luke|Luc|Joannes|John)\s+[0-9]+\:[0-9]+\-[0-9]+/i) ? 1 : 0;
+  my $homilyflag = (exists($commemoratioL{Lectio1})
+      && $commemoratioL{Lectio1} =~ /\!(Matt|Mark|Marc|Luke|Luc|Joannes|John)\s+[0-9]+\:[0-9]+\-[0-9]+/i) ? 1 : 0;
 
-  if ($homilyflag && $commemoratio{Rank} =~ /vigilia/i) {
+  if ($homilyflag && $commemoratioL{Rank} =~ /vigilia/i) {
     $homilyflag = 9;
   }
 
@@ -851,7 +852,7 @@ sub lectio : ScriptFunc {
       setbuild2("subst: Lectio$num tempora");
     } elsif ($version =~ /trident|monastic.*divino/i
       && $version !~ /cist/i
-      && $winner{Rank} =~ /Dominica/i
+      && $winnerL{Rank} =~ /Dominica/i
       && $month != 12
       && $dayofweek > 0)
     {
@@ -917,7 +918,7 @@ sub lectio : ScriptFunc {
     }
 
     if ( ($rule =~ /Lectio1 Quad/i && $dayname[0] !~ /Quad(\d|p3\-[3456])/i)
-      || ($rule =~ /Lectio1 QT/i && $commemoratio{Rank} !~ /Quattuor/i))
+      || ($rule =~ /Lectio1 QT/i && $commemoratioL{Rank} !~ /Quattuor/i))
     {
 
       # For some Saints, the assigned I nocturn readings (from Commune) are valid in Quadragesima only;
@@ -1133,7 +1134,7 @@ sub lectio : ScriptFunc {
        $version !~ /196/
     && $commune !~ /C10/
     && $rule !~ /no93/i
-    && $winner{Rank} !~ /Octav.*(Epiphan|Corp)/i
+    && $winnerL{Rank} !~ /Octav.*(Epiphan|Corp)/i
     && (
 
       # Tridentine: Commemoratio Sancti unless there is a 9th Responsory (Rubricæ Generalis XXVI. §3)
@@ -1141,7 +1142,8 @@ sub lectio : ScriptFunc {
       (
            $rule =~ /9 lectio/i
         && $num == 9
-        && !(exists($winner{Responsory9}) || ($winner{Rank} =~ /Dominica/i && $version !~ /Trid/i))
+        && !(exists($winner{Responsory9}) || ($winnerL{Rank} =~ /Dominica/i && $version !~ /Trid/i))
+        && $version !~ /Monastic/i
       )
 
       # Simplex Feast:
@@ -1155,7 +1157,7 @@ sub lectio : ScriptFunc {
       || ( $rule =~ /12 lectio/i
         && $num == 12
         && $version !~ /Cist/i
-        && !(($rank > 5.5 && $dayofweek && !homilyflag) || ($winner{Rank} =~ /Dominica/i && $rank > 3)))
+        && !(($rank > 5.5 && $dayofweek && !homilyflag) || ($winnerL{Rank} =~ /Dominica/i && $rank > 3)))
     )
 
     # Simplex 1960: also look when last lectio has been diverged above to Lectio 4
@@ -1207,12 +1209,12 @@ sub lectio : ScriptFunc {
         my %comm = %{setupstring($lang, 'Psalterium/Comment.txt')};
         my @comm = split("\n", $comm{'Lectio'});
 
-        if ($commemoratio{Rank} =~ /in.*octava/i && $version =~ /monastic/i) {
+        if ($commemoratioL{Rank} =~ /in.*octava/i && $version =~ /monastic/i) {
           my @wrank = split(";;", $w{Rank});
           $comment = translate("Commemoratio", $lang) . " $wrank[0]";
         } else {
           $comment =
-            ($commemoratio{Rank} =~ /Feria|Sabbato/) ? $comm[0] : ($commemoratio =~ /01\-05\./) ? $comm[3] : $comm[1];
+            ($commemoratioL{Rank} =~ /Feria|Sabbato/) ? $comm[0] : ($commemoratio =~ /01\-05\./) ? $comm[3] : $comm[1];
         }
         $lect = setfont($redfont, $comment) . "\n$lect_commem";
         $L9winnerflag = 1;
@@ -1237,9 +1239,14 @@ sub lectio : ScriptFunc {
 
     if (
       !$L9winnerflag
-      && ( ($commemoratio =~ /sancti/i && $commemoratio{Rank} =~ /[SB]\. /i || $commemoratio{Rank} =~ /infra octavam/i)
-        || ($commeoratio !~ /Sancti/i && $commemoentries[1] =~ /sancti/i))
-      && ($winner !~ /tempora/i || $winner{Rank} < 5)
+      && (
+        (
+             $commemoratio =~ /sancti/i && $commemoratioL{Rank} =~ /[SB]\. /i
+          || $commemoratioL{Rank} =~ /infra octavam/i
+        )
+        || ($commeoratio !~ /Sancti/i && $commemoentries[1] =~ /sancti/i)
+      )
+      && ($winner !~ /tempora/i || $rank < 5)
       && ($version !~ /1955/ || $comrank > 4)
       && $version !~ /Cist/i
     ) {
@@ -1247,7 +1254,7 @@ sub lectio : ScriptFunc {
       my $jc = exists($w{"Lectio94"}) ? 94 : 93;
       $lect_commem = $w{"Lectio94"};
 
-      if (!$lect_commem && $commemoratio{Rank} !~ /infra octav/i && $version !~ /Monastic/) {
+      if (!$lect_commem && $commemoratioL{Rank} !~ /infra octav/i && $version !~ /Monastic/) {
         $lect_commem = '';
 
         for ($ji = 4; $ji < 7; $ji++) {
@@ -1265,7 +1272,7 @@ sub lectio : ScriptFunc {
       }
 
       if ( !$lect_commem
-        && ($commemoratio{Rank} =~ /infra octav/i || $commemoratio =~ /tempora/i)
+        && ($commemoratioL{Rank} =~ /infra octav/i || $commemoratio =~ /tempora/i)
         && $version !~ /Monastic/)
       {
         if (my $commemo1 = $commemoentries[1]) {
@@ -1293,10 +1300,8 @@ sub lectio : ScriptFunc {
         }
       }
     }
-    if ($winner{Rank} =~ /Octav.*(Epiphan|Corp)/i && $lect !~ /!.*Vigil/i) { $lect = $lect_octave; }
+    if ($winnerL{Rank} =~ /Octav.*(Epiphan|Corp)/i && $lect !~ /!.*Vigil/i) { $lect = $lect_octave; }
     if (exists($w{'Lectio Vigilia'})) { $lect = $w{'Lectio Vigilia'}; }
-
-    #if ($lect =~ /!.*?Octav/i || $w{Rank} =~ /Octav/i) { $lect = $lect_octave; setbuild2("transfervigil deleted");}
   }
 
   if ($ltype1960 == LT1960_SANCTORAL && $num == 4) {
@@ -1783,9 +1788,9 @@ sub resolveitable {
   my $file = shift;
   my $lang = shift;
   my %w = %$w;
-  my (%winit, @file, $lim, $start, $i);
+  my (%winit, %winitL, @file, $lim, $start, $i);
 
-  our (%tempora, %saint);
+  our (%tempora, %saint, %scripturaL);
 
   my $wRule = $winner =~ /Tempora/ ? $tempora{Rule} : $saint{Rule};
 
@@ -1815,29 +1820,29 @@ sub resolveitable {
       : 1;                                                 # Simplex with 2 lessons for Saint
     $start = 1;                                            # in general, start at 1
 
-    if ($initia && !$replace)
-    {    # if we have an (unreplaced) inita on the day already (so we put the transferred afterwards)
-      $start = (@file < 2) ? $lim : 2;    # if we have one transferred place it last; otherwise at 2&3
+    if ($initia && !$replace) {
 
+      # if we have an (unreplaced) inita on the day already (so we put the transferred afterwards)
+      $start = (@file < 2) ? $lim : 2;                     # if we have one transferred place it last; otherwise at 2&3
     }
-    $i = 1;                               # here $i is used as a counter for how many files are transferred
+    $i = 1;    # here $i is used as a counter for how many files are transferred
 
-    while (@file && $i <= $lim) {         # while we have more transferals and stay in the limit
+    while (@file && $i <= $lim) {    # while we have more transferals and stay in the limit
       $file = shift(@file);
 
       %winit = %{setupstring($lang, subdirname('Tempora', $version) . "$file.txt")};
-      %w = tferifile(\%w, \%winit, $start, 1, $lang);
+      %winitL = %{setupstring('Latin', subdirname('Tempora', $version) . "$file.txt")};
+      %w = tferifile(\%w, \%winit, \%winitL, $start, 1, $lang);
       $i++;
       $start++;
     }
 
-    $i = 2;                               # from here $i is used as a counter for which Lectio$i gets appended
+    $i = 2;                          # from here $i is used as a counter for which Lectio$i gets appended
 
-    while ($start <= $lim)
-    {    # only in case we put transfers "before", also transfer the remaining parts of the last initia
-         #$w{"Lectio$start"} = $winit{"Lectio$i"};
-         #if (exists($winit{"Responsory$i"})) {$w{"Responsory$start"} = $winit{"Responsory$i"};}
-      %w = tferifile(\%w, \%winit, $start, $i, $lang);
+    while ($start <= $lim) {
+
+      # only in case we put transfers "before", also transfer the remaining parts of the last initia
+      %w = tferifile(\%w, \%winit, \%winitL, $start, $i, $lang);
       $i++;
       $start++;
     }
@@ -1858,13 +1863,15 @@ sub resolveitable {
 
     if (exists($w{'Lectio2'})) {
       %winit = %w;
+      %winitL = %w;    # No option yet, to get the true Latin hashes here; shouldn't matter
     } else {
       %winit = (columnsel($lang)) ? %scriptura : %scriptura2;
+      %winitL = %scripturaL;
     }
     $i = 1;
 
     while ($start < ($wRule =~ /12 lect/ ? 5 : 4)) {    # first fill the actual day's inita at their appropriate place
-      %w = tferifile(\%w, \%winit, $start, $i, $lang);
+      %w = tferifile(\%w, \%winit, \%winitL, $start, $i, $lang);
       $i++;
       $start++;
     }
@@ -1874,7 +1881,8 @@ sub resolveitable {
     while (@file && $i <= $lim) {                       # second, fill the transfers beforehand
       $file = shift(@file);
       %winit = %{setupstring($lang, subdirname('Tempora', $version) . "$file.txt")};
-      %w = tferifile(\%w, \%winit, $start, 1, $lang);
+      %winitL = %{setupstring('Latin', subdirname('Tempora', $version) . "$file.txt")};
+      %w = tferifile(\%w, \%winit, \%winitL, $start, 1, $lang);
       $i++;
       $start++;
     }
@@ -1885,16 +1893,17 @@ sub resolveitable {
 #*** sub tferifile(/$w, /$winit, $start, $i, $lang)
 # fill $w{Lectio$start} and conditionally $w{Responsory$start} from %winit office
 sub tferifile {
-  my ($w, $winit, $start, $i, $lang) = @_;
+  my ($w, $winit, $winitL, $start, $i, $lang) = @_;
   my %w = %$w;
   my %winit = %$winit;
+  my %winitL = %$winitL;
   $w{"Lectio$start"} = $winit{"Lectio$i"};
 
   if (
     exists($winit{"Responsory$i"})
     && ( $winit{Rule} =~ /Initia cum Responsory/i
       || $winit{'Scriptura Rule'} =~ /Initia cum Responsory/i
-      || (($winit{Rank} =~ /^Dominica/i || $winit{Scriptura} =~ /^Dominica/i) && $version !~ /Trident/i))
+      || (($winitL{Rank} =~ /^Dominica/i || $winitL{Scriptura} =~ /^Dominica/i) && $version !~ /Trident/i))
   ) {
     $w{"Responsory$start"} = $winit{"Responsory$i"};
   } elsif (!exists($w{"Responsory$start"}) && ($winner =~ /Tempora/ || $version !~ /Trident/i)) {
@@ -1916,9 +1925,9 @@ sub StJamesRule {
   my %w1 = {};
   my $key;
 
-  my %latw = $lang1 eq 'Latin' ? %winner : %{setupstring('Latin', $winner)};
+  our %winnerL;
 
-  if ($latw{Rank} =~ /Dominica/i && prevdayl1($s)) {
+  if ($winnerL{Rank} =~ /Dominica/i && prevdayl1($s)) {
 
     # On Dominica IV post Pascha & infra 8vam Ascensionis, if the previous day has had the incipit
     # already, then read from Monday instead.
@@ -1928,7 +1937,7 @@ sub StJamesRule {
     setbuild2("subst: Incipit from $s replaced by Monday readings to avoid repeat");
   }
 
-  if ($latw{Rank} =~ /Jacobi|Joannis/ && $scriptura{Lectio1} =~ /!.*?($s) /i) {
+  if ($winnerL{Rank} =~ /Jacobi|Joannis/ && $scriptura{Lectio1} =~ /!.*?($s) /i) {
 
     # On Ss. Philippi et Jacobi, App & S. Joannis ante portam Latinam, if occuring scripture is
     # from the Apostel's epistels or revelation, then it is read
