@@ -30,7 +30,7 @@ sub psalmi_minor {
 
   my $lang = shift;
   our (
-    $version, $hora, $dayofweek, $winner, %winner, @dayname, $rule,
+    $version, $hora, $dayofweek, $winner, %winner, %winnerL, @dayname, $rule,
     $communerule, $rank, $laudes, $day, $year, %winner2, $label,
   );
   my %psalmi = %{setupstring($lang, 'Psalterium/Psalmi/Psalmi minor.txt')};
@@ -91,7 +91,7 @@ sub psalmi_minor {
     @psalmi = split("\n", $psalmi{$hora});
     my $i = 2 * $dayofweek;
 
-    if ($hora eq 'Completorium' && $dayofweek == 6 && $winner{Rank} =~ /Dominica/i && $dayname[0] !~ /Nat/) {
+    if ($hora eq 'Completorium' && $dayofweek == 6 && $winnerL{Rank} =~ /Dominica/i && $dayname[0] !~ /Nat/) {
       $i = 12;
     }
 
@@ -114,7 +114,7 @@ sub psalmi_minor {
       $i = 2 * $dayofweek;
     }
 
-    if ($hora eq 'Completorium' && $dayofweek == 6 && $winner{Rank} =~ /Dominica/i && $dayname[0] !~ /Nat/) {
+    if ($hora eq 'Completorium' && $dayofweek == 6 && $winnerL{Rank} =~ /Dominica/i && $dayname[0] !~ /Nat/) {
       $i = 12;
     }
     $ant = chompd($psalmi[$i]);
@@ -125,7 +125,7 @@ sub psalmi_minor {
   my $comment = 0;
 
   if ($hora eq 'Completorium' && $version !~ /Trident|Monastic/) {
-    if ($winner =~ /tempora/i && $dayofweek > 0 && $winner{Rank} =~ /Dominica/i && $rank < 6) {
+    if ($winner =~ /tempora/i && $dayofweek > 0 && $winnerL{Rank} =~ /Dominica/i && $rank < 6) {
       ;
     }
 
@@ -236,7 +236,7 @@ sub psalmi_minor {
       $feastflag = $version !~ /Trident|Monastic/i ? 1 : 2;
     }
     if ($version =~ /1955|1960/ && $rank < 6) { $feastflag = 0; }
-    if ($winner{Rank} =~ /Dominica/i && $dayname[0] !~ /Nat|Pasc6/i) { $feastflag = 0; }
+    if ($winnerL{Rank} =~ /Dominica/i && $dayname[0] !~ /Nat|Pasc6/i) { $feastflag = 0; }
 
     if ($feastflag == 1) {
       $prefix = translate("Psalmi Dominica, antiphonae", $lang) . ' ';
@@ -635,7 +635,7 @@ sub psalmi_major {
     && !$antecapitulum
     && $communetype !~ /ex/i
     && ($version !~ /Trident/ || $hora eq 'Vespera' && ($rank < 2 || $winner !~ /Sancti/i))
-    && ($version !~ /Monastic/ || $hora ne 'Laudes' || $winner{Rank} !~ /Dominica/i))
+    && ($version !~ /Monastic/ || $hora ne 'Laudes' || $winnerL{Rank} !~ /Dominica/i))
   {
     $psalmi[0] =~ s/.*(?=;;)/ alleluia_ant($lang) /e;
     $psalmi[1] =~ s/.*(?=;;)//;

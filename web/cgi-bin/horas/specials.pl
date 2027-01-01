@@ -19,10 +19,14 @@ require "$Bin/specials/specprima.pl";
 # fills the content of the various chapters from the databases
 # returns the text for further adjustment and print to sub horas
 sub specials {
+
   my $s = shift;
   my $lang = shift;
   my $special = shift;
-  $octavam = '';    #check duplicate commemorations
+
+  our (%winner, %winner2, %winnerL);
+  our $octavam = '';    #check duplicate commemorations
+
   my %w = columnsel($lang) ? %winner : %winner2;
 
   if ($column == 1) {
@@ -169,7 +173,7 @@ sub specials {
 
       # CIST: between Most Holy Trinity and All Saints, Psalm 94 is prayed instead of Invitatory on Ferias incl. in Octaves
       if ( $version =~ /Cist/i
-        && $winner{Rank} =~ /Feria|Vigilia|infra oct/i
+        && $winnerL{Rank} =~ /Feria|Vigilia|infra oct/i
         && $dayname[0] =~ /Pent|Epi/i
         && $dayofweek > 0
         && $month > 5
@@ -450,6 +454,9 @@ sub getproprium {
   my $name = shift;
   my $lang = shift;
   my $flag = shift;
+
+  our (%winner, %winner2, %commune, %commune2);
+
   my $w = '';
   my $c = 0;
   my $prefix = 0;
@@ -710,6 +717,8 @@ sub setbuild {
 sub checksuffragium {
 
   our $collectcount;
+  our (%winnerL, %commemoratioL);
+
   my $ranklimit = ($version =~ /cist/i ? 4 : 3);    # Roman: Duplex; Cist: MM. maj.
   return 0
     if $rule =~ /no suffragium/i
@@ -728,8 +737,8 @@ sub checksuffragium {
     || ($winner =~ /tempora/i && $duplex > 2)
 
     # Octaves
-    || ($winner{Rank} =~ /octav/i && $winner{Rank} !~ /post Octavam/i)
-    || ($octavcount || $commemoratio{Rank} =~ /octav/i)
+    || ($winnerL{Rank} =~ /octav/i && $winnerL{Rank} !~ /post Octavam/i)
+    || ($octavcount || $commemoratioL{Rank} =~ /octav/i)
 
     # Cistercian: minor Feasts of Apostles
     || $version =~ /cist/i && $commune =~ /C1a?$/i
@@ -747,14 +756,14 @@ sub checksuffragium {
     || $winner =~ /C12/;
 
   if ($commemoratio) {
-    my @r = split(';;', $commemoratio{Rank});
+    my @r = split(';;', $commemoratioL{Rank});
 
     $ranklimit = 7 if $version =~ /^Trident/;
 
     return 0
       if $r[2] >= $ranklimit
-      || $commemoratio{Rank} =~ /in.*Octav/i
-      || checkcommemoratio(\%commemoratio) =~ /octav/i;
+      || $commemoratioL{Rank} =~ /in.*Octav/i
+      || checkcommemoratio(\%commemoratioL) =~ /octav/i;
 
     if (@commemoentries || @ccommemoentries) {
       my @cccentries = (@commemoentries, @ccommemoentries);

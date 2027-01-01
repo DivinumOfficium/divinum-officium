@@ -8,8 +8,9 @@ sub preces {
   my $item = shift;
 
   our (
-    $winner, %winner, $rule, $duplex, @dayname, $version,
-    $commemoratio, %commemoratio, @commemoentries, $hora, $dayofweek,
+    $winner, %winner, %winnerL, $rule, $duplex,
+    @dayname, $version, $commemoratio, %commemoratio, %commemoratioL,
+    @commemoentries, $hora, $dayofweek,
   );
 
   return 0
@@ -25,7 +26,7 @@ sub preces {
     && !($dayofweek == 6 && $hora =~ /vespera/i)    # Dominicales ad Completorium are also said if Feriales at Vespers!
     && (
       $winner !~ /sancti/i && ($rule =~ /Preces/i || $dayname[0] =~ /Adv|Quad(?!p)/i || emberday())    #
-      || ($version !~ /1955|1960|Newcal/ && $winner{Rank} =~ /vigil/i && $dayname[1] !~ /Epi|Pasc/i)
+      || ($version !~ /1955|1960|Newcal/ && $winnerL{Rank} =~ /vigil/i && $dayname[1] !~ /Epi|Pasc/i)
     )    # certain vigils before 1955
     && ( $version !~ /1955|1960|Newcal/
       || $dayofweek =~ /[35]/
@@ -39,10 +40,10 @@ sub preces {
     my $dominicales = 1;
 
     if ($commemoratio) {
-      my @r = split(';;', $commemoratio{Rank});
+      my @r = split(';;', $commemoratioL{Rank});
       my $ranklimit = $version =~ /^Trident/ ? 7 : 3;
 
-      if ($r[2] >= $ranklimit || $commemoratio{Rank} =~ /Octav/i || checkcommemoratio(\%commemoratio) =~ /octav/i) {
+      if ($r[2] >= $ranklimit || $commemoratioL{Rank} =~ /Octav/i || checkcommemoratio(\%commemoratioL) =~ /octav/i) {
         $dominicales = 0;
       } elsif (@commemoentries) {
         foreach my $commemo (@commemoentries) {
@@ -59,7 +60,7 @@ sub preces {
     }
 
     if ( $dominicales
-      && ($winner{Rank} !~ /octav/i || $winner{Rank} =~ /post octav/i)
+      && ($winnerL{Rank} !~ /octav/i || $winnerL{Rank} =~ /post octav/i)
       && checkcommemoratio(\%winner) !~ /Octav/i)
     {
       $precesferiales = preces('Feriales');

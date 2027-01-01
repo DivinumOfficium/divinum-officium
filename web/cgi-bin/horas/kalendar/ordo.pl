@@ -21,6 +21,7 @@ sub ordo_entry {
 
   occurrence($day, $month, $year, $version, $dioecesis, 0);    # Replacing precedence()
   %winner = %{officestring($lang1, $winner, 0)};
+  my %winnerL = ($lang1 eq 'Latin') ? %winner : %{officestring('Latin', $winner, 0)};
   setChantTone() if ($lang1 =~ /gabc/i);    # GABC: set ChantTone depending on the solemnity of the day
 
   my ($h1, $h2) = split(/\s*~\s*/, setheadline());
@@ -86,7 +87,7 @@ sub ordo_entry {
         if $comRank[0];
 
       # Under the 1960 rubrics, on II. cl and higher days, allow at most one commemoration.
-      last if ($version =~ /1960/ && $rank >= 5 || ($rank >= 4 && $winner{Rank} =~ /Feria|Sabbato/i));
+      last if ($version =~ /1960/ && $rank >= 5 || ($rank >= 4 && $winnerL{Rank} =~ /Feria|Sabbato/i));
     }
   }
 

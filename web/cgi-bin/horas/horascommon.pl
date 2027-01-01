@@ -18,8 +18,9 @@ sub error {
 }
 
 sub occurrence {
-  my ($day, $month, $year, $version, $dioecesis, $tomorrow) =
-    @_;    # sort out occurence for the day or the next day in case of $tomorrow
+
+  # sort out occurence for the day or the next day in case of $tomorrow
+  my ($day, $month, $year, $version, $dioecesis, $tomorrow) = @_;
 
   # globals readonly
   our ($testmode, $hora, $missa, $caller, $datafolder, $lang2);
@@ -917,7 +918,9 @@ sub occurrence {
 }
 
 sub concurrence {
-  my ($day, $month, $year, $version, $dioecesis) = @_;    # sort out concurrence for the day and the next day
+
+  # sort out concurrence for the day and the next day
+  my ($day, $month, $year, $version, $dioecesis) = @_;
 
   # globals readonly
   our ($hora, $missa, $caller, $datafolder, $lang2);
@@ -1011,11 +1014,21 @@ sub concurrence {
     $octvespera = 1;
   }
 
-  if (($ctrank[0] =~ /(?<!De )Dominica|Trinitatis/i || $ctrank[0] =~ /De Dominica .* Nativitatis/i)
-    && !($version =~ /19(?:55|6)|altovadensis/i && $ctrank[0] =~ /Dominica Resurrectionis/i))
-  {
+  if (
+    (
+      # If tomorrow is a Sunday, get rid of today's tempora completely;
+      # necessary Commemorations are handled in the Sunday's database file
+      $ctrank[0] =~ /(?<!De )Dominica|Trinitatis/i
 
-    # if tomorrow is a Sunday, get rid of today's tempora completely; necessary Commemorations are handled in the Sunday database file
+      # Tridentine pre-1900: If tomorrow is Saturday, December 30, remove today's tempora
+      #                      to avoid double commemoration of the Octave of the Nativity
+      || ($ctrank[0] =~ /(?:De Dominica|Diei VI) .* Nativitatis/i && $dayofweek > 0)
+    )
+
+    # After 1955: No more first Vespers for Easter Sunday
+    && !($version =~ /19(?:55|6)|altovadensis/i && $ctrank[0] =~ /Dominica Resurrectionis/i)
+  ) {
+
     if ($sanctoraloffice && $srank[0] !~ /infra octavam Nativitatis$/i) {
       if ($commemoentries[0] =~ /tempora/i) {
         shift @commemoentries;
@@ -1059,11 +1072,16 @@ sub concurrence {
     || ( $cwinner{Rank} =~ /Feria|Sabbato|Vigilia|Quat[t]*uor/i
       && $cwinner{Rank} !~ /in Vigilia Epi|in octava|infra octavam|Dominica|C10/i)
 
-    # before DA infra octavam always gets commemorated as at 2nd Vespers; after DA also when the office is of the octave
-    || ( $cwinner{Rank} =~ /infra octavam|Vigilia Pent/i
+    # before DA:  infra octavam always gets commemorated as at 2nd Vespers;
+    # Trid 1906:  if S. Thomæ Cantuariensis is on Sunday, prevent duplicate commemorations
+    # after DA:   infra 8vam at 2nd vespers also when the office is of the octave
+    || (
+         $cwinner{Rank} =~ /infra octavam|Vigilia Pent/i
       && $cwinner{Rank} !~ /Dominica/i
       && ($version =~ /trident/i || $sanctoraloffice == $csanctoraloffice)
-      && $winner{Rank} =~ /infra octavam|post Octavam Asc|Quat.*Pent|Dominica (Resurrectionis|Pentecostes)/i)
+      && ( $winner{Rank} =~ /infra octavam|post Octavam Asc|Quat.*Pent|Dominica (Resurrectionis|Pentecostes)/i
+        || $trank[0] =~ /Dominica infra octavam Nat/i)
+    )
 
     # infra 8vam Pasch & Pent
     || ($weekname =~ /Pasc[07]/i && $cwinner{Rank} !~ /Dominica/i)
@@ -1666,16 +1684,41 @@ sub gettoday {
 }
 
 sub setsecondcol {
-  our ($winner, $commemoratio, $commune, $scriptura);
-  our ($lang2, $vespera, $cvespera);
 
+  # globals readonly
+  our ($winner, $commemoratio, $commune, $scriptura);
+  our ($lang1, $lang2, $vespera, $cvespera);
+  our (%winner, %commemoratio, %commune, %scriptura);
+
+  # globals set/mod here
+  our (%winnerL, %commemoratioL, %communeL, %scripturaL) = () x 4;
   our (%winner2, %commemoratio2, %commune2, %scriptura2) = () x 4;
 
+  # Set hashes for second column
   %winner2 = %{officestring($lang2, $winner, $winner =~ /tempora/i && $vespera == 1)} if $winner;
   %commemoratio2 = %{officestring($lang2, $commemoratio, $commemoratio =~ /tempora/i && $cvespera == 1)}
     if $commemoratio;
   %commune2 = %{officestring($lang2, $commune)} if $commune;
   %scriptura2 = %{officestring($lang2, $scriptura)} if $scriptura;
+
+  # Set Latin hashes
+  if ($lang1 eq 'Latin') {
+    %winnerL = %winner;
+    %commemoratioL = %commemoratio;
+    %communeL = %commune;
+    %scripturaL = %scriptura;
+  } elsif ($lang2 eq 'Latin') {
+    %winnerL = %winner2;
+    %commemoratioL = %commemoratio2;
+    %communeL = %commune2;
+    %scripturaL = %scriptura2;
+  } else {
+    %winnerL = %{officestring('Latin', $winner, $winner =~ /tempora/i && $vespera == 1)} if $winner;
+    %commemoratioL = %{officestring('Latin', $commemoratio, $commemoratio =~ /tempora/i && $cvespera == 1)}
+      if $commemoratio;
+    %communeL = %{officestring('Latin', $commune)} if $commune;
+    %scripturaL = %{officestring('Latin', $scriptura)} if $scriptura;
+  }
 }
 
 #*** precedence()
@@ -2046,7 +2089,7 @@ sub rankname {
   # read only globals
   our ($rank, $winner, $commune, $version, $day, $month, $year, $dayofweek, $hora);
 
-  my %latwinner = %{setupstring('Latin', $winner)};
+  my %latwinner = our %winnerL || %{setupstring('Latin', $winner)};
   my $latname = $latwinner{Rank} =~ s/\;\;.*//r;
   my %t = %{setupstring($lang, 'Psalterium/Comment.txt')};
   my @ranktable = split("\n", $t{Festa});
@@ -2150,10 +2193,10 @@ sub rankname {
 # the function is modeled from setheadline(), hence its clumsy look and feel
 sub setChantTone {
 
-  my %latwinner = %{setupstring('Latin', $winner)};
-  my @latrank = split(';;', $latwinner{Rank});
-  my $name = $latrank[0];
-  my $rank = $latrank[2];
+  my %latwinner = our %winnerL || %{setupstring('Latin', $winner)};
+  my @rankLat = split(';;', $latwinner{Rank});
+  my $name = $rankLat[0];
+  my $rank = $rankLat[2];
 
   # read only globals
   our (%winner, $winner, @dayname, $version, $day, $month, $year, $dayofweek, $hora, $rule, $commune, @commemoentries);
