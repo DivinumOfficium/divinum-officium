@@ -22,10 +22,11 @@ sub oratio {
   my %params = @_;
 
   our (
-    %winner, %winner2, $winner, $hora, $vespera, @dayname,
-    $rule, $version, $rank, $dayofweek, %commune, %commune2,
-    $commune, $votive, @s, $priest, $octvespera, $transfervigil,
-    $datafolder, $cvespera, $precesferiales, $largefont, $redfont, $label,
+    %winner, %winner2, %winnerL, $winner, $hora,
+    $vespera, @dayname, $rule, $version, $rank,
+    $dayofweek, %commune, %commune2, $commune, $votive,
+    @s, $priest, $octvespera, $transfervigil, $datafolder,
+    $cvespera, $precesferiales, $largefont, $redfont, $label,
   );
 
   our $collectcount = 1;
@@ -53,7 +54,7 @@ sub oratio {
   }
 
   if ($rule =~ /Oratio Dominica/i
-    || ($winner{Rank} =~ /Quattuor/i && $dayname[0] !~ /Pasc7/i && $version !~ /196|cist/i && $hora eq 'Vespera'))
+    || ($winnerL{Rank} =~ /Quattuor/i && $dayname[0] !~ /Pasc7/i && $version !~ /196|cist/i && $hora eq 'Vespera'))
   {
     my $name = "$dayname[0]-0";
     if ($name =~ /(?:Epi1|Nat)/i && $version ne 'Monastic - 1930') { $name = 'Epi1-0a'; }
@@ -221,7 +222,7 @@ sub oratio {
     }
   }
 
-  if ($horamajor && $winner{Rule} =~ /Sub unica conc/i) {
+  if ($horamajor && $winnerL{Rule} =~ /Sub unica conc/i) {
     if ($version !~ /196/) {
       if ($w =~ /(.*?)(\n\$Per [^\n\r]*?\s*)$/s) { $addconclusio = $2; $w = $1; }
       if ($w =~ /(.*?)(\n\$Qui [^\n\r]*?\s*)$/s) { $addconclusio = $2; $w = $1; }
@@ -274,7 +275,7 @@ sub oratio {
     unless (
       # Duplex I. classis: excludes Commemoratio reduced to Simplex
       ($rank >= ($version !~ /cist/i ? 6 : 7) && $dayname[0] !~ /Pasc[07]|Pent01/)
-      || ($version =~ /196/ && $winner{Rule} =~ /nocomm1960/i)
+      || ($version =~ /196/ && $winnerL{Rule} =~ /nocomm1960/i)
     ) {
 
       if (exists($w{"Commemoratio $vespera"})) {
@@ -478,7 +479,7 @@ sub oratio {
       foreach my $commemo (@centries) {
         my $key = 0;    # let's start with lowest rank
         if (!(-e "$datafolder/$lang/$commemo") && $commemo !~ /txt$/i) { $commemo =~ s/$/\.txt/; }
-        %latc = %{officestring('Latin', $commemo, 0)};
+        my %latc = %{officestring('Latin', $commemo, 0)};
         %c = $lang eq 'Latin' ? %latc : %{officestring($lang, $commemo, 0)};
 
         $c = getcommemoratio($commemo, $cv, $lang);
@@ -599,7 +600,7 @@ sub oratio {
     # allow at most one commemoration. We use @rank rather
     # than $rank as sometimes the latter is adjusted for
     # calculating precedence.
-    my @rank = split(';;', $winner{Rank});
+    my @rank = split(';;', $winnerL{Rank});
 
     if ($version =~ /1960/ && ($rank[2] >= 5 || ($dayname[1] =~ /Feria/i && $rank[2] >= 4)) && $ccind > 1) {
       my @keys = sort(keys(%cc));
@@ -657,6 +658,8 @@ sub delconclusio {
 
 sub getcommemoratio {
 
+  our %winnerL;
+
   my $wday = shift;
   my $ind = shift;
   my $lang = shift;
@@ -694,7 +697,7 @@ sub getcommemoratio {
       || ( $latw{Rank} =~ /Infra Octav/i
         && $rank >= 5
         && $winner =~ /Sancti/i
-        && $winner{Rank} !~ /in.*Octava.*Epiphaniæ/i
+        && $winnerL{Rank} !~ /in.*Octava.*Epiphaniæ/i
         && ($wday ne $cwinner || $version !~ /Trident/))
     )
   ) {
