@@ -87,6 +87,7 @@ EOH
     $e = abbreviate_entry($e);
     my $version1_url = $version1 =~ s/ /\%20/gr;
     my $version1_uid = $version1 =~ s/ //gr;
+    my $ilang = $lang1 ? "&lang1=$lang1" : '';
     my $d_html = format_ics_html($d);
     $d = abbreviate_entry($d);
     $output .= <<"EOE";
@@ -97,7 +98,7 @@ DTSTART;VALUE=DATE:$dtstart
 SUMMARY:$e
 DESCRIPTION:$d
 $d_html
-URL:https://divinumofficium.com/cgi-bin/horas/$officium?date1=$day&version=$version1_url&dioecesis=$dioecesis
+URL:https://divinumofficium.com/cgi-bin/horas/$officium?date1=$day&version=$version1_url&dioecesis=$dioecesis$ilang
 END:VEVENT
 EOE
   }

@@ -22,7 +22,7 @@ use lib "$Bin/..";
 use DivinumOfficium::Main qw(liturgical_color);
 use DivinumOfficium::Directorium qw(get_from_directorium dirge);
 use DivinumOfficium::Date qw(ydays_to_date);
-use DivinumOfficium::RunTimeOptions qw(check_version);
+use DivinumOfficium::RunTimeOptions qw(check_version check_language);
 
 #*** common variables arrays and hashes
 our $error;
@@ -97,7 +97,9 @@ if (!$setupsave) {
 
 set_runtime_options($csname);         #$expand, $version, $lang2
 our $votive = 'Hodie';
+our $lang1;
 set_runtime_options('parameters');    # priest, lang1 ... etc
+$lang1 = check_language($lang1) || 'Latin';
 
 #*** saves parameters
 $setupsave = savesetup(1);
@@ -202,6 +204,7 @@ sub html_output {
 
   print "<P ALIGN='CENTER'>\n";
   print htmlInput('version', $version1, 'options', 'versions', "document.forms[0].submit()");
+  print htmlInput('lang1', $lang1, 'options', 'languages', "document.forms[0].submit()");
   print htmlInput('dioecesis', $dioecesis, 'options', 'dioecesis', "document.forms[0].submit()") unless $compare;
   print htmlInput('version2', $version2, 'options', 'versions', "document.forms[0].submit()") if $compare;
   print htmlInput('dioecesis', $dioecesis, 'options', 'dioecesis', "document.forms[0].submit()") if $compare;
@@ -218,10 +221,11 @@ sub html_output {
     my $tyear;
     ($tyear = gettoday()) =~ s/.*-//;
     my $iyear = $tyear != $kyear ? "&kyear=$kyear" : '';
+    my $ilang = $lang1 ? "&lang1=$lang1" : '';
     print
-      "&nbsp;&nbsp;&nbsp;<A HREF='$ENV{PATH_INFO}?format=ical&version=$version1&dioecesis=$dioecesis$iyear'>iCal</A>";
+      "&nbsp;&nbsp;&nbsp;<A HREF='$ENV{PATH_INFO}?format=ical&version=$version1&dioecesis=$dioecesis$iyear$ilang'>iCal</A>";
     print
-      "&nbsp;&nbsp;&nbsp;&nbsp;<A HREF='$ENV{PATH_INFO}?format=ical_comm&version=$version1&dioecesis=$dioecesis$iyear'>iCal with Commemorations</A>";
+      "&nbsp;&nbsp;&nbsp;&nbsp;<A HREF='$ENV{PATH_INFO}?format=ical_comm&version=$version1&dioecesis=$dioecesis$iyear$ilang'>iCal with Commemorations</A>";
   }
 
   my $date1 = strictparam('date1');
