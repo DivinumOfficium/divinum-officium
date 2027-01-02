@@ -68,8 +68,10 @@ sub ordo_entry {
 
   if (@commemoentries > ($winner =~ /Tempora/i && $commemoentries[0] !~ /Tempora/ ? 0 : 1)) {
     for my $ind (($winner =~ /Tempora/i && $commemoentries[0] !~ /Tempora/ ? 0 : 1) .. @commemoentries - 1) {
-      my %com = %{setupstring($lang1 || 'Latin', "$commemoentries[$ind].txt")};
+      my %com = %{setupstring($lang1, "$commemoentries[$ind].txt")};
+      my %comL = ($lang1 eq 'Latin') ? %com : %{setupstring('Latin', "$commemoentries[$ind].txt")};
       my @comRank = split(';;', $com{Rank});
+      my @comLRank = split(';;', $comL{Rank});
 
       # 1960: No Commemoration of Festum Domini on Festum Domini and Vigil of Peter and Paul on Sunday
       last
@@ -80,7 +82,7 @@ sub ordo_entry {
         );
 
       # No Commemoration of Common Octaves on feasts Duplex I. or II. classis
-      next if ($comRank[2] < 2.1 && $comRank[0] =~ /Infra Octav/i && $rank >= 5 && $winner =~ /Sancti/i);
+      next if ($comRank[2] < 2.1 && $comLRank[0] =~ /Infra Octav/i && $rank >= 5 && $winner =~ /Sancti/i);
 
       $extraComm .=
         " <I>" . setfont($smallblack, "&amp;") . setfont(liturgical_color($comRank[0]), " $comRank[0]") . "</I>"
