@@ -68,7 +68,7 @@ sub ordo_entry {
 
   if (@commemoentries > ($winner =~ /Tempora/i && $commemoentries[0] !~ /Tempora/ ? 0 : 1)) {
     for my $ind (($winner =~ /Tempora/i && $commemoentries[0] !~ /Tempora/ ? 0 : 1) .. @commemoentries - 1) {
-      my %com = %{setupstring($lang1 , "$commemoentries[$ind].txt")};
+      my %com = %{setupstring($lang1, "$commemoentries[$ind].txt")};
       my %comL = ($lang1 eq 'Latin') ? %com : %{setupstring('Latin', "$commemoentries[$ind].txt")};
       my @comRank = split(';;', $com{Rank});
       my @comLRank = split(';;', $comL{Rank});
